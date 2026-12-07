@@ -1,0 +1,1633 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 13.003594,
+   "title": "Today in History - December 8",
+   "url": "https://www.loc.gov/item/today-in-history/december-08/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Wells, J., Ridgway, W. &amp; Virtue & Co. (1863) <cite>New Orleans, La. and its vicinity</cite>. [n.p. Virtue & Co] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/75693238/.",
+  "chicago": "Wells, J, W Ridgway, and  Virtue & Co. <cite>New Orleans, La. and its vicinity</cite>. [n.p. Virtue & Co, 1863] Map. https://www.loc.gov/item/75693238/.",
+  "mla": "Wells, J, W Ridgway, and  Virtue & Co. <cite>New Orleans, La. and its vicinity</cite>. [n.p. Virtue & Co, 1863] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/75693238/&gt;."
+ },
+ "item": {
+  "_version_": 1876135037874733056,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/75693238",
+   "http://www.loc.gov/item/75693238/",
+   "https://search.catalog.loc.gov/instances/e7b990e7-684b-5e45-b318-9148ca01e72b",
+   "https://hdl.loc.gov/loc.gmd/g4014n.pm002410",
+   "http://www.loc.gov/resource/g4014n.pm002410/"
+  ],
+  "call_number": [
+   "G4014.N5A3 1863 .W4"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Wells, J.",
+   "Ridgway, W.",
+   "Virtue & Co"
+  ],
+  "contributors": [
+   {
+    "ridgway, w.": "https://www.loc.gov/search/?fa=contributor:ridgway,+w.&fo=json"
+   },
+   {
+    "virtue & co": "https://www.loc.gov/search/?fa=contributor:virtue+%26+co&fo=json"
+   },
+   {
+    "wells, j.": "https://www.loc.gov/search/?fa=contributor:wells,+j.&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[n.p.] Virtue & Co., 1863."
+  ],
+  "date": "1863",
+  "dates": [
+   {
+    "1863": "https://www.loc.gov/search/?dates=1863/1863&fo=json"
+   }
+  ],
+  "description": [
+   "Bird's-eye-view. Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 241 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g4014n.pm002410"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-09-12T14:02:10.077Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/75693238#gmd.mar",
+   "http://lccn.loc.gov/75693238#catalog-split-11"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Aerial views"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-11",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-11"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/75693238/",
+  "iiif_manifest_url": "https://www.loc.gov/item/75693238/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002410.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002410.gif#h=150&w=220",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002410/full/pct:12.5/0/default.jpg#h=269&w=394",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002410/full/pct:25/0/default.jpg#h=538&w=788"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G4014.N5A3 1863 .W4"
+   ],
+   "contributors": [
+    "Wells, J.",
+    "Ridgway, W.",
+    "Virtue & Co"
+   ],
+   "created_published": [
+    "[n.p.] Virtue & Co., 1863."
+   ],
+   "date": "1863",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g4014n.pm002410"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Aerial views"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "New Orleans (La.)"
+   ],
+   "medium": [
+    "map 14 x 19 cm."
+   ],
+   "notes": [
+    "Bird's-eye-view.",
+    "Indexed for points of interest.",
+    "Perspective map not drawn to scale.",
+    "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 241",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "AACR2: 651/1"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "New Orleans (La.)",
+    "United States--Louisiana--New Orleans"
+   ],
+   "title": "New Orleans, La. and its vicinity"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "75693238",
+  "location": [
+   "new orleans",
+   "louisiana",
+   "united states"
+  ],
+  "location_city": [
+   "new orleans"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "louisiana"
+  ],
+  "locations": [
+   {
+    "louisiana": "https://www.loc.gov/search/?fa=location:louisiana&fo=json"
+   },
+   {
+    "new orleans": "https://www.loc.gov/search/?fa=location:new+orleans&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "new orleans": "https://www.loc.gov/search/?fa=location_city:new+orleans&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "louisiana": "https://www.loc.gov/search/?fa=location_state:louisiana&fo=json"
+   }
+  ],
+  "medium": [
+   "map 14 x 19 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Bird's-eye-view.",
+   "Indexed for points of interest.",
+   "Perspective map not drawn to scale.",
+   "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 241",
+   "AACR2: 651/1"
+  ],
+  "number": [
+   "2026-09-02t10:48:23.400000",
+   "75693238"
+  ],
+  "number_lccn": [
+   "75693238"
+  ],
+  "number_source_modified": [
+   "2026-09-02t10:48:23.400000"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/75693238/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/75693238/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/75693238/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002410.gif",
+    "url": "https://www.loc.gov/resource/g4014n.pm002410/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 16.654613,
+  "shard": "01",
+  "shelf_id": "G4014.N5A3 1863 .W4",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "new orleans (la.)",
+   "louisiana",
+   "new orleans",
+   "aerial views",
+   "united states"
+  ],
+  "subject_headings": [
+   "New Orleans (La.)",
+   "United States--Louisiana--New Orleans"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "louisiana": "https://www.loc.gov/search/?fa=subject:louisiana&fo=json"
+   },
+   {
+    "new orleans": "https://www.loc.gov/search/?fa=subject:new+orleans&fo=json"
+   },
+   {
+    "new orleans (la.)": "https://www.loc.gov/search/?fa=subject:new+orleans+%28la.%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-09-12T14:03:19.596Z",
+  "title": "New Orleans, La. and its vicinity",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/75693238/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2012588018",
+    "http://www.loc.gov/item/2012588018/",
+    "https://search.catalog.loc.gov/instances/33b0a151-895a-56d9-be71-aec1a7b1b844",
+    "https://hdl.loc.gov/loc.gmd/g4014n.ct011151",
+    "http://www.loc.gov/resource/g4014n.ct011151/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "jackson, andrew",
+    "keane, john"
+   ],
+   "date": "1814",
+   "dates": [
+    "1814"
+   ],
+   "description": [
+    "Relief shown by hachures. Minimal level cataloging record. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2012588018/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011151.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011151.gif#h=134&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011151/full/pct:12.5/0/default.jpg#h=523&w=586",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011151/full/pct:25/0/default.jpg#h=1046&w=1173"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t05:03:57.500000",
+    "2012588018",
+    "2019-03-11t13:31:35",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 33.40155,
+   "shelf_id": "G4014.N5S42 1814 .S5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "history",
+    "military maps",
+    "new orleans",
+    "united states",
+    "maps",
+    "louisiana",
+    "new orleans, battle of, new orleans, la",
+    "war of 1812"
+   ],
+   "timestamp": "2026-04-29T16:04:39.346Z",
+   "title": "Sketch of an attack made by Majr. Genl. Jackson on a division of the British army commanded by Majr. Genl. Kean on the evening of the 23 Decr. 1814",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2012588018/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2012588019",
+    "http://www.loc.gov/item/2012588019/",
+    "https://search.catalog.loc.gov/instances/4a6c2907-9539-56bb-a887-eb68cc363905",
+    "https://hdl.loc.gov/loc.gmd/g4014n.ct011149",
+    "http://www.loc.gov/resource/g4014n.ct011149/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "latour, ars\u00e8ne lacarri\u00e8re"
+   ],
+   "date": "1815",
+   "dates": [
+    "1815"
+   ],
+   "description": [
+    "Relief shown by hachures. Minimal level cataloging record. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-04",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-04"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2012588019/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011149.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011149.gif#h=150&w=110",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011149/full/pct:12.5/0/default.jpg#h=680&w=497",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011149/full/pct:25/0/default.jpg#h=1360&w=995"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2012588019",
+    "2025-06-07t05:03:57.500000",
+    "2019-03-11t13:16:55",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 33.40155,
+   "shelf_id": "G4014.N5S42 1815 .L3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "history",
+    "military maps",
+    "new orleans",
+    "united states",
+    "maps",
+    "louisiana",
+    "new orleans, battle of, new orleans, la",
+    "war of 1812"
+   ],
+   "timestamp": "2026-04-29T16:04:39.346Z",
+   "title": "Plan of the attack and defence of the American lines below New Orleans on the 8th January 1815",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2012588019/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2012588020",
+    "http://www.loc.gov/item/2012588020/",
+    "https://search.catalog.loc.gov/instances/da5b1695-a066-50d1-8e46-3fae40d90d55",
+    "https://hdl.loc.gov/loc.gmd/g4014n.ct011150",
+    "http://www.loc.gov/resource/g4014n.ct011150/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "jackson, andrew",
+    "latour, ars\u00e8ne lacarri\u00e8re",
+    "keane, john"
+   ],
+   "date": "1814",
+   "dates": [
+    "1814"
+   ],
+   "description": [
+    "Relief shown by hachures. Minimal level cataloging record."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2012588020/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011150.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011150.gif#h=89&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011150/full/pct:12.5/0/default.jpg#h=427&w=716",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011150/full/pct:25/0/default.jpg#h=855&w=1433"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2012588020",
+    "2025-06-07t05:03:53.400000",
+    "2019-03-11t13:23:00",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 33.40155,
+   "shelf_id": "G4014.N5S42 1814 .L3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "history",
+    "military maps",
+    "new orleans",
+    "united states",
+    "maps",
+    "louisiana",
+    "new orleans, battle of, new orleans, la",
+    "war of 1812"
+   ],
+   "timestamp": "2026-04-29T16:04:39.346Z",
+   "title": "Plan of the attack made by Major Gen. Jackson on a division of the British army commanded by Major Gen J. Keane on the 23rd December 1814 at 7 o'clock at night",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2012588020/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2012588028",
+    "http://www.loc.gov/item/2012588028/",
+    "https://search.catalog.loc.gov/instances/ca4eff67-8104-5d95-9aab-3cb089d8571a",
+    "https://hdl.loc.gov/loc.gmd/g4014n.ct011152",
+    "http://www.loc.gov/resource/g4014n.ct011152/"
+   ],
+   "campaigns": [],
+   "date": "1815",
+   "dates": [
+    "1815"
+   ],
+   "description": [
+    "Relief shown by hachures. Minimal level cataloging record. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-04",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-04"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2012588028/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011152.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct011152.gif#h=150&w=140",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011152/full/pct:12.5/0/default.jpg#h=606&w=566",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct011152/full/pct:25/0/default.jpg#h=1212&w=1133"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t05:03:44.200000",
+    "2019-03-11t13:32:52",
+    "2012588028",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 33.40155,
+   "shelf_id": "G4014.N5S42 1815 .P5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "history",
+    "military maps",
+    "new orleans",
+    "united states",
+    "maps",
+    "louisiana",
+    "new orleans, battle of, new orleans, la",
+    "war of 1812"
+   ],
+   "timestamp": "2026-04-29T16:04:39.346Z",
+   "title": "Plan of an attack made by the British forces on the American lines in advance of Orleans on the 8th January 1815",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2012588028/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2012591002",
+    "http://www.loc.gov/item/2012591002/",
+    "https://search.catalog.loc.gov/instances/0a0799b6-cad4-5541-a3ef-c2771681ac61",
+    "https://hdl.loc.gov/loc.gmd/g4014n.ct007403",
+    "http://www.loc.gov/resource/g4014n.ct007403/"
+   ],
+   "campaigns": [],
+   "date": "1815",
+   "dates": [
+    "1815"
+   ],
+   "description": [
+    "Relief shown by hachures. Includes list of references. Minimal level cataloging record. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2012591002/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct007403.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct007403.gif#h=90&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct007403/full/pct:12.5/0/default.jpg#h=375&w=626",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct007403/full/pct:25/0/default.jpg#h=751&w=1252"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2012591002",
+    "2025-06-07t05:05:04.800000",
+    "2019-08-22t10:26:07",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 33.40155,
+   "shelf_id": "G4014.N5S42 1815 .M3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "history",
+    "military maps",
+    "new orleans",
+    "united states",
+    "maps",
+    "louisiana",
+    "new orleans, battle of, new orleans, la",
+    "war of 1812"
+   ],
+   "timestamp": "2026-04-29T16:05:13.002Z",
+   "title": "A map of the River Mississippi and territory adjacent to N. Orleans illustrating the military position and camp at Terre au Boeuf",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2012591002/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2012591003",
+    "http://www.loc.gov/item/2012591003/",
+    "https://search.catalog.loc.gov/instances/164a37c1-ccd4-5481-82c2-195976b0f73b",
+    "https://hdl.loc.gov/loc.gmd/g4014n.ct007414",
+    "http://www.loc.gov/resource/g4014n.ct007414/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "l'estrange, alured henry"
+   ],
+   "date": "1816",
+   "dates": [
+    "1816"
+   ],
+   "description": [
+    "Relief shown pictorially. Pen-and-ink, pencil, and watercolor. Includes references to troop locations and movements. Annotation in lower left margin: \"Found among the papers of Lt. Col. James de Lancey recd. Feb. 1867 by me L.J. de Lancey.\" Minimal level cataloging record. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-07",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-07"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2012591003/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct007414.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/ct007414.gif#h=127&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct007414/full/pct:12.5/0/default.jpg#h=837&w=985",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:ct007414/full/pct:25/0/default.jpg#h=1674&w=1971"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2012591003",
+    "2025-06-07t05:05:04.900000",
+    "2020-01-09t09:18:52",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 33.40155,
+   "shelf_id": "G4014.N5S42 1816 .L4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "history",
+    "military maps",
+    "new orleans",
+    "united states",
+    "maps",
+    "louisiana",
+    "new orleans, battle of, new orleans, la",
+    "war of 1812"
+   ],
+   "timestamp": "2026-04-29T16:05:13.002Z",
+   "title": "Plan of the attack on the American lines 5 miles in advance of New Orleans",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2012591003/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-11",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-11",
+   "catalog-split-03",
+   "main-catalog-split-03",
+   "catalog-split-04",
+   "main-catalog-split-04",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-07",
+   "main-catalog-split-07",
+   "pga",
+   "popular-graphic-arts",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "cph",
+   "catalog-split-01",
+   "miscellaneous-items-high-demand",
+   "main-catalog-split-01",
+   "main-catalog",
+   "ndnp/newspapers",
+   "united-states-newspaper-directory",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-14",
+   "main-catalog-split-14"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 13.095714807510376,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "75693238/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/75693238/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/75693238/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654975.3378296,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/90715980",
+    "http://www.loc.gov/item/90715980/",
+    "https://search.catalog.loc.gov/instances/50db8923-47ea-575f-a909-1b6e3d54bad4",
+    "https://hdl.loc.gov/loc.pnp/pga.03184",
+    "http://www.loc.gov/resource/pga.03184/",
+    "https://hdl.loc.gov/loc.pnp/cph.3g02286",
+    "http://www.loc.gov/resource/cph.3g02286/",
+    "https://hdl.loc.gov/loc.pnp/cph.3f04911",
+    "http://www.loc.gov/resource/cph.3f04911/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a13932",
+    "http://www.loc.gov/resource/cph.3a13932/",
+    "https://hdl.loc.gov/loc.gmd/g4014n.pm002411",
+    "http://www.loc.gov/resource/g4014n.pm002411/",
+    "https://www.loc.gov/pictures/item/90715980/",
+    "http://www.loc.gov/pictures/item/90715980/",
+    "https://www.loc.gov/pictures/collection/pga/item/90715980/",
+    "http://www.loc.gov/pictures/collection/pga/item/90715980/",
+    "https://hdl.loc.gov/loc.pnp/pga.03184",
+    "https://hdl.loc.gov/loc.pnp/cph.3g02286",
+    "https://hdl.loc.gov/loc.pnp/cph.3f04911",
+    "https://hdl.loc.gov/loc.pnp/cph.3a13932"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives"
+   ],
+   "date": "1885",
+   "dates": [
+    "1885"
+   ],
+   "description": [
+    "Bird's-eye view of New Orleans with the Mississippi River in the foreground; prominent building and place names are listed below the image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:39.648Z",
+   "group": [
+    "gmd.mar",
+    "pga",
+    "catalog-split-07",
+    "catalog",
+    "general-maps",
+    "popular-graphic-arts",
+    "main-catalog-split-07"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90715980/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002411.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002411.gif#h=150&w=224",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002411/full/pct:12.5/0/default.jpg#h=900&w=1344",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002411/full/pct:25/0/default.jpg#h=1800&w=2688"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "lousiana",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/90715980",
+    "sheet",
+    "90715980",
+    "2025-07-23t15:26:59.300000",
+    "http://www.loc.gov/item/11540394",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "panoramic maps",
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog",
+    "geography and map division",
+    "cities and towns"
+   ],
+   "score": 39.464077,
+   "shelf_id": "PGA - Currier & Ives--City of New Orleans ...",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "lithographs",
+    "new orleans",
+    "united states",
+    "color",
+    "bird's-eye view prints",
+    "cityscape prints",
+    "waterfronts",
+    "louisiana",
+    "steamboats"
+   ],
+   "timestamp": "2026-04-29T16:26:41.052Z",
+   "title": "The city of New Orleans, and the Mississippi River Lake Pontchartrain in distance",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90715980/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/93500720",
+    "http://www.loc.gov/item/93500720/",
+    "https://search.catalog.loc.gov/instances/e673ae59-1aa8-5522-b40e-7d30014b4c9c",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.08888",
+    "http://www.loc.gov/resource/ppmsca.08888/",
+    "https://hdl.loc.gov/loc.pnp/cph.3g02102",
+    "http://www.loc.gov/resource/cph.3g02102/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a18628",
+    "http://www.loc.gov/resource/cph.3a18628/",
+    "https://hdl.loc.gov/loc.gmd/g4014n.pm002401",
+    "http://www.loc.gov/resource/g4014n.pm002401/",
+    "https://www.loc.gov/pictures/item/93500720/",
+    "http://www.loc.gov/pictures/item/93500720/",
+    "https://www.loc.gov/pictures/collection/pga/item/93500720/",
+    "http://www.loc.gov/pictures/collection/pga/item/93500720/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachmann, john"
+   ],
+   "date": "1851",
+   "dates": [
+    "1851"
+   ],
+   "description": [
+    "Bird's-eye view of New Orleans, Louisiana with the Mississippi River in the foreground."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:58.800Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-10",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/93500720/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002401.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002401.gif#h=150&w=190",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002401/full/pct:12.5/0/default.jpg#h=1096&w=1388",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002401/full/pct:25/0/default.jpg#h=2192&w=2776"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "lousiana",
+    "united states",
+    "louisiana"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/11613160",
+    "2013-06-15t10:51:25",
+    "sheet",
+    "93500720",
+    "online resource",
+    "2025-06-06t17:46:03.600000",
+    "http://www.loc.gov/item/93500720"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "panoramic maps",
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog",
+    "geography and map division",
+    "cities and towns"
+   ],
+   "score": 39.464077,
+   "shelf_id": "PGA - Bachmann--Birds' eye view of New-Orleans",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "lithographs",
+    "new orleans",
+    "united states",
+    "color",
+    "bird's-eye view prints",
+    "cityscape prints",
+    "waterfronts",
+    "louisiana"
+   ],
+   "timestamp": "2026-04-29T16:28:04.386Z",
+   "title": "Birds' eye view of New-Orleans",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/93500720/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/98511900/",
+    "http://www.loc.gov/item/98511900/",
+    "http://www.loc.gov/pictures/item/98511900/",
+    "https://www.loc.gov/pictures/collection/cph/item/98511900/",
+    "http://www.loc.gov/pictures/collection/cph/item/98511900/",
+    "http://www.loc.gov/resource/ds.06920/",
+    "http://www.loc.gov/resource/cph.3c21125/",
+    "http://lccn.loc.gov/98511900",
+    "https://hdl.loc.gov/loc.pnp/ds.06920",
+    "https://hdl.loc.gov/loc.pnp/cph.3c21125"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ridgway, w.",
+    "ridgway, w., active",
+    "darley, felix octavius carr"
+   ],
+   "date": "1860-01-01",
+   "dates": [
+    "1860"
+   ],
+   "description": [
+    "1 print : engraving. | Print shows General Pakenham, commander of British forces, mortally wounded during the battle of New Orleans on January 8th, 1815."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-24T22:49:21.458Z",
+   "group": [
+    "cph",
+    "catalog-split-01",
+    "catalog",
+    "miscellaneous-items-high-demand",
+    "main-catalog-split-01",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98511900/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/ds/06900/06920_150px.jpg#h=127&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/ds/06900/06920r.jpg#h=543&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/ds/06900/06920v.jpg#h=869&w=1024"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "louisiana",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2014-12-08t11:50:28",
+    "http://www.loc.gov/item/11718733",
+    "98511900",
+    "http://www.loc.gov/item/98511900"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "lot 4413",
+    "prints and photographs division",
+    "miscellaneous items in high demand",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 27.560785,
+   "shelf_id": "LOT 4413-G [item] [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "new orleans, battle of, new orleans, la.",
+    "pakenham, edward michael",
+    "new orleans",
+    "united states",
+    "death & burial",
+    "wounds & injuries",
+    "engravings",
+    "casualties",
+    "louisiana",
+    "war of 1812"
+   ],
+   "timestamp": "2022-05-02T13:13:57.507Z",
+   "title": "Death of Pakenham at the Battle of New Orleans",
+   "url": "https://www.loc.gov/item/98511900/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/2024271024/"
+   ],
+   "campaigns": [],
+   "date": "1861",
+   "dates": [
+    "[1861 TO 1876]"
+   ],
+   "description": [
+    "Irregular Print began in 1861; ceased in 1876. Premiere Annee, Numero 7 (10 fevrier 1861); title from masthead (Chroniclingamerica.loc.gov, viewed January 17, 2024). Volume 1, Numero 17 (19 mars 1876) (Readex America's Historical Newspapers website, viewed August 22, 2019)."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-19T21:37:48.715Z",
+   "group": [
+    "ndnp/newspapers",
+    "united-states-newspaper-directory"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2024271024/",
+   "image_url": [],
+   "index": 4,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "louisiana",
+    "new orleans",
+    "louisiane",
+    "orl\u00e9ans",
+    "united states",
+    "la nouvelle",
+    "orleans"
+   ],
+   "number": [
+    "1112704779",
+    "2996-0606",
+    "2024271024",
+    "online resource",
+    "2026-04-13t21:30:13"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "serial and government publications division",
+    "directory of u.s. newspapers in american libraries",
+    "le dimanche (nouvelle-orl\u00e9ans [new orleans, la.]) 1861-1876 [online resource]"
+   ],
+   "publication_frequency": [
+    "irregular"
+   ],
+   "score": 25.580051,
+   "shelf_id": "ISSN RECORD AN",
+   "site": [
+    "usnd"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "louisiana",
+    "newspapers",
+    "new orleans",
+    "african american newspapers",
+    "louisiane",
+    "african american",
+    "united states",
+    "journaux",
+    "la nouvelle-orl\u00e9ans",
+    "journaux noirs am\u00e9ricains",
+    "periodical",
+    "african americans",
+    "noirs am\u00e9ricains",
+    "orleans"
+   ],
+   "timestamp": "2026-05-26T21:13:38.179Z",
+   "title": "Le dimanche",
+   "type": [
+    "title"
+   ],
+   "url": "https://www.loc.gov/item/2024271024/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/2020200433/",
+    "http://lccn.loc.gov/2020200433"
+   ],
+   "campaigns": [],
+   "date": "2019",
+   "dates": [
+    "[2019 TO 9999]"
+   ],
+   "description": [
+    "Daily Began July 1, 2019. In May 2019 The Times-Picayune was purchased by The Advocate's owners, Dathel and John Georges. Beginning July 1, 2019, the newspapers became one daily print newspaper called The Times Picayune/The New Orleans Advocate, and one website, nola.com."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-19T21:37:50.382Z",
+   "group": [
+    "ndnp/newspapers",
+    "catalog-split-00",
+    "catalog",
+    "united-states-newspaper-directory",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2020200433/",
+   "image_url": [],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana",
+    "orleans"
+   ],
+   "number": [
+    "1129564106",
+    "2690-8301",
+    "2025-06-25t14:29:29",
+    "sn87068477",
+    "2015202220",
+    "online resource",
+    "2020200433",
+    "n1129564106",
+    "2026-04-13t21:30:13"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "other_title": [
+    "Times-Picayune the New Orleans advocate"
+   ],
+   "partof": [
+    "directory of u.s. newspapers in american libraries",
+    "serial and government publications division",
+    "the times-picayune/the new orleans advocate (new orleans, la) 2019-current",
+    "catalog"
+   ],
+   "publication_frequency": [
+    "daily"
+   ],
+   "score": 25.580051,
+   "shelf_id": "Newspaper",
+   "site": [
+    "usnd",
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "newspapers",
+    "new orleans",
+    "united states",
+    "louisiana",
+    "orleans"
+   ],
+   "timestamp": "2026-05-26T20:59:11.488Z",
+   "title": "The Times-Picayune/the New Orleans advocate",
+   "type": [
+    "title"
+   ],
+   "url": "https://www.loc.gov/item/2020200433/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/2021270862/",
+    "http://lccn.loc.gov/2021270862",
+    "https://search.catalog.loc.gov/instances/1a3fddbc-9b11-5645-a6b0-b3be26f9e23c"
+   ],
+   "campaigns": [],
+   "date": "2019",
+   "dates": [
+    "[2019 TO 9999]"
+   ],
+   "description": [
+    "Daily Print began July 1, 2019. In May 2019 The Times-Picayune was purchased by The Advocate's owners, Dathel and John Georges. Beginning July 1, 2019, the newspapers became one daily print newspaper called The Times Picayune/The New Orleans Advocate, and one website, nola.com. Formed by the union of the Times-Picayune and the New Orleans Advocate. 8th Year, No. 145 (January 4, 2021) (surrogate); title from masthead. 8th Year, No. 145 (January 4, 2021) (surrogate)."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-19T21:38:01.092Z",
+   "group": [
+    "ndnp/newspapers",
+    "catalog-split-14",
+    "catalog",
+    "united-states-newspaper-directory",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2021270862/",
+   "image_url": [],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "united states",
+    "louisiana",
+    "orleans"
+   ],
+   "number": [
+    "2021270862",
+    "2025202927",
+    "2015202219",
+    "1280055655",
+    "2770-4726",
+    "2025-08-30t10:47:15",
+    "online resource",
+    "2026-04-13t21:30:13"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "other_title": [
+    "Times-Picayune the New Orleans advocate"
+   ],
+   "partof": [
+    "serial and government publications division",
+    "the times-picayune/the new orleans advocate (new orleans, la) 2019-current [online resource]",
+    "directory of u.s. newspapers in american libraries",
+    "catalog"
+   ],
+   "publication_frequency": [
+    "daily"
+   ],
+   "score": 25.580051,
+   "shelf_id": "Newspaper",
+   "site": [
+    "usnd",
+    "catalog"
+   ],
+   "subject": [
+    "new orleans (la.)",
+    "newspapers",
+    "new orleans",
+    "united states",
+    "louisiana",
+    "orleans"
+   ],
+   "timestamp": "2026-05-26T21:03:10.381Z",
+   "title": "The Times-Picayune/the New Orleans advocate",
+   "type": [
+    "title"
+   ],
+   "url": "https://www.loc.gov/item/2021270862/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 269,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002410/full/pct:12.5/0/default.jpg",
+      "width": 394
+     },
+     {
+      "height": 538,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002410/full/pct:25/0/default.jpg",
+      "width": 788
+     },
+     {
+      "height": 2152,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002410/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 1068370,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002410.jp2",
+      "width": 3152
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 7503,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002410.gif",
+      "width": 220
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 20349500,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd401/g4014/g4014n/pm002410.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd401/g4014/g4014n/pm002410.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g4014n.pm002410/"
+  }
+ ],
+ "timestamp": 1796654988433
+}

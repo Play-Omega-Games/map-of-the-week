@@ -1,0 +1,1632 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Finley, A. &amp; Young, J. H. (1824) <cite>Map of the state of New York</cite>. [Philadelphia: A. Finley] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/00554823/.",
+  "chicago": "Finley, A, and J. H Young. <cite>Map of the state of New York</cite>. [Philadelphia: A. Finley, 1824] Map. https://www.loc.gov/item/00554823/.",
+  "mla": "Finley, A, and J. H Young. <cite>Map of the state of New York</cite>. [Philadelphia: A. Finley, 1824] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/00554823/&gt;."
+ },
+ "item": {
+  "_version_": 1863820047249571840,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/00554823",
+   "http://www.loc.gov/item/00554823/",
+   "https://search.catalog.loc.gov/instances/bfc28cda-4c2b-5d6a-abc0-f1fb68e8f700",
+   "https://hdl.loc.gov/loc.gmd/g3800.ct006492",
+   "http://www.loc.gov/resource/g3800.ct006492/"
+  ],
+  "call_number": [
+   "G3800 1824 .F6"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Finley, A. (Anthony)",
+   "Young, J. H. (James Hamilton)"
+  ],
+  "contributors": [
+   {
+    "finley, a. (anthony)": "https://www.loc.gov/search/?fa=contributor:finley,+a.+%28anthony%29&fo=json"
+   },
+   {
+    "young, j. h. (james hamilton)": "https://www.loc.gov/search/?fa=contributor:young,+j.+h.+%28james+hamilton%29&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "Philad[elphi]a: A. Finley, 1824."
+  ],
+  "date": "1824",
+  "dates": [
+   {
+    "1824": "https://www.loc.gov/search/?dates=1824/1824&fo=json"
+   }
+  ],
+  "description": [
+   "Relief shown pictorially. Originally folded to ca. 15 x 9 cm. Includes note, elevation \"Profile of the levels of the Grand Erie Canal\", and statistical table. Available also through the Library of Congress Web site as a raster image. Gift; Charles D. Lothridge; Apr. 1998. LC copy darkened, stained, torn at fold lines, missing small internal sections at fold lines, presumed missing cover. Acquisitions control no.: 2000-8"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3800.ct006492"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:40:30.748Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/00554823#gmd.mar",
+   "http://lccn.loc.gov/00554823#catalog-split-11"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-11",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-11"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/00554823/",
+  "iiif_manifest_url": "https://www.loc.gov/item/00554823/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3800/g3800/ct006492.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3800/g3800/ct006492.gif#h=118&w=150",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006492/full/pct:12.5/0/default.jpg#h=649&w=827",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006492/full/pct:25/0/default.jpg#h=1298&w=1654"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3800 1824 .F6"
+   ],
+   "contributors": [
+    "Finley, A. (Anthony)",
+    "Young, J. H. (James Hamilton)"
+   ],
+   "created_published": [
+    "Philad[elphi]a: A. Finley, 1824."
+   ],
+   "date": "1824",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3800.ct006492"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Maps"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "New York (State)",
+    "Erie Canal (N.Y.)"
+   ],
+   "medium": [
+    "1 map : hand col., mounted on cardboard backing ; 42 x 53 cm."
+   ],
+   "notes": [
+    "Relief shown pictorially.",
+    "Originally folded to ca. 15 x 9 cm.",
+    "Includes note, elevation \"Profile of the levels of the Grand Erie Canal\", and statistical table.",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "Gift; Charles D. Lothridge; Apr. 1998.",
+    "LC copy darkened, stained, torn at fold lines, missing small internal sections at fold lines, presumed missing cover.",
+    "Acquisitions control no.: 2000-8"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "New York (State)--Maps",
+    "Erie Canal (N.Y.)--Charts, diagrams, etc",
+    "United States--New York (State)",
+    "United States--New York (State)--Erie Canal"
+   ],
+   "title": "Map of the state of New York"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "00554823",
+  "location": [
+   "erie canal",
+   "new york (state)",
+   "united states",
+   "new york"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_county": [
+   "erie canal"
+  ],
+  "location_state": [
+   "new york (state)"
+  ],
+  "locations": [
+   {
+    "erie canal": "https://www.loc.gov/search/?fa=location:erie+canal&fo=json"
+   },
+   {
+    "new york": "https://www.loc.gov/search/?fa=location:new+york&fo=json"
+   },
+   {
+    "new york (state)": "https://www.loc.gov/search/?fa=location:new+york+%28state%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_county": [
+   {
+    "erie canal": "https://www.loc.gov/search/?fa=location_county:erie+canal&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "new york (state)": "https://www.loc.gov/search/?fa=location_state:new+york+%28state%29&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map : hand col., mounted on cardboard backing ; 42 x 53 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Relief shown pictorially.",
+   "Originally folded to ca. 15 x 9 cm.",
+   "Includes note, elevation \"Profile of the levels of the Grand Erie Canal\", and statistical table.",
+   "Gift; Charles D. Lothridge; Apr. 1998.",
+   "LC copy darkened, stained, torn at fold lines, missing small internal sections at fold lines, presumed missing cover.",
+   "Acquisitions control no.: 2000-8"
+  ],
+  "number": [
+   "sheet",
+   "2015-10-22t06:33:21",
+   "00554823",
+   "2025-06-06t18:18:36.100000"
+  ],
+  "number_carrier_type": [
+   "sheet"
+  ],
+  "number_lccn": [
+   "00554823"
+  ],
+  "number_source_modified": [
+   "2025-06-06t18:18:36.100000",
+   "2015-10-22t06:33:21"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/00554823/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/00554823/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/00554823/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 6946,
+    "title": "general maps",
+    "url": "https://www.loc.gov/collections/general-maps/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3800/g3800/ct006492.gif",
+    "url": "https://www.loc.gov/resource/g3800.ct006492/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 17.157427,
+  "shard": "01",
+  "shelf_id": "G3800 1824 .F6",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "new york (state)",
+   "charts, diagrams, etc",
+   "united states",
+   "erie canal (n.y.)",
+   "erie canal",
+   "maps"
+  ],
+  "subject_headings": [
+   "New York (State)--Maps",
+   "Erie Canal (N.Y.)--Charts, diagrams, etc",
+   "United States--New York (State)",
+   "United States--New York (State)--Erie Canal"
+  ],
+  "subjects": [
+   {
+    "charts, diagrams, etc": "https://www.loc.gov/search/?fa=subject:charts,+diagrams,+etc&fo=json"
+   },
+   {
+    "erie canal": "https://www.loc.gov/search/?fa=subject:erie+canal&fo=json"
+   },
+   {
+    "erie canal (n.y.)": "https://www.loc.gov/search/?fa=subject:erie+canal+%28n.y.%29&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "new york (state)": "https://www.loc.gov/search/?fa=subject:new+york+%28state%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T15:41:49.387Z",
+  "title": "Map of the state of New York",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/00554823/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/00554824",
+    "http://www.loc.gov/item/00554824/",
+    "https://search.catalog.loc.gov/instances/8a7f96fb-30af-59de-9f7e-cdd30f452a20",
+    "https://hdl.loc.gov/loc.gmd/g3804e.ct006592",
+    "http://www.loc.gov/resource/g3804e.ct006592/",
+    "https://hdl.loc.gov/loc.gmd/g3804e.ct006593",
+    "http://www.loc.gov/resource/g3804e.ct006593/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "williams, william"
+   ],
+   "date": "1831",
+   "dates": [
+    "1831"
+   ],
+   "description": [
+    "\"Entered according to Act of Congress, in the year 1831, by William Williams, Northern District of New York.\" Accompanied by text: The stage, canal, and steamboat register, etc., etc., for 1831. 16 p. : statistical tables ; 13 cm. Includes insets: [Elevation] Profile of the Erie Canal -- Map of the Hudson River. Available also through the Library of Congress Web site as a raster image. Gift; Charles D. Lothridge; Apr. 1998. LC copy darkened, stained, torn at fold lines. Acquisitions control no.: 2000-9"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:18.690Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/00554824/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804e/ct006592.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804e/ct006592.gif#h=130&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804e:ct006592/full/pct:12.5/0/default.jpg#h=729&w=838",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804e:ct006592/full/pct:25/0/default.jpg#h=1458&w=1677"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york (state)",
+    "hudson river valley",
+    "united states",
+    "erie canal",
+    "new jersey",
+    "new york"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-06t18:18:36.700000",
+    "00554824",
+    "sheet",
+    "2016-11-18t13:10:53"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Williams' map of New York"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 51.889942,
+   "shelf_id": "G3801.E635 1831 .W6 MLC",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "charts, diagrams, etc",
+    "tourist maps",
+    "united states",
+    "hudson river valley (n.y. and n.j.)",
+    "hudson river valley",
+    "erie canal (n.y.)",
+    "erie canal",
+    "new jersey",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T15:41:49.387Z",
+   "title": "The tourist's map of the state of New York : compiled from the latest authorities in the Surveyor General's office",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/00554824/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2003623746",
+    "http://www.loc.gov/item/2003623746/",
+    "https://search.catalog.loc.gov/instances/b92b2357-0c4c-5710-91ce-300de95599a3",
+    "https://hdl.loc.gov/loc.gmd/g3801e.ct006503",
+    "http://www.loc.gov/resource/g3801e.ct006503/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "u.s. census bureau"
+   ],
+   "date": "2000",
+   "dates": [
+    "2000"
+   ],
+   "description": [
+    "Includes notes and graphs. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:30.748Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2003623746/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3801/g3801e/ct006503.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3801/g3801e/ct006503.gif#h=115&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3801:g3801e:ct006503/full/pct:12.5/0/default.jpg#h=313&w=408",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3801:g3801e:ct006503/full/pct:25/0/default.jpg#h=627&w=816"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york",
+    "new york (state)",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-06t20:34:30.200000",
+    "sheet",
+    "2003623746",
+    "2015-12-28t12:41:12"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 28.808697,
+   "shelf_id": "G3801.E2 2000 .U2",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "charts, diagrams, etc",
+    "statistics",
+    "united states",
+    "population density",
+    "population",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T15:45:21.732Z",
+   "title": "Census 2000, New York profile : population density by census tract",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2003623746/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2014588626",
+    "http://www.loc.gov/item/2014588626/",
+    "https://search.catalog.loc.gov/instances/e49619f6-5887-5da1-bdb4-7ffee24dbd7d",
+    "https://hdl.loc.gov/loc.gmd/g3730.fi00014",
+    "http://www.loc.gov/resource/g3730.fi000014/",
+    "http://www.loc.gov/resource/g3730.fi00014/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "vance, d. h. (david h.)",
+    "young, j. h. (james hamilton)",
+    "fillmore, millard",
+    "finley, a. (anthony)"
+   ],
+   "date": "1826",
+   "dates": [
+    "1826"
+   ],
+   "description": [
+    "Relief shown by hachures. Includes statistical tables and inset \"North part of Maine\". LC copy originally folded in cover, now lacking. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:15.187Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2014588626/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd373/g3730/g3730/fi000014.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd373/g3730/g3730/fi000014.gif#h=150&w=186",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd373:g3730:g3730:fi000014/full/pct:12.5/0/default.jpg#h=655&w=811",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd373:g3730:g3730:fi000014/full/pct:25/0/default.jpg#h=1311&w=1622"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "vermont",
+    "maine",
+    "new hampshire"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2018-04-11t16:30:04",
+    "2025-06-07t06:03:45.900000",
+    "2014588626"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 27.322247,
+   "shelf_id": "G3730 1826 .F5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new hampshire",
+    "united states",
+    "vermont",
+    "maine",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:08:35.525Z",
+   "title": "Map of Maine, New Hampshire and Vermont : compiled from the latest authorities",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2014588626/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/89694898",
+    "http://www.loc.gov/item/89694898/",
+    "https://search.catalog.loc.gov/instances/11e5f32f-2dee-56ae-9412-ae8ec0ac03f5",
+    "https://hdl.loc.gov/loc.gmd/g4080.ct011783",
+    "http://www.loc.gov/resource/g4080.ct011783/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "young, j. h. (james hamilton)",
+    "finley, a. (anthony)"
+   ],
+   "date": "1833",
+   "dates": [
+    "1833"
+   ],
+   "description": [
+    "Cover title: Ohio & Michigan. Publishers sales list affixed to inside of cover. Includes \"Profile of the Ohio and Erie Canal.\" LC copy annotated on inside front of cover: Henry W[illegible], Philadelphia, U.S., 1834. Available also through the Library of Congress Web site as a raster image. LC copy annotated on inside back of cover: #0183255, Ja 11'88, $275.00. Acquisitions control no. 2-88"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:51.217Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-13"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/89694898/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd408/g4080/g4080/ct011783.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd408/g4080/g4080/ct011783.gif#h=150&w=89",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd408:g4080:g4080:ct011783/full/pct:12.5/0/default.jpg#h=884&w=524",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd408:g4080:g4080:ct011783/full/pct:25/0/default.jpg#h=1768&w=1049"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "michigan",
+    "united states",
+    "ohio"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "89694898",
+    "sheet",
+    "2020-01-30t15:41:02",
+    "2025-06-07t18:39:11.500000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cultural landscapes",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 27.322247,
+   "shelf_id": "G4080 1833 .Y6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "michigan",
+    "maps",
+    "united states",
+    "ohio"
+   ],
+   "timestamp": "2026-04-29T16:25:47.483Z",
+   "title": "Map of Ohio and the settled parts of Michigan, 1833",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/89694898/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/89694899",
+    "http://www.loc.gov/item/89694899/",
+    "https://search.catalog.loc.gov/instances/a97b9bbe-90c6-5a16-aec8-8b823781cea7",
+    "https://hdl.loc.gov/loc.gmd/g4080.ct011785",
+    "http://www.loc.gov/resource/g4080.ct011785/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "young, j. h. (james hamilton)",
+    "finley, a. (anthony)"
+   ],
+   "date": "1834",
+   "dates": [
+    "1834"
+   ],
+   "description": [
+    "Includes \"Profile of the Ohio and Erie Canal.\" Publishers sales list affixed to verso. Available also through the Library of Congress Web site as a raster image. LC copy removed from cover, 13 x 8 cm., cover wanting."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:17.531Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/89694899/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd408/g4080/g4080/ct011785.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd408/g4080/g4080/ct011785.gif#h=150&w=107",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd408:g4080:g4080:ct011785/full/pct:12.5/0/default.jpg#h=732&w=520",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd408:g4080:g4080:ct011785/full/pct:25/0/default.jpg#h=1464&w=1040"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "michigan",
+    "united states",
+    "ohio"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2020-01-31t14:46:23",
+    "sheet",
+    "89694899",
+    "2025-06-07t18:39:11.500000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 27.322247,
+   "shelf_id": "G4080 1834 .Y6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "michigan",
+    "maps",
+    "united states",
+    "ohio"
+   ],
+   "timestamp": "2026-04-29T16:25:47.483Z",
+   "title": "Map of Ohio and the settled parts of Michigan, 1834",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/89694899/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/96680499",
+    "http://www.loc.gov/item/96680499/",
+    "https://search.catalog.loc.gov/instances/28c2b178-1ff7-538c-b510-9c7b18934421",
+    "https://hdl.loc.gov/loc.gmd/g8882c.lm000002",
+    "http://www.loc.gov/resource/g8882c.lm000002/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ashmun, j. (jehudi)",
+    "young, j. h. (james hamilton)",
+    "finley, a. (anthony)"
+   ],
+   "date": "1830",
+   "dates": [
+    "1830"
+   ],
+   "description": [
+    "\"This map of part of Africa's west coast is by the Reverend Jehudi Ashmun, a Methodist minister, skilled cartographer, agent of the American Colonization Society (ACS), and governor of Liberia from 1824 to 1828. The ACS established Liberia in 1822 as a colony for freed slaves from the United States. European merchants knew Liberia as \"the Grain Coast\" because of the great fertility of its soil. Ashmun taught American farming techniques to indigenous peoples and settlers, and worked to promote a balance between commerce and agriculture. He also promoted inland expansion, an interest that is reflected in the map, which includes information about the land, native peoples, trade, the locations of factories and proposed towns, and speculations about what lay beyond charted territory. The map also includes a detailed plan of the country's capital, Monrovia, which the ACS named after U.S. President James Monroe, who supported African-American emigration to the colony.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:16.585Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/96680499/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8882/g8882c/lm000002.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8882/g8882c/lm000002.gif#h=150&w=206",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8882:g8882c:lm000002/full/pct:12.5/0/default.jpg#h=321&w=441",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8882:g8882c:lm000002/full/pct:25/0/default.jpg#h=642&w=882"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "sierra leone",
+    "monrovia",
+    "liberia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "96680499",
+    "2022-07-14t11:25:42",
+    "sheet",
+    "2025-06-07t18:43:10.500000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "geography and map division",
+    "maps of liberia, 1830-1870",
+    "world digital library",
+    "cultural landscapes",
+    "catalog"
+   ],
+   "score": 22.28316,
+   "shelf_id": "G8882.C6 1830 .A8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "monrovia",
+    "coasts",
+    "liberia",
+    "monrovia (liberia)",
+    "maps",
+    "sierra leone"
+   ],
+   "timestamp": "2026-04-29T16:29:28.248Z",
+   "title": "Map of the West Coast of Africa from Sierra Leone to Cape Palmas, including the colony of Liberia",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/96680499/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-11",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-11",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "catalog-split-14",
+   "main-catalog-split-14",
+   "catalog-split-03",
+   "main-catalog-split-03",
+   "catalog-split-09",
+   "paprika-gdc",
+   "main-catalog-split-09",
+   "det",
+   "detroit-publishing-company",
+   "main-catalog",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-15",
+   "main-catalog-split-15",
+   "catalog-split-05",
+   "main-catalog-split-05"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 26.61702847480774,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "00554823/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/00554823/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/00554823/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654774.9625063,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/10018357",
+    "http://www.loc.gov/item/10018357/",
+    "https://search.catalog.loc.gov/instances/d481e3c0-dab7-5ff4-aa81-5e274e96386f",
+    "https://hdl.loc.gov/loc.gdc/gdclccn.10018357",
+    "https://hdl.loc.gov/loc.gmd/g3801c.ct000233",
+    "http://www.loc.gov/resource/g3801c.ct000233/",
+    "http://www.loc.gov/resource/gdc.10018357/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "rives, william cabell",
+    "eaton, amos",
+    "joseph meredith toner collection (library of congress)",
+    "van rensselaer, stephen"
+   ],
+   "date": "1824",
+   "dates": [
+    "1824"
+   ],
+   "description": [
+    "Introductory reports signed: Amos Eaton. Available also through the Library of Congress Web site as a raster image. LAC ecr 2018-09-26 update LAC knj 2021-01-11 update (1 card) LAC tnb 2021-09-09 update (1 card) LAC tnb 2022-04-13 no edits (1 card)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-11-28T14:54:15.582Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "paprika-gdc",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/10018357/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3801/g3801c/ct000233.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3801/g3801c/ct000233.gif#h=150&w=1007",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3801:g3801c:ct000233/full/pct:12.5/0/default.jpg#h=319&w=2147",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3801:g3801c:ct000233/full/pct:25/0/default.jpg#h=639&w=4295"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "erie canal",
+    "new york (state)",
+    "united states",
+    "new york"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "text/xml",
+    "text/plain",
+    "application/json",
+    "application/pdf"
+   ],
+   "number": [
+    "2026-11-19t19:27:06.800000",
+    "10018357",
+    "http://www.loc.gov/resource/gdclccn.10018357"
+   ],
+   "online_format": [
+    "image",
+    "online text",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "additional conservation and environment cartographic items",
+    "geography and map division",
+    "catalog",
+    "general collections",
+    "rare book and special collections division",
+    "selected digitized books"
+   ],
+   "score": 28.357416,
+   "shelf_id": "QE145 .E2 QE145 .E2 Copy 3 QE3 .G3 vol. 16 Copy 2 QE3 .G3 vol. 16, no. 1",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "united states",
+    "erie canal (n.y.)",
+    "geology"
+   ],
+   "timestamp": "2026-11-28T14:57:28.966Z",
+   "title": "A geological and agricultural survey of the district adjoining the Erie canal in the state of New York. Taken under the direction of the Hon. Stephen Van Rensselaer. Part I. Containing a description of the rock formations; together with a geological profile, extending from the Atlantic to Lake Erie",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/10018357/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/pictures/collection/det/item/2016794880/",
+    "http://www.loc.gov/item/2016794880/",
+    "http://www.loc.gov/pictures/item/2016794880/",
+    "https://hdl.loc.gov/loc.pnp/det.4a12121",
+    "http://www.loc.gov/resource/det.4a12121/",
+    "http://lccn.loc.gov/2016794880"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "detroit publishing co."
+   ],
+   "date": "1900-01-01",
+   "dates": [
+    "1900"
+   ],
+   "description": [
+    "1 negative : glass ; 8 x 10 in."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T22:28:41.685Z",
+   "group": [
+    "det",
+    "catalog-split-13",
+    "catalog",
+    "detroit-publishing-company",
+    "main-catalog-split-13",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2016794880/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12121_150px.jpg#h=121&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12121t.gif#h=121&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12121r.jpg#h=515&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12121v.jpg#h=825&w=1024"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york (state)",
+    "united states",
+    "erie canal",
+    "rochester",
+    "new york"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2016794880",
+    "2017-10-24t14:52:34",
+    "http://www.loc.gov/item/20090760",
+    "http://www.loc.gov/item/det1994000829/pp",
+    "http://www.loc.gov/item/2016794880"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "detroit publishing company",
+    "prints and photographs division",
+    "american memory",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 22.811323,
+   "shelf_id": "LC-D4-17931 [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "barges",
+    "united states",
+    "erie canal",
+    "rochester",
+    "canals",
+    "dry plate negatives"
+   ],
+   "timestamp": "2022-04-25T07:23:34.186Z",
+   "title": "Erie Canal, Rochester, N.Y.",
+   "url": "https://www.loc.gov/item/2016794880/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/pictures/collection/det/item/2016797468/",
+    "http://www.loc.gov/item/2016797468/",
+    "http://www.loc.gov/pictures/item/2016797468/",
+    "https://hdl.loc.gov/loc.pnp/det.4a03784",
+    "http://www.loc.gov/resource/det.4a03784/",
+    "http://lccn.loc.gov/2016797468"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "detroit publishing co.",
+    "jackson, william henry"
+   ],
+   "date": "1880-01-01",
+   "dates": [
+    "1880"
+   ],
+   "description": [
+    "1 negative : glass ; 8 x 10 in."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T22:28:55.498Z",
+   "group": [
+    "det",
+    "catalog-split-02",
+    "catalog",
+    "detroit-publishing-company",
+    "main-catalog-split-02",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2016797468/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a03000/4a03700/4a03784_150px.jpg#h=118&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a03000/4a03700/4a03784t.gif#h=118&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a03000/4a03700/4a03784r.jpg#h=505&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a03000/4a03700/4a03784v.jpg#h=808&w=1024"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york (state)",
+    "united states",
+    "erie canal",
+    "new york",
+    "little falls"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2016797468",
+    "2017-10-24t16:18:48",
+    "http://www.loc.gov/item/20093541",
+    "http://www.loc.gov/item/2016797468",
+    "http://www.loc.gov/item/det1994003425/pp"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "detroit publishing company",
+    "prints and photographs division",
+    "american memory",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 22.811323,
+   "shelf_id": "LC-D4-4018 [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "little falls",
+    "united states",
+    "erie canal",
+    "canals",
+    "dry plate negatives"
+   ],
+   "timestamp": "2022-04-25T07:33:59.673Z",
+   "title": "Erie Canal at Little Falls",
+   "url": "https://www.loc.gov/item/2016797468/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/pictures/collection/det/item/2016804085/",
+    "http://www.loc.gov/item/2016804085/",
+    "http://www.loc.gov/pictures/item/2016804085/",
+    "https://hdl.loc.gov/loc.pnp/det.4a12105",
+    "http://www.loc.gov/resource/det.4a12105/",
+    "http://lccn.loc.gov/2016804085"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "detroit publishing co."
+   ],
+   "date": "1904-01-01",
+   "dates": [
+    "1904"
+   ],
+   "description": [
+    "1 negative : glass ; 8 x 10 in."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T22:29:35.226Z",
+   "group": [
+    "det",
+    "catalog-split-02",
+    "catalog",
+    "detroit-publishing-company",
+    "main-catalog-split-02",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2016804085/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12105_150px.jpg#h=120&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12105t.gif#h=120&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12105r.jpg#h=511&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a12000/4a12100/4a12105v.jpg#h=818&w=1024"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york (state)",
+    "united states",
+    "erie canal",
+    "syracuse",
+    "new york"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2016804085",
+    "http://www.loc.gov/item/2016804085",
+    "http://www.loc.gov/item/20105544",
+    "2017-10-30t11:05:00",
+    "http://www.loc.gov/item/det1994010044/pp"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "detroit publishing company",
+    "prints and photographs division",
+    "american memory",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 22.811323,
+   "shelf_id": "LC-D4-17914 [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "united states",
+    "erie canal",
+    "commercial facilities",
+    "syracuse",
+    "canals",
+    "dry plate negatives"
+   ],
+   "timestamp": "2022-04-25T08:03:11.126Z",
+   "title": "Erie Canal at Salina Street, Syracuse, N.Y.",
+   "url": "https://www.loc.gov/item/2016804085/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/pictures/collection/det/item/2016801058/",
+    "http://www.loc.gov/item/2016801058/",
+    "http://www.loc.gov/pictures/item/2016801058/",
+    "https://hdl.loc.gov/loc.pnp/det.4a06766",
+    "http://www.loc.gov/resource/det.4a06766/",
+    "http://lccn.loc.gov/2016801058"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "detroit publishing co."
+   ],
+   "date": "1900-01-01",
+   "dates": [
+    "1900"
+   ],
+   "description": [
+    "1 negative : glass ; 8 x 10 in."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T22:29:17.145Z",
+   "group": [
+    "det",
+    "catalog-split-15",
+    "catalog",
+    "detroit-publishing-company",
+    "main-catalog-split-15",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2016801058/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a06000/4a06700/4a06766_150px.jpg#h=119&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a06000/4a06700/4a06766t.gif#h=119&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a06000/4a06700/4a06766r.jpg#h=509&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a06000/4a06700/4a06766v.jpg#h=814&w=1024"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york (state)",
+    "genesee river",
+    "united states",
+    "erie canal",
+    "rochester",
+    "new york"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/20100963",
+    "2016801058",
+    "http://www.loc.gov/item/2016801058",
+    "http://www.loc.gov/item/det1994007017/pp",
+    "2017-10-27t11:37:25"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "detroit publishing company",
+    "prints and photographs division",
+    "american memory",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 22.811323,
+   "shelf_id": "LC-D4-10847 [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "genesee river",
+    "united states",
+    "panoramic photographs",
+    "erie canal",
+    "rochester",
+    "cityscape photographs",
+    "rivers",
+    "canals",
+    "dry plate negatives"
+   ],
+   "timestamp": "2022-04-25T07:50:54.619Z",
+   "title": "Where the Erie Canal crosses the Genesee, Rochester, N.Y.",
+   "url": "https://www.loc.gov/item/2016801058/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/pictures/collection/det/item/2016799478/",
+    "http://www.loc.gov/item/2016799478/",
+    "http://www.loc.gov/pictures/item/2016799478/",
+    "https://hdl.loc.gov/loc.pnp/det.4a07761",
+    "http://www.loc.gov/resource/det.4a07761/",
+    "http://lccn.loc.gov/2016799478"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "detroit publishing co."
+   ],
+   "date": "1900-01-01",
+   "dates": [
+    "1900"
+   ],
+   "description": [
+    "1 negative : glass ; 8 x 10 in."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T22:29:06.859Z",
+   "group": [
+    "det",
+    "catalog-split-05",
+    "catalog",
+    "detroit-publishing-company",
+    "main-catalog-split-05",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2016799478/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a07000/4a07700/4a07761_150px.jpg#h=118&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a07000/4a07700/4a07761t.gif#h=118&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a07000/4a07700/4a07761r.jpg#h=503&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a07000/4a07700/4a07761v.jpg#h=805&w=1024"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york (state)",
+    "united states",
+    "erie canal",
+    "syracuse",
+    "new york"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2017-10-27t10:53:08",
+    "http://www.loc.gov/item/20099305",
+    "http://www.loc.gov/item/2016799478",
+    "2016799478",
+    "http://www.loc.gov/item/det1994005436/pp"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "detroit publishing company",
+    "prints and photographs division",
+    "american memory",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 22.811323,
+   "shelf_id": "LC-D4-12186 [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "photographic prints",
+    "reproductions",
+    "united states",
+    "erie canal",
+    "commercial facilities",
+    "syracuse",
+    "canals",
+    "dry plate negatives"
+   ],
+   "timestamp": "2022-04-25T07:41:58.781Z",
+   "title": "Erie Canal at Salina St., Syracuse, N.Y.",
+   "url": "https://www.loc.gov/item/2016799478/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 649,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006492/full/pct:12.5/0/default.jpg",
+      "width": 827
+     },
+     {
+      "height": 1298,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006492/full/pct:25/0/default.jpg",
+      "width": 1654
+     },
+     {
+      "height": 5195,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006492/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 5171230,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3800/g3800/ct006492.jp2",
+      "width": 6617
+     },
+     {
+      "height": 118,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 6874,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3800/g3800/ct006492.gif",
+      "width": 150
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 103153104,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd380/g3800/g3800/ct006492.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3800/g3800/ct006492.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3800.ct006492/"
+  }
+ ],
+ "timestamp": 1796654801579
+}

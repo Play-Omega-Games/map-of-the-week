@@ -1,0 +1,1751 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Bachelder, J. B. (1863) <cite>Map of the battlefield of Gettysburg. July 1st, 2nd, 3rd</cite>. [Boston, John B. Bachelder] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/99447492/.",
+  "chicago": "Bachelder, John B. <cite>Map of the battlefield of Gettysburg. July 1st, 2nd, 3rd</cite>. [Boston, John B. Bachelder, 1863] Map. https://www.loc.gov/item/99447492/.",
+  "mla": "Bachelder, John B. <cite>Map of the battlefield of Gettysburg. July 1st, 2nd, 3rd</cite>. [Boston, John B. Bachelder, 1863] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/99447492/&gt;."
+ },
+ "item": {
+  "_version_": 1863823366939475968,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/99447492",
+   "http://www.loc.gov/item/99447492/",
+   "https://search.catalog.loc.gov/instances/4f0681de-85b6-5c17-a80c-9b632fa98d6b",
+   "https://hdl.loc.gov/loc.gmd/g3824g.cw0326000a",
+   "http://www.loc.gov/resource/g3824g.cw0326000a/",
+   "https://hdl.loc.gov/loc.gmd/g3824g.cw0326000b",
+   "http://www.loc.gov/resource/g3824g.cw0326000b/",
+   "https://hdl.loc.gov/loc.gmd/g3824g.cw0326000c",
+   "http://www.loc.gov/resource/g3824g.cw0326000c/"
+  ],
+  "call_number": [
+   "G3824.G3S5 1863 .B34"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Bachelder, John B. (John Badger), 1825-1894"
+  ],
+  "contributors": [
+   {
+    "bachelder, john b. (john badger)": "https://www.loc.gov/search/?fa=contributor:bachelder,+john+b.+%28john+badger%29&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[Boston, John B. Bachelder, 1883]"
+  ],
+  "date": "1863",
+  "dates": [
+   {
+    "1863": "https://www.loc.gov/search/?dates=1863/1863&fo=json"
+   }
+  ],
+  "description": [
+   "New edition 1883, Positions of troops compiled by John B. Bachelder, 1876. This edition lacks any statement of publication, printing, or engraving. Description derived from published bibliography. Scale 1:12,000. LC Civil War Maps (2nd ed.), 326 Available also through the Library of Congress web site as raster image."
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3824g.cw0326000a",
+   "http://hdl.loc.gov/loc.gmd/g3824g.cw0326000b",
+   "http://hdl.loc.gov/loc.gmd/g3824g.cw0326000c"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:39:53.822Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/99447492#gmd.mar",
+   "http://lccn.loc.gov/99447492#catalog-split-00"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-00",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-00"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/99447492/",
+  "iiif_manifest_url": "https://www.loc.gov/item/99447492/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000a.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000a.gif#h=150&w=123",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000a/full/pct:12.5/0/default.jpg#h=1318&w=1078",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000a/full/pct:25/0/default.jpg#h=2637&w=2157"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3824.G3S5 1863 .B34"
+   ],
+   "contributors": [
+    "Bachelder, John B. (John Badger), 1825-1894"
+   ],
+   "created_published": [
+    "[Boston, John B. Bachelder, 1883]"
+   ],
+   "date": "1863",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3824g.cw0326000a",
+    "http://hdl.loc.gov/loc.gmd/g3824g.cw0326000b",
+    "http://hdl.loc.gov/loc.gmd/g3824g.cw0326000c"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Maps"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Gettysburg Region (Pa.)"
+   ],
+   "medium": [
+    "3 maps, col., each 74 x 71 cm."
+   ],
+   "notes": [
+    "New edition 1883, Positions of troops compiled by John B. Bachelder, 1876.",
+    "This edition lacks any statement of publication, printing, or engraving.",
+    "Description derived from published bibliography.",
+    "Scale 1:12,000.",
+    "LC Civil War Maps (2nd ed.), 326",
+    "Available also through the Library of Congress web site as raster image."
+   ],
+   "number_former_id": [
+    "https://www.loc.gov/item/99447492"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+   ],
+   "subjects": [
+    "Gettysburg, Battle of, Gettysburg, Pa., 1863--Maps",
+    "Gettysburg Region (Pa.)--Maps",
+    "United States--Pennsylvania--Gettysburg Region",
+    "Gettysburg (Pa.), Battle of, 1863"
+   ],
+   "title": "Map of the battlefield of Gettysburg. July 1st, 2nd, 3rd, 1863"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "99447492",
+  "location": [
+   "united states",
+   "pennsylvania",
+   "gettysburg region"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_county": [
+   "gettysburg region"
+  ],
+  "location_state": [
+   "pennsylvania"
+  ],
+  "locations": [
+   {
+    "gettysburg region": "https://www.loc.gov/search/?fa=location:gettysburg+region&fo=json"
+   },
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=location:pennsylvania&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_county": [
+   {
+    "gettysburg region": "https://www.loc.gov/search/?fa=location_county:gettysburg+region&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=location_state:pennsylvania&fo=json"
+   }
+  ],
+  "medium": [
+   "3 maps, col., each 74 x 71 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "New edition 1883, Positions of troops compiled by John B. Bachelder, 1876.",
+   "This edition lacks any statement of publication, printing, or engraving.",
+   "Description derived from published bibliography.",
+   "Scale 1:12,000.",
+   "LC Civil War Maps (2nd ed.), 326"
+  ],
+  "number": [
+   "http://www.loc.gov/item/99447492",
+   "99447492",
+   "2025-06-06t18:59:42.800000",
+   "2005-10-17t13:59:20"
+  ],
+  "number_former_id": [
+   "http://www.loc.gov/item/99447492"
+  ],
+  "number_lccn": [
+   "99447492"
+  ],
+  "number_source_modified": [
+   "2025-06-06t18:59:42.800000",
+   "2005-10-17t13:59:20"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/99447492/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/99447492/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/99447492/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 2338,
+    "title": "civil war maps",
+    "url": "https://www.loc.gov/collections/civil-war-maps/?fo=json"
+   },
+   {
+    "count": 4557,
+    "title": "military battles and campaigns",
+    "url": "https://www.loc.gov/collections/military-battles-and-campaigns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+  ],
+  "resources": [
+   {
+    "caption": "map 1",
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000a.gif",
+    "url": "https://www.loc.gov/resource/g3824g.cw0326000a/"
+   },
+   {
+    "caption": "map 2",
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000b.gif",
+    "url": "https://www.loc.gov/resource/g3824g.cw0326000b/"
+   },
+   {
+    "caption": "map 3",
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000c.gif",
+    "url": "https://www.loc.gov/resource/g3824g.cw0326000c/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 17.157427,
+  "shard": "01",
+  "shelf_id": "G3824.G3S5 1863 .B34",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "gettysburg (pa.), battle of",
+   "gettysburg, battle of, gettysburg, pa",
+   "gettysburg region",
+   "gettysburg region (pa.)",
+   "maps",
+   "united states",
+   "pennsylvania"
+  ],
+  "subject_headings": [
+   "Gettysburg, Battle of, Gettysburg, Pa., 1863--Maps",
+   "Gettysburg Region (Pa.)--Maps",
+   "United States--Pennsylvania--Gettysburg Region",
+   "Gettysburg (Pa.), Battle of, 1863"
+  ],
+  "subjects": [
+   {
+    "gettysburg (pa.), battle of": "https://www.loc.gov/search/?fa=subject:gettysburg+%28pa.%29,+battle+of&fo=json"
+   },
+   {
+    "gettysburg region": "https://www.loc.gov/search/?fa=subject:gettysburg+region&fo=json"
+   },
+   {
+    "gettysburg region (pa.)": "https://www.loc.gov/search/?fa=subject:gettysburg+region+%28pa.%29&fo=json"
+   },
+   {
+    "gettysburg, battle of, gettysburg, pa": "https://www.loc.gov/search/?fa=subject:gettysburg,+battle+of,+gettysburg,+pa&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=subject:pennsylvania&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:34:35.304Z",
+  "title": "Map of the battlefield of Gettysburg. July 1st, 2nd, 3rd, 1863",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/99447492/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99447491",
+    "http://www.loc.gov/item/99447491/",
+    "https://search.catalog.loc.gov/instances/f6a67943-dca3-521a-92ba-409d5388735a",
+    "https://hdl.loc.gov/loc.gmd/g3824g.cw0325000a",
+    "http://www.loc.gov/resource/g3824g.cw0325000a/",
+    "https://hdl.loc.gov/loc.gmd/g3824g.cw0325000b",
+    "http://www.loc.gov/resource/g3824g.cw0325000b/",
+    "https://hdl.loc.gov/loc.gmd/g3824g.cw0325000c",
+    "http://www.loc.gov/resource/g3824g.cw0325000c/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachelder, john b. (john badger)"
+   ],
+   "date": "1879",
+   "dates": [
+    "1879"
+   ],
+   "description": [
+    "\"Topography engraved by Julia Bien . . . N.Y. Positions & lettering by Louis E. Neuman . . . N.Y.\" \"Printed by Endicott & Co. . . . N.Y.\" The maps are entitled: First day's battle. Second day's battle. Third day's battle. \"The map is reduced from one on a scale of 200 feet to the inch, deposited in the Archives of the office of the Chief of Engineers. The survey was ordered by Brevet Major General A. A. Humphreys, Chief of Engineers, and conducted under Brevet Major General G. K. Warren, Major of Engineers.\" An extremely detailed topographic map with spot elevations and contours \"given for every change of 4 feet in elevation.\" Drainage, vegetation, roads, railroads, fences, houses with names of residents, and a detailed plan of the town of Gettysburg are shown. \"Every object is represented here as near as possible as it was at the time of the battle.\" A very minute analysis of the deployment of the various units of both armies, with the names of commanding officers, period of time spent in a particular position, and other pertinent information is given. Dotted lines and arrows indicate the movements of the troops, and the positions at various times of the day are shown by symbols explained in the legend. Description derived from published bibliography. Scale 1:12,000. LC Civil War Maps (2nd ed.), 325 Available also through the Library of Congress web site as raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:10.404Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-15",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-15"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/99447491/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0325000a.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0325000a.gif#h=150&w=116",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0325000a/full/pct:12.5/0/default.jpg#h=1344&w=1036",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0325000a/full/pct:25/0/default.jpg#h=2689&w=2073"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "gettysburg region"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "http://www.loc.gov/item/99447491",
+    "2002-12-14t20:45:44",
+    "99447491",
+    "2025-06-06t18:59:39.900000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 74.67024,
+   "shelf_id": "G3824.G3S5 1863 .B33",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "gettysburg (pa.), battle of",
+    "gettysburg, battle of, gettysburg, pa",
+    "gettysburg region",
+    "gettysburg region (pa.)",
+    "maps",
+    "united states",
+    "pennsylvania"
+   ],
+   "timestamp": "2026-04-29T16:34:35.304Z",
+   "title": "Map of the battle field of Gettysburg. July 1st, 2nd, 3rd, 1863",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99447491/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99447493",
+    "http://www.loc.gov/item/99447493/",
+    "https://search.catalog.loc.gov/instances/dda2347b-588a-5051-85ac-dedba20c6a03",
+    "https://hdl.loc.gov/loc.gmd/g3824g.cw0327000",
+    "http://www.loc.gov/resource/g3824g.cw0327000/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachelder, john b. (john badger)"
+   ],
+   "date": "1863",
+   "dates": [
+    "1863"
+   ],
+   "description": [
+    "The maps are entitled \"No. 4a. 6-8 P.M., July 2,\" \"No. 10. 4-11 A.M., July 3,\" \"No. 11. 11 A.M.-2 P.M., July 3\" and \"No. 12. 2-5 P.M., July 3.\" Detailed topographic map with spot elevations and contours \"given for every change of four feet in elevation . . . Every object is represented, as nearly as possible, as it was at the time of the battle.\" Shows drainage, vegetation, roads, railroads, fences, and houses with names of residents. Minute analysis of the movements of the cavalry units of both armies, with names of commanding officers and the period of time spent in a particular position. Dotted lines and arrows indicate the movements of the troops. The Geography and Map Division has second copies of sheets 4a, 10, and 11, each of which is marked in manuscript in the lower right corner, \"Note. Subject to change as regards the location of troops.\" Description derived from published bibliography. Scale 1:12,000. LC Civil War Maps (2nd ed.), 327 Available also through the Library of Congress web site as raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:48.490Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/99447493/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0327000.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0327000.gif#h=89&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0327000/full/pct:12.5/0/default.jpg#h=1290&w=2186",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0327000/full/pct:25/0/default.jpg#h=2580&w=4372"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "gettysburg region"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "99447493",
+    "http://www.loc.gov/item/99447493",
+    "2025-06-06t18:59:42.800000",
+    "2002-12-14t20:45:45"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 74.67024,
+   "shelf_id": "G3824.G3S5 1863 .B35",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "gettysburg (pa.), battle of",
+    "gettysburg, battle of, gettysburg, pa",
+    "gettysburg region",
+    "gettysburg region (pa.)",
+    "maps",
+    "united states",
+    "pennsylvania"
+   ],
+   "timestamp": "2026-04-29T16:34:35.304Z",
+   "title": "Map of the field of operations of Gregg's (Union) & Stuart's (Confederate) cavalry at the battle of Gettysburg, July 3, 1863",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99447493/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://hdl.loc.gov/loc.ndlpcoop/glva01.lva00068c",
+    "https://hdl.loc.gov/loc.ndlpcoop/glva01.lva00068b",
+    "https://hdl.loc.gov/loc.ndlpcoop/glva01.lva00068a",
+    "http://www.loc.gov/resource/glva01.lva00068a/",
+    "http://www.loc.gov/item/lva0000068/",
+    "http://www.loc.gov/resource/glva01.lva00068c/",
+    "http://www.loc.gov/resource/glva01.lva00068b/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "neuman, louis e.",
+    "bien, julius",
+    "united states. army. corps of engineers",
+    "bachelder, john b. (john badger)"
+   ],
+   "date": "1959-01-01",
+   "dates": [
+    "1959"
+   ],
+   "description": [
+    "\"The map is reduced from one on a scale of 200 feet to the inch, deposited in the Archives of the office of the Chief of Engineers. The survey was ordered by Brevet Major General A. A. Humphreys, Chief of Engineers, and conducted under Brevet Major General G. K. Warren, Major of Engineers.\" \"Topography engraved by Julius Bien . . . N.Y. Positions & lettering by Louis E. Neuman . . . N.Y.\" A very minute analysis of the deployment of the various units of both armies, with the names of commanding officers, period of time spent in a particular position, and other pertinent information is given. Dotted lines and arrows indicate the movements of the troops, and the positions at various times of the day are shown by symbols explained in the legend. An extremely detailed topographic map with spot elevations and contours \"given for every change of 4 feet in elevation.\" Drainage, vegetation, roads, railroads, fences, houses with names of residents, and a detailed plan of the town of Gettysburg are shown. \"Every object is represented here as near as possible as it was at the time of the battle.\" Description derived from published bibliography. From: Shaping of a battle : Gettysburg / James Stuart Montgomery. Philadelphia : Chilton Co., Book Division, 1959. Relief shown by form lines and spot heights. Reprint. Orginally published: New ed. Detroit, Mich. : U.S. Lake Survey, 1912. Similar to no. 325 (1876), LC Civil War maps (2nd ed.). The maps are entitled: First day's battle. Second day's battle. Third day's battle. The scale on the 1959 reprint maps is reduced from the stated figures: \"Scale 1:12,000. 1 inch represents 1000 feet.\" This item is in the Map Collection of the Library of Virginia; please contact the Library's Archives Research Services department for more information. Available also through the Library of Congress web site as raster image. Oct. 2002; maps 1-3 removed from book when cataloged (1959); Map Cataloging Team. Civil War Map Proj. no.: LVA00068. Conservation: Etherington Conservation Center, July 2002. Digital image available: 25 x 23 in. Map accession nos. 1757a-c. Previously filed as: 748.42 M6 1861-1865 1876 1912."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2020-09-23T17:20:46.603Z",
+   "group": [
+    "gmd_lva.mar",
+    "library-of-virginia-maps"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/lva0000068/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmdlva/glva/glva01/lva00068a.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmdlva/glva/glva01/lva00068a.gif#h=195&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmdlva:glva:glva01:lva00068a/full/pct:12.5/0/default.jpg#h=1247&w=958",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmdlva:glva:glva01:lva00068a/full/pct:25/0/default.jpg#h=2495&w=1916"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "gettysburg region"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2002-11-06t10:43:29",
+    "lva0000068"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "american memory",
+    "military battles and campaigns",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 64.582344,
+   "shelf_id": "http://www.loc.gov/item/lva0000068/",
+   "site": [
+    "ammem"
+   ],
+   "subject": [
+    "gettysburg, battle of, gettysburg, pa",
+    "united states",
+    "gettysburg region",
+    "gettysburg region (pa.)",
+    "maps",
+    "gettysburg, battle of, gettysburg, pa.",
+    "pennsylvania"
+   ],
+   "timestamp": "2022-04-30T03:06:42.687Z",
+   "title": "Map of the battle field of Gettysburg, July 1st, 2nd, 3rd 1863",
+   "url": "https://www.loc.gov/item/lva0000068/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2007630421",
+    "http://www.loc.gov/item/2007630421/",
+    "https://search.catalog.loc.gov/instances/b9f9028c-2f93-51da-8a01-9bad15269a9b",
+    "https://hdl.loc.gov/loc.gmd/g3824g.cw0322000",
+    "http://www.loc.gov/resource/g3824g.cw0322000/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachelder, john b. (john badger)"
+   ],
+   "date": "1863",
+   "dates": [
+    "1863"
+   ],
+   "description": [
+    "Inset: Plan of the Soldiers National Cemetery. Uncolored. 6 x 13 cm. Bears a \"Proof\" mark in the lower left corner. Endorsed (facsim.): \"I am perfectly satisfied with the accuracy with which the topography is delineated and the position of the troops laid down.\" [Signed] Geo. G. Meade, Maj. Gen. of Vols. comd. A. P. The reproduced signatures of A. Doubleday, John Newton, Winf. St. Hancock, D.B. Birney, Geo. Sykes, John Sedgwick, O. O. Howard, and A. S. Williams appear below the following statement: The positions of the troops of our respective commands represented upon this picture have been arranged under our immediate direction and may be relied upon as substantially corrct. Colored bird's-eye view showing the topography of the battlefield by the perspective of the drawing, shading and coloring. Drainage, vegetation, roads and streets, railroads, bridges, houses and names of residents, fences, points of interest on the battlefield, including designations of places where officers were killed or wounded, are indicated. The locations of the corps, divisions, brigades, etc. of both armies, with the names of commanding officers, are given in detail. Badge symbols are used to identify the Federal corps. The Library has 1864, 1865, and 1866 editions of the Key to Bachelder's Isometrical Drawing of the Gettysburg Battle-field, with a Brief Description of the Battle. This 10- or 12-page work, published in New York by C. A. Alvord, apparently was intended to accompany the print. Lower left half of view is torn. Description derived from published bibliography. LC Civil War Maps (2nd ed.), 322 Available also through the Library of Congress web site as raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:51.159Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2007630421/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0322000.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0322000.gif#h=150&w=211",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0322000/full/pct:12.5/0/default.jpg#h=1012&w=1422",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0322000/full/pct:25/0/default.jpg#h=2024&w=2844"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "gettysburg region"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2007630421",
+    "2007-09-06t08:56:41",
+    "2025-06-07t02:15:34.800000",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 64.582344,
+   "shelf_id": "G3824.G3S5 1863 .B321",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "gettysburg, battle of, gettysburg, pa",
+    "gettysburg region",
+    "gettysburg region (pa.)",
+    "maps",
+    "united states",
+    "pennsylvania"
+   ],
+   "timestamp": "2026-04-29T15:54:34.395Z",
+   "title": "Gettysburg battle-field. Battle fought at Gettysburg, Pa., July 1st, 2d & 3d, 1863 by the Federal and Confederate armies, commanded respectively by Genl. G. G. Meade and Genl. Robert E. Lee",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2007630421/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2007630422",
+    "http://www.loc.gov/item/2007630422/",
+    "https://search.catalog.loc.gov/instances/9528d4c9-a0a8-591e-bda2-44093b504d35",
+    "https://hdl.loc.gov/loc.gmd/g3824g.cw0323000",
+    "http://www.loc.gov/resource/g3824g.cw0323000/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachelder, john b. (john badger)"
+   ],
+   "date": "1863",
+   "dates": [
+    "1863"
+   ],
+   "description": [
+    "Inset: Plan of the Soldiers National Cemetery. Uncolored. 6 x 13 cm. Endorsed (facsim.): \"I am perfectly satisfied with the accuracy with which the topography is delineated and the position of the troops laid down.\" [Signed] Geo. G. Meade, Maj. Gen. of Vols. comd. A. P. The reproduced signatures of A. Doubleday, John Newton, Winf. St. Hancock, D.B. Birney, Geo. Sykes, John Sedgwick, O. O. Howard, and A. S. Williams appear below the following statement: The positions of the troops of our respective commands represented upon this picture have been arranged under our immediate direction and may be relied upon as substantially corrct. Bird's-eye view on tinted paper showing the topography of the battlefield by the perspective of the drawing, shading and coloring. Drainage, vegetation, roads and streets, railroads, bridges, houses and names of residents, fences, points of interest on the battlefield, including designations of places where officers were killed or wounded, are indicated. The locations of the corps, divisions, brigades, etc. of both armies, with the names of commanding officers, are given in detail. Badge symbols are used to identify the Federal corps. The Library has 1864, 1865, and 1866 editions of the Key to Bachelder's Isometrical Drawing of the Gettysburg Battle-field, with a Brief Description of the Battle. This 10- or 12-page work, published in New York by C. A. Alvord, apparently was intended to accompany the print. Item is torn in several places. Description derived from published bibliography. LC Civil War Maps (2nd ed.), 323 Available also through the Library of Congress web site as raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:35.101Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2007630422/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0323000.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0323000.gif#h=150&w=267",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0323000/full/pct:12.5/0/default.jpg#h=794&w=1413",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0323000/full/pct:25/0/default.jpg#h=1588&w=2827"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "gettysburg region"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2007630422",
+    "2007-09-07t10:29:12",
+    "2025-06-07t02:15:35.600000",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 64.582344,
+   "shelf_id": "G3824.G3S5 1863 .B322",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "gettysburg, battle of, gettysburg, pa",
+    "gettysburg region",
+    "gettysburg region (pa.)",
+    "maps",
+    "united states",
+    "pennsylvania"
+   ],
+   "timestamp": "2026-04-29T15:54:34.395Z",
+   "title": "Gettysburg battle-field. Battle fought at Gettysburg, Pa., July 1st, 2d & 3d, 1863 by the Federal and Confederate armies, commanded respectively by Genl. G. G. Meade and Genl. Robert E. Lee",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2007630422/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2007630423",
+    "http://www.loc.gov/item/2007630423/",
+    "https://search.catalog.loc.gov/instances/63af77d5-d80f-5924-92d1-62b4d8f08479",
+    "https://hdl.loc.gov/loc.gmd/g3824g.cw0324000",
+    "http://www.loc.gov/resource/g3824g.cw0324000/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachelder, john b. (john badger)"
+   ],
+   "date": "1863",
+   "dates": [
+    "1863"
+   ],
+   "description": [
+    "Inset: Plan of the Soldiers National Cemetery. Uncolored. 6 x 12 cm. Endorsed (facsim.): I have examined Col. Bachelder's isometrical drawing of teh battle field of Gettysburg and am perfectly satistifed with the accuracy with which the topography is delineated and the position of the troops laid down. [signed] Geo. G. Meade, Maj. Gen. of Vols. comd. A.P. The reproduced signatures of A. Doubleday, John Newton, Winf. St. Hancock, D.B. Birney, H.W. Slocum, Geo. Sykes, John Sedgwick, O. O. Howard, A. S. Williams, and Henry J. Hunt appear below the following statement: The positions of the troops of our respective commands represented upon this picture have been arranged under our immediate direction and may be relied upon as substantially corrct. Bird's-eye view showing the topography of the battlefield by the perspective of the drawing, shading and coloring. Drainage, vegetation, roads and streets, railroads, bridges, houses and names of residents, fences, points of interest on the battlefield, including designations of places where officers were killed or wounded, are indicated. The locations of the corps, divisions, brigades, etc. of both armies, with the names of commanding officers, are given in detail. Badge symbols are used to identify the Federal corps. The Library has 1864, 1865, and 1866 editions of the Key to Bachelder's Isometrical Drawing of the Gettysburg Battle-field, with a Brief Description of the Battle. This 10- or 12-page work, published in New York by C. A. Alvord, apparently was intended to accompany the print. Overprinted with a grid. It accompanies Bachelder's Gettysburg: What to See, and How to see It. The detailed index of this work lists the various units of the armies and gives the grid coordinates of each. It was issued in many editions of which the library has the 1873 edition and the tenth edition, 1890. Description derived from published bibliography. LC Civil War Maps (2nd ed.), 324 Available also through the Library of Congress web site as raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:47.547Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2007630423/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0324000.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0324000.gif#h=150&w=252",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0324000/full/pct:12.5/0/default.jpg#h=808&w=1357",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0324000/full/pct:25/0/default.jpg#h=1617&w=2715"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "gettysburg region"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t02:15:36.200000",
+    "2007-09-06t09:01:24",
+    "2007630423",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 64.582344,
+   "shelf_id": "G3824.G3S5 1863 .B323",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "gettysburg, battle of, gettysburg, pa",
+    "gettysburg region",
+    "gettysburg region (pa.)",
+    "maps",
+    "united states",
+    "pennsylvania"
+   ],
+   "timestamp": "2026-04-29T15:54:34.395Z",
+   "title": "Gettysburg battle-field. Battle fought at Gettysburg, Pa., July 1st, 2d & 3d, 1863 by the Federal and Confederate armies, commanded respectively by Genl. G. G. Meade and Genl. Robert E. Lee",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2007630423/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-00",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-00",
+   "catalog-split-15",
+   "main-catalog-split-15",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "gmd_lva.mar",
+   "library-of-virginia-maps",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "catalog-split-02",
+   "paprika-rbc",
+   "main-catalog-split-02",
+   "mss/mmc",
+   "miscellaneous-manuscripts-collection",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "pga",
+   "catalog-split-03",
+   "popular-graphic-arts",
+   "main-catalog-split-03",
+   "main-catalog"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 37.40257143974304,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "99447492/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/99447492/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/99447492/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654742.438419,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/02017602",
+    "http://www.loc.gov/item/02017602/",
+    "https://search.catalog.loc.gov/instances/0fa1ee0f-9beb-5c4c-a97d-f12a88217247",
+    "https://hdl.loc.gov/loc.gmd/g3860m.gct00236",
+    "http://www.loc.gov/resource/g3860m.gct00236/",
+    "https://hdl.loc.gov/loc.rbc/Kislak.02017602cp2",
+    "http://www.loc.gov/resource/rbc.2025kislak02017602cp2/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "jay i. kislak collection (library of congress)",
+    "latour, ars\u00e8ne lacarri\u00e8re"
+   ],
+   "date": "1816",
+   "dates": [
+    "1816"
+   ],
+   "description": [
+    "Shaw & Shoemaker 38034, 38035 Available also through the Library of Congress Web site as a raster image. Kislak accession no.: 1995.040.00.0003 gsl card not found 2006-09-28 vj05 LAC tnb 2020-09-24 no edits (1 card)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-13T18:10:41.506Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "paprika-rbc",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/02017602/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd386m/g3860m/g3860m/gct00236/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd386m/g3860m/g3860m/gct00236/ca000001.gif#h=268&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd386m:g3860m:g3860m:gct00236:ca000001/full/pct:12.5/0/default.jpg#h=441&w=246",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd386m:g3860m:g3860m:gct00236:ca000001/full/pct:25/0/default.jpg#h=882&w=493"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new orleans",
+    "southern states",
+    "louisiana",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "text/xml",
+    "application/pdf",
+    "application/json",
+    "text/plain"
+   ],
+   "number": [
+    "http://www.loc.gov/resource/rbc0001.2025kislak02017602cp2",
+    "02017602",
+    "2026-10-05t18:11:24.300000"
+   ],
+   "online_format": [
+    "image",
+    "online text",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "rare book and special collections division",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "rare book selections",
+    "jay i. kislak collection"
+   ],
+   "score": 19.12162,
+   "shelf_id": "E355.6 .L35 G1281.S42 L3 1816 E355.6 .L35 Copy 2",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "louisiana",
+    "history",
+    "new orleans",
+    "naval operations",
+    "southern states",
+    "maps",
+    "united states",
+    "new orleans, battle of, new orleans, la",
+    "war of 1812"
+   ],
+   "timestamp": "2026-10-13T18:13:50.354Z",
+   "title": "Historical memoir of the war in West Florida and Louisiana in 1814-15 : with an atlas",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/02017602/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/03003452",
+    "http://www.loc.gov/item/03003452/",
+    "https://search.catalog.loc.gov/instances/fd6ad594-05f2-5941-a2de-0228a507ac19",
+    "https://hdl.loc.gov/loc.gmd/g3701sm.gcw0099000",
+    "http://www.loc.gov/resource/g3701sm.gcw0099000/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "moodey, john s. (john sheldon)",
+    "davis, george b. (george breckenridge)",
+    "lazelle, h. m. (henry martyn)",
+    "scott, robert n. (robert nicholson)",
+    "united states. war records office",
+    "perry, leslie j.",
+    "united states. congress. house",
+    "united states. record and pension office",
+    "ainsworth, fred c. (fred crayton)",
+    "united states. war department",
+    "kirkley, joseph w. (joseph william)",
+    "cowles, calvin d. (calvin duvall)"
+   ],
+   "date": "1880",
+   "dates": [
+    "1880"
+   ],
+   "description": [
+    "Found also in the House Miscellaneous documents of the 52d to the 56th Congress. Each number has special index. Inserted in each volume: Additions and corrections ... Washington, Govt. Print. Off., 1902. Series 1, v. 1-53, series 3, v. 1-5, and series 4, v. 1-3 include \"Alternate designations of organizations mentioned.\" Vol. 54-55 of series 1 [serial no. 112-113] \"have not been published, and no material for them is in hand.\" cf. General index, p. xi. Series 2, v. 1 [serial no. 114] with imprint 1894, was not issued until 1898. Edited in the War Records Office, 1880-July 1899; in the Record and Pension Office, July 1899-1901. Robert N. Scott compiled and edited v. 1-18, 1880-87, and also collected the greater part of the material for v. 19-36, 1887-91. After his death in 1887 the work was continued by Henry M. Lazelle, 1887-89, and by a board of publication, 1889-99, consisting of George B. Davis, 1889-97, Leslie J. Perry, 1889-99, Joseph W. Kirkley, 1889-99, and Fred C. Ainsworth, 1898-99; from 1899-1901 edited by Fred C. Ainsworth and Joesph W. Kirkley. Supplemented by: \"Atlas to accompany the official records of the Union and Confederate armies. Pub. under te direction of the ... secretaries of war, by Maj. George B. Davis ... Mr. Leslie J. Perry ... Mr. Joseph W. Kirkley ... board of publicaton. Comp. by Capt. Calvin D. Cowles ...\" (3 v. CLXXV (i.e. 178) fold. pl. (incl. illus., maps, plans) 48 x 40 cm.) published: Washington, Govt. Print. Off., 1891-95. CALL NUMBER: G1201.S5U6 1891. Plates part colored. Issued in 37 parts. Assigned no. 261 of House Miscellaneous documents, v. 40, 52d Cong., 1st sess. (serial no. 2998). Documnet number does not appear i this copy; in other copies it appears in binder's title but not on t.-p. Inserted: ... Additions and corrections ... Washington, Govt. Print. Off., 1902. 2 p. 23 cm. CONTENTS: pl. 1-135c. Military operations inthe field.--pl. 136-161. General topographical map.--pl. 161-171. Military divisions and departments.--pl. 172-175. Miscellaneous. Library of Congress. Civil War maps (2nd ed.), 99 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:56.558Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/03003452/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd370m/g3701m/g3701sm/gcw0099000/cwa00001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd370m/g3701m/g3701sm/gcw0099000/cwa00001.gif#h=179&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370m:g3701m:g3701sm:gcw0099000:cwa00001/full/pct:12.5/0/default.jpg#h=683&w=573",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370m:g3701m:g3701sm:gcw0099000:cwa00001/full/pct:25/0/default.jpg#h=1366&w=1146"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "confederate states of america",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-02-06t15:57:39.900000",
+    "03003452"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Also known as: Official records of the Union and Confederate armies"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 17.313528,
+   "shelf_id": "E464 .U6 G1201.S5 U6 1891",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "civil war",
+    "confederate states of america",
+    "atlases",
+    "sources",
+    "regimental histories",
+    "maps",
+    "united states"
+   ],
+   "timestamp": "2026-04-29T15:42:50.105Z",
+   "title": "The War of the Rebellion: a compilation of the official records of the Union and Confederate armies",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/03003452/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/mm78004984",
+    "http://www.loc.gov/item/mm78004984/",
+    "https://search.catalog.loc.gov/instances/7e0a0969-230b-5630-9a1f-16867d531f56",
+    "https://hdl.loc.gov/loc.mss/mssmmc.00140300883",
+    "http://www.loc.gov/resource/mssmmc.00140300883/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "alexander, edward porter"
+   ],
+   "description": [
+    "Correspondence, historical narrative, poem, military passes, parole, and map, most of which were removed from a scrapbook kept by Alexander, chief of artillery in the Confederate Army. Includes notes sent between Alexander and General James Longstreet and copies of notes from Alexander to General George E. Pickett during the battle of Gettysburg; an invitation from Mary Randolph Custis Lee; map of the James River that belonged to Gen. Robert E. Lee; and typescript of Alexander's memoir of the Knoxville campaign, 1863-1865."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-20T13:51:28.705Z",
+   "group": [
+    "mss/mmc",
+    "catalog-split-02",
+    "catalog",
+    "miscellaneous-manuscripts-collection",
+    "main-catalog-split-02"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/mm78004984/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:mss:mssmmc:00:14:03:00:88:3:00140300883:0001/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:mss:mssmmc:00:14:03:00:88:3:00140300883:0001/full/pct:6.25/0/default.jpg#h=289&w=214",
+    "https://tile.loc.gov/image-services/iiif/service:mss:mssmmc:00:14:03:00:88:3:00140300883:0001/full/pct:12.5/0/default.jpg#h=579&w=428",
+    "https://tile.loc.gov/image-services/iiif/service:mss:mssmmc:00:14:03:00:88:3:00140300883:0001/full/pct:25/0/default.jpg#h=1158&w=857",
+    "https://tile.loc.gov/image-services/iiif/service:mss:mssmmc:00:14:03:00:88:3:00140300883:0001/full/pct:50/0/default.jpg#h=2316&w=1715",
+    "https://tile.loc.gov/image-services/iiif/service:mss:mssmmc:00:14:03:00:88:3:00140300883:0001/full/pct:100/0/default.jpg#h=4633&w=3431"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "tennessee",
+    "virginia",
+    "united states",
+    "knoxville",
+    "james river",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "application/pdf",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "mm78004984",
+    "2026-05-27t14:50:58.600000"
+   ],
+   "online_format": [
+    "pdf",
+    "image"
+   ],
+   "original_format": [
+    "manuscript/mixed material",
+    "collection"
+   ],
+   "partof": [
+    "miscellaneous manuscripts collection",
+    "catalog",
+    "manuscript division"
+   ],
+   "score": 16.16581,
+   "shelf_id": "http://lccn.loc.gov/mm78004984",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "knoxville (tenn.)",
+    "army",
+    "pennsylvania",
+    "robert edward)",
+    "lee, robert e.",
+    "civil war",
+    "artillery",
+    "george edward)",
+    "campaigns",
+    "maps",
+    "tennessee",
+    "lee, mary randolph custis",
+    "correspondence",
+    "gettysburg, battle of, gettysburg, pa",
+    "personal narratives, confederate",
+    "pickett, george e.",
+    "james river (va.)",
+    "confederate states of america",
+    "longstreet, james",
+    "united states"
+   ],
+   "timestamp": "2026-06-20T13:52:25.307Z",
+   "title": "Edward Porter Alexander papers, 1854-1865",
+   "type": [
+    "manuscript"
+   ],
+   "url": "https://www.loc.gov/item/mm78004984/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/02008002",
+    "http://www.loc.gov/item/02008002/",
+    "https://search.catalog.loc.gov/instances/40cdac6c-ecf8-5db6-bd39-657b22ea8d7a",
+    "http://name.umdl.umich.edu/ADH1254",
+    "https://hdl.loc.gov/loc.gmd/g3701sm.gcw0037800",
+    "http://www.loc.gov/resource/g3701sm.gcw0037800/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "fisher, richard swainson"
+   ],
+   "date": "1863",
+   "dates": [
+    "1863"
+   ],
+   "description": [
+    "LC copy imperfect: maps [1] and [10] lacking. LC cover title: Chronological history of the Civil War in America and hand atlas of the slave states. (Cover title is now missing from the Library of Congress copy.) Library of Congress. Civil War maps (2nd ed.), 37.8 Phillips, 1350 A digital reproduction made from a copy held by the University of Michigan is available from the University of Michigan's Making of America Web site. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:03.430Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/02008002/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd370m/g3701m/g3701sm/gcw0037800/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd370m/g3701m/g3701sm/gcw0037800/ca000001.gif#h=150&w=212",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370m:g3701m:g3701sm:gcw0037800:ca000001/full/pct:12.5/0/default.jpg#h=398&w=564",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370m:g3701m:g3701sm:gcw0037800:ca000001/full/pct:25/0/default.jpg#h=796&w=1128"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-01-08t21:27:02.400000",
+    "02008002"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 14.4803295,
+   "shelf_id": "E468.3 .F53",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "civil war",
+    "united states",
+    "history"
+   ],
+   "timestamp": "2026-04-29T15:42:12.187Z",
+   "title": "A chronological history of the civil war in America",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/02008002/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/war22000080",
+    "http://www.loc.gov/item/war22000080/",
+    "https://search.catalog.loc.gov/instances/eeb3df04-0ba2-56f6-983e-17938263b0d4",
+    "https://hdl.loc.gov/loc.gmd/g3701sm.gcw0087200",
+    "http://www.loc.gov/resource/g3701sm.gcw0087200/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "steele, matthew forney"
+   ],
+   "date": "1909",
+   "dates": [
+    "1909"
+   ],
+   "description": [
+    "On verso of t.-p.: War Department. Document no. 324. Office of the Chief of Staff. \"These volumes represent a part of my three years' work as lecturer in military history at the Army Service Schools at Fort Leavenworth.\"--Author's pref. LC Civil War maps (2nd ed.), 87.2 Phillips, 10669 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:51.841Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/war22000080/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd370m/g3701m/g3701sm/gcw0087200/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd370m/g3701m/g3701sm/gcw0087200/ca000001.gif#h=254&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370m:g3701m:g3701sm:gcw0087200:ca000001/full/pct:12.5/0/default.jpg#h=322&w=190",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370m:g3701m:g3701sm:gcw0087200:ca000001/full/pct:25/0/default.jpg#h=645&w=381"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "war22000080",
+    "1850227",
+    "2025-06-08t04:04:47.300000",
+    "2020-04-13t06:43:04"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division",
+    "civil war maps"
+   ],
+   "score": 14.4803295,
+   "shelf_id": "U1 .U76 no. 13 E181 .S85",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "battles",
+    "history, military",
+    "history",
+    "civil war",
+    "tactics",
+    "campaigns",
+    "united states"
+   ],
+   "timestamp": "2026-04-29T16:39:28.467Z",
+   "title": "American campaigns,",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/war22000080/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2013645392/",
+    "http://www.loc.gov/item/2013645392/",
+    "http://www.loc.gov/pictures/item/2013645392/",
+    "https://www.loc.gov/pictures/collection/pga/item/2013645392/",
+    "http://www.loc.gov/pictures/collection/pga/item/2013645392/",
+    "http://www.loc.gov/resource/cph.3a12469/",
+    "http://lccn.loc.gov/2013645392",
+    "https://hdl.loc.gov/loc.pnp/cph.3a12469"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "hall, henry bryan",
+    "walker, james",
+    "hall, henry bryan, active",
+    "bachelder, john b. (john badger)"
+   ],
+   "date": "1876-01-01",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "1 print on chine coll\u00e9 : engraving ; 36.6 x 89.9 cm (image), 63.7 x 116.2 cm (sheet) | Print shows a panoramic view of the battlefield with Union soldiers in the foreground during the heat of battle."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-06-28T22:41:17.298Z",
+   "group": [
+    "pga",
+    "catalog-split-03",
+    "catalog",
+    "popular-graphic-arts",
+    "main-catalog-split-03",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2013645392/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a12000/3a12400/3a12469_150px.jpg#h=60&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a12000/3a12400/3a12469t.gif#h=60&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a12000/3a12400/3a12469r.jpg#h=257&w=640"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "gettysburg",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2013645392",
+    "2013-06-10t08:49:19",
+    "http://www.loc.gov/item/17642415"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 14.39913,
+   "shelf_id": "PGA - Hall (H.B., Jr.)--Gettysburg ... (E size) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "gettysburg",
+    "union",
+    "history",
+    "civil war",
+    "campaigns & battles",
+    "soldiers",
+    "united states",
+    "chine coll\u00e9 prints",
+    "trial proofs",
+    "engravings",
+    "gettysburg, battle of, gettysburg, pa.",
+    "pennsylvania"
+   ],
+   "timestamp": "2022-05-01T00:17:44.287Z",
+   "title": "Gettysburg. Repulse of Longstreet's assault",
+   "url": "https://www.loc.gov/item/2013645392/"
+  }
+ ],
+ "resources": [
+  {
+   "caption": "map 1",
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1318,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000a/full/pct:12.5/0/default.jpg",
+      "width": 1078
+     },
+     {
+      "height": 2637,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000a/full/pct:25/0/default.jpg",
+      "width": 2157
+     },
+     {
+      "height": 10548,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000a/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 21639175,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000a.jp2",
+      "width": 8630
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 7503,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000a.gif",
+      "width": 123
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 273088276,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd382/g3824/g3824g/cw0326000aZ.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000a.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3824g.cw0326000a/"
+  },
+  {
+   "caption": "map 2",
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1314,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000b/full/pct:12.5/0/default.jpg",
+      "width": 1071
+     },
+     {
+      "height": 2628,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000b/full/pct:25/0/default.jpg",
+      "width": 2142
+     },
+     {
+      "height": 10512,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000b/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 22804004,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000b.jp2",
+      "width": 8570
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 6809,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000b.gif",
+      "width": 122
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 270264076,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd382/g3824/g3824g/cw0326000bZ.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000b.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3824g.cw0326000b/"
+  },
+  {
+   "caption": "map 3",
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1311,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000c/full/pct:12.5/0/default.jpg",
+      "width": 1059
+     },
+     {
+      "height": 2622,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000c/full/pct:25/0/default.jpg",
+      "width": 2119
+     },
+     {
+      "height": 10489,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000c/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 21243522,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000c.jp2",
+      "width": 8476
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 7558,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000c.gif",
+      "width": 121
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 266714848,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd382/g3824/g3824g/cw0326000cZ.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824g/cw0326000c.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3824g.cw0326000c/"
+  }
+ ],
+ "timestamp": 1796654779841
+}

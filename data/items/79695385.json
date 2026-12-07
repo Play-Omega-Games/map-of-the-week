@@ -1,0 +1,1633 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Graphic Company. (1876) <cite>Grand bird's-eye view of the Centennial Exhibition grounds and the surrounding country: showing the exact location of every building connected with the great international exposition, drawn in crayon from official topographic surveys made expressly for the Daily Graphic</cite>. [New York: The Co] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/79695385/.",
+  "chicago": "Graphic Company. <cite>Grand bird's-eye view of the Centennial Exhibition grounds and the surrounding country: showing the exact location of every building connected with the great international exposition, drawn in crayon from official topographic surveys made expressly for the Daily Graphic</cite>. [New York: The Co, 1876] Map. https://www.loc.gov/item/79695385/.",
+  "mla": "Graphic Company. <cite>Grand bird's-eye view of the Centennial Exhibition grounds and the surrounding country: showing the exact location of every building connected with the great international exposition, drawn in crayon from official topographic surveys made expressly for the Daily Graphic</cite>. [New York: The Co, 1876] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/79695385/&gt;."
+ },
+ "item": {
+  "_version_": 1863822405374312448,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/79695385",
+   "http://www.loc.gov/item/79695385/",
+   "https://search.catalog.loc.gov/instances/6594bed1-fa41-52e6-859c-34d72b9b4030",
+   "https://hdl.loc.gov/loc.gmd/g3824p.pm008293",
+   "http://www.loc.gov/resource/g3824p.pm008293/"
+  ],
+  "call_number": [
+   "G3824.P5:2P35A3 1876  .G7"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Graphic Company"
+  ],
+  "contributors": [
+   {
+    "graphic company": "https://www.loc.gov/search/?fa=contributor:graphic+company&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "N[ew] Y[ork] : The Co., [1876]"
+  ],
+  "date": "1876",
+  "dates": [
+   {
+    "1876": "https://www.loc.gov/search/?dates=1876/1876&fo=json"
+   }
+  ],
+  "description": [
+   "Folded title: Bird's eye view of the Centennial grounds and map of Philadelphia from the Daily Graphic of May 4th and 9th. Oriented with north toward the lower right. Indexed. \"A comprehensive distance map of the city of Philadelphia\" and advertisement on verso. Perspective map not drawn to scale. Available also through the Library of Congress Web site as a raster image. AACR2"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3824p.pm008293"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:39:48.490Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/79695385#gmd.mar",
+   "http://lccn.loc.gov/79695385#catalog-split-04"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-04",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-04"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/79695385/",
+  "iiif_manifest_url": "https://www.loc.gov/item/79695385/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008293.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008293.gif#h=150&w=215",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008293/full/pct:12.5/0/default.jpg#h=1078&w=1546",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008293/full/pct:25/0/default.jpg#h=2156&w=3092"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3824.P5:2P35A3 1876  .G7"
+   ],
+   "contributors": [
+    "Graphic Company"
+   ],
+   "created_published": [
+    "N[ew] Y[ork] : The Co., [1876]"
+   ],
+   "date": "1876",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3824p.pm008293"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "language": [
+    "eng"
+   ],
+   "medium": [
+    "1 map ; 64 x 97 cm. fold. to 53 x 38 cm."
+   ],
+   "notes": [
+    "Folded title: Bird's eye view of the Centennial grounds and map of Philadelphia from the Daily Graphic of May 4th and 9th.",
+    "Oriented with north toward the lower right.",
+    "Indexed.",
+    "\"A comprehensive distance map of the city of Philadelphia\" and advertisement on verso.",
+    "Perspective map not drawn to scale.",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "AACR2"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Centennial Exhibition--(1876 :--Philadelphia, Pa.)--Aerial views",
+    "United States--Pennsylvania--Centennial Exhibition (1876 : Philadelphia)"
+   ],
+   "title": "Grand bird's-eye view of the Centennial Exhibition grounds and the surrounding country : showing the exact location of every building connected with the great international exposition, drawn in crayon from official topographic surveys made expressly for the Daily Graphic"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "79695385",
+  "location": [
+   "united states",
+   "pennsylvania",
+   "centennial exhibition (1876 : philadelphia)"
+  ],
+  "location_city": [
+   "centennial exhibition (1876 : philadelphia)"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "pennsylvania"
+  ],
+  "locations": [
+   {
+    "centennial exhibition (1876 : philadelphia)": "https://www.loc.gov/search/?fa=location:centennial+exhibition+%281876+:+philadelphia%29&fo=json"
+   },
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=location:pennsylvania&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "centennial exhibition (1876 : philadelphia)": "https://www.loc.gov/search/?fa=location_city:centennial+exhibition+%281876+:+philadelphia%29&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=location_state:pennsylvania&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map ; 64 x 97 cm. fold. to 53 x 38 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Folded title: Bird's eye view of the Centennial grounds and map of Philadelphia from the Daily Graphic of May 4th and 9th.",
+   "Oriented with north toward the lower right.",
+   "Indexed.",
+   "\"A comprehensive distance map of the city of Philadelphia\" and advertisement on verso.",
+   "Perspective map not drawn to scale.",
+   "AACR2"
+  ],
+  "number": [
+   "79695385",
+   "2025-06-07t18:33:28.700000",
+   "2002-12-14t18:45:58"
+  ],
+  "number_lccn": [
+   "79695385"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:33:28.700000",
+   "2002-12-14t18:45:58"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/79695385/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/79695385/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/79695385/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008293.gif",
+    "url": "https://www.loc.gov/resource/g3824p.pm008293/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 17.157413,
+  "shard": "01",
+  "shelf_id": "G3824.P5:2P35A3 1876 .G7",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "pennsylvania",
+   "united states",
+   "philadelphia, pa.)",
+   "aerial views",
+   "centennial exhibition (1876 : philadelphia)",
+   "centennial exhibition"
+  ],
+  "subject_headings": [
+   "Centennial Exhibition--(1876 :--Philadelphia, Pa.)--Aerial views",
+   "United States--Pennsylvania--Centennial Exhibition (1876 : Philadelphia)"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "centennial exhibition": "https://www.loc.gov/search/?fa=subject:centennial+exhibition&fo=json"
+   },
+   {
+    "centennial exhibition (1876 : philadelphia)": "https://www.loc.gov/search/?fa=subject:centennial+exhibition+%281876+:+philadelphia%29&fo=json"
+   },
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=subject:pennsylvania&fo=json"
+   },
+   {
+    "philadelphia, pa.)": "https://www.loc.gov/search/?fa=subject:philadelphia,+pa.%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:19:18.227Z",
+  "title": "Grand bird's-eye view of the Centennial Exhibition grounds and the surrounding country : showing the exact location of every building connected with the great international exposition, drawn in crayon from official topographic surveys made expressly for the Daily Graphic",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/79695385/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/96686300",
+    "http://www.loc.gov/item/96686300/",
+    "https://search.catalog.loc.gov/instances/e1a01791-8d97-5d24-b4d1-5967cfb1482f",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008294",
+    "http://www.loc.gov/resource/g3824p.pm008294/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "r. newell & son",
+    "harper & brothers",
+    "davis, theodore r."
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Bird's-eye view of fairgrounds. Oriented with north toward the lower left. In upper margin: Supplement to Harper's weekly, September 30, 1876. Originally catalogued in book collection under LC classification: T825.A2G8. Title panel on verso of cloth backing. Available also through the Library of Congress Web site as a raster image. LC copy somewhat soiled esp. in margins, worn along fold lines, missing 2nd part (?) of title panel."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:07.840Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/96686300/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008294.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008294.gif#h=150&w=223",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008294/full/pct:12.5/0/default.jpg#h=819&w=1219",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008294/full/pct:25/0/default.jpg#h=1639&w=2439"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "centennial exhibition (1876 : philadelphia)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "96686300",
+    "2025-06-07t18:43:37.700000",
+    "2016-03-01t11:21:33"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Panel title: Guide to the Centennial",
+    "Bird's-eye view of the Centennial grounds",
+    "Guide to the Centennial"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 49.26634,
+   "shelf_id": "G3824.P5:2P35A3 1876 .H3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "united states",
+    "aerial views",
+    "centennial exhibition (1876 : philadelphia, pa.)",
+    "centennial exhibition (1876 : philadelphia)"
+   ],
+   "timestamp": "2026-04-29T16:29:55.589Z",
+   "title": "The Centennial--balloon view of the grounds : [Centennial Exhibition at Philadelphia, 1876]",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/96686300/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/79695383",
+    "http://www.loc.gov/item/79695383/",
+    "https://search.catalog.loc.gov/instances/99e6d67d-5c7d-5905-b7ab-82a1c0eb6512",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm020551",
+    "http://www.loc.gov/resource/g3824p.pm020551/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "smirke, sydney"
+   ],
+   "date": "1875",
+   "dates": [
+    "1875"
+   ],
+   "description": [
+    "Oriented with north to the left. Indexed for points of interest. Perspective map not drawn to scale. Available also through the Library of Congress Web site as a raster image. AACR2: 611"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:34.634Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/79695383/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm020551.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm020551.gif#h=93&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm020551/full/pct:12.5/0/default.jpg#h=664&w=1071",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm020551/full/pct:25/0/default.jpg#h=1329&w=2142"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "philadelphia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2017-11-09t13:52:38",
+    "2025-06-07t18:33:28.800000",
+    "79695383"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 40.939957,
+   "shelf_id": "G3824.P5:2P35A3 1876 .S61",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "united states",
+    "philadelphia, pa.)",
+    "philadelphia",
+    "aerial views",
+    "centennial exhibition",
+    "philadelphia (pa.)"
+   ],
+   "timestamp": "2026-04-29T16:19:18.227Z",
+   "title": "Bird's eye view, centennial exhibition buildings & grounds, Philad'a",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/79695383/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/79695384",
+    "http://www.loc.gov/item/79695384/",
+    "https://search.catalog.loc.gov/instances/5bd91cd8-9714-531e-9acd-64c2ffb13ec5",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm020549",
+    "http://www.loc.gov/resource/g3824p.pm020549/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "hensel, d.",
+    "inger, christian"
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Oriented with north toward the lower left. Panorama. Shows the Centennial International Exhibition grounds. Includes text. Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:42.645Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/79695384/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm020549.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm020549.gif#h=109&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm020549/full/pct:12.5/0/default.jpg#h=816&w=1128",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm020549/full/pct:25/0/default.jpg#h=1633&w=2256"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "philadelphia",
+    "philadephia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2017-11-09t13:50:16",
+    "2025-06-07t18:33:28.900000",
+    "79695384"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 40.939957,
+   "shelf_id": "G3824.P5:2P35A35 1876 .I5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "united states",
+    "philadelphia, pa.)",
+    "aerial views",
+    "philadephia",
+    "centennial exhibition",
+    "philadelphia (pa.)"
+   ],
+   "timestamp": "2026-04-29T16:19:18.227Z",
+   "title": "Philadelphia, 1876 : chromatic view",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/79695384/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2015585060",
+    "http://www.loc.gov/item/2015585060/",
+    "https://search.catalog.loc.gov/instances/08af2c9c-9037-59c9-a69f-f21304e72862",
+    "https://hdl.loc.gov/loc.gmd/g3824b.pm020528",
+    "http://www.loc.gov/resource/g3824b.pm020528/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bailey, o. h. (oakley hoopes)",
+    "strobridge & co. lith"
+   ],
+   "date": "1878",
+   "dates": [
+    "1878"
+   ],
+   "description": [
+    "Aerial view of the boroughs of Bethlehem and South Bethlehem (merged in 1917 to form the City of Bethlehem). Relief shown by shading and landform drawings. Oriented with north toward the upper left. LC copy imperfect: Darkened, partly water-stained, fold-lined, missing small sections along sheet edges. Includes separate indexes to points-of-interest for Bethlehem and South Bethlehem. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:46.170Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2015585060/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824b/pm020528.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824b/pm020528.gif#h=116&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824b:pm020528/full/pct:12.5/0/default.jpg#h=804&w=1040",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824b:pm020528/full/pct:25/0/default.jpg#h=1609&w=2080"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "bethlehem",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t06:33:24.800000",
+    "2015-06-22t12:56:33",
+    "2015585060",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 27.660526,
+   "shelf_id": "G3824.B5A3 1878 .B3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "bethlehem (pa.)",
+    "pennsylvania",
+    "united states",
+    "aerial views",
+    "bethlehem"
+   ],
+   "timestamp": "2026-04-29T16:08:51.916Z",
+   "title": "Birds-eye view of the Bethlehems, Pa",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2015585060/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2015585070",
+    "http://www.loc.gov/item/2015585070/",
+    "https://search.catalog.loc.gov/instances/931da47c-5e69-51d4-9bf1-638160e11897",
+    "https://hdl.loc.gov/loc.gmd/g3824c.pm020529",
+    "http://www.loc.gov/resource/g3824c.pm020529/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "c.h. vogt (firm)",
+    "fowler & bailey",
+    "american oleograph co"
+   ],
+   "date": "1873",
+   "dates": [
+    "1873"
+   ],
+   "description": [
+    "Aerial view of the borough of Catasauqua (Pa.). Relief shown by shading and landform drawings. Oriented with north toward the upper left. LC copy imperfect: Brittle, darkened at edges, torn at edges, taped on verso. Includes index to points-of-interest. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:03.430Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2015585070/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824c/pm020529.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824c/pm020529.gif#h=111&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824c:pm020529/full/pct:12.5/0/default.jpg#h=562&w=760",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824c:pm020529/full/pct:25/0/default.jpg#h=1125&w=1520"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "catasauqua",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t06:33:25.700000",
+    "2015-06-22t12:57:27",
+    "2015585070",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 27.660526,
+   "shelf_id": "G3824.C34A3 1873 .F6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "catasauqua (pa.)",
+    "united states",
+    "catasauqua",
+    "aerial views"
+   ],
+   "timestamp": "2026-04-29T16:08:51.916Z",
+   "title": "Catasauqua, Pa",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2015585070/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2012585020",
+    "http://www.loc.gov/item/2012585020/",
+    "https://search.catalog.loc.gov/instances/9d3e34c1-dcf9-5c9e-b919-7b753a8259d1",
+    "https://hdl.loc.gov/loc.gmd/g3824w.pm020510",
+    "http://www.loc.gov/resource/g3824w.pm020510/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bailey & moyer"
+   ],
+   "date": "1898",
+   "dates": [
+    "1898"
+   ],
+   "description": [
+    "Aerial view of borough in Berks County. LC copy imperfect: Water-stained in upper margin at left, browned on verso, annotated in lead pencil on verso. Available also through the Library of Congress Web site as a raster image. PM3"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:49.412Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2012585020/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824w/pm020510.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824w/pm020510.gif#h=150&w=216",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824w:pm020510/full/pct:12.5/0/default.jpg#h=458&w=660",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824w:pm020510/full/pct:25/0/default.jpg#h=916&w=1320"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "womelsdorf"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t04:52:31.100000",
+    "2012585020",
+    "2012-02-13t09:40:17"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 27.660526,
+   "shelf_id": "G3824.W84A3 1898 .B3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "womelsdorf (pa.)",
+    "womelsdorf",
+    "united states",
+    "aerial views"
+   ],
+   "timestamp": "2026-04-29T16:03:59.785Z",
+   "title": "Womelsdorf, Pennsylvania",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2012585020/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-04",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-04",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-03",
+   "main-catalog-split-03",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "stereo",
+   "catalog-split-14",
+   "stereograph-cards",
+   "main-catalog-split-14",
+   "main-catalog",
+   "cph",
+   "miscellaneous-items-high-demand",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "ade",
+   "catalog-split-08",
+   "architecture-design-and-engineering-drawings",
+   "main-catalog-split-08"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 13.22467303276062,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "79695385/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/79695385/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/79695385/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654791.179082,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/00651101/",
+    "http://www.loc.gov/item/00651101/",
+    "http://www.loc.gov/pictures/item/00651101/",
+    "https://www.loc.gov/pictures/collection/stereo/item/00651101/",
+    "http://www.loc.gov/pictures/collection/stereo/item/00651101/",
+    "https://hdl.loc.gov/loc.pnp/stereo.1s44824",
+    "https://hdl.loc.gov/loc.pnp/stereo.1s44824",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25798",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25798",
+    "http://www.loc.gov/resource/stereo.1s44824/",
+    "http://www.loc.gov/resource/cph.3c25798/",
+    "http://lccn.loc.gov/00651101"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "centennial photographic co"
+   ],
+   "date": "1876-01-01",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "1 photographic print on stereo card : stereograph. | Aerial view of exhibit at the 1876 Centennial Exhibition."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-03-15T02:30:13.782Z",
+   "group": [
+    "stereo",
+    "catalog-split-14",
+    "catalog",
+    "stereograph-cards",
+    "main-catalog-split-14",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/00651101/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s44000/1s44800/1s44824_150px.jpg#h=93&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s44000/1s44800/1s44824r.jpg#h=398&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/stereo/1s40000/1s44000/1s44800/1s44824v.jpg#h=636&w=1024"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "pennsylvania",
+    "philadelphia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2022-08-23t17:50:11",
+    "http://www.loc.gov/item/12022888",
+    "00651101",
+    "http://www.loc.gov/item/00651101"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "stereograph cards",
+    "prints and photographs division",
+    "catalog",
+    "prints & photographs online catalog (library of congress)",
+    "lot 7756"
+   ],
+   "score": 25.66696,
+   "shelf_id": "LOT 7756 [item] [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "philadelphia, pa.)",
+    "philadelphia",
+    "photographic prints",
+    "stereographs",
+    "exhibitions",
+    "aerial views",
+    "centennial exhibition",
+    "buildings"
+   ],
+   "timestamp": "2023-03-18T12:28:54.027Z",
+   "title": "Main Building from S gallery",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/00651101/"
+  },
+  {
+   "access_restricted": true,
+   "aka": [
+    "http://lccn.loc.gov/00651094",
+    "http://www.loc.gov/item/00651094/",
+    "https://search.catalog.loc.gov/instances/1b7ced03-bff2-59c2-856b-15296a6d08b3",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25791",
+    "http://www.loc.gov/resource/cph.3c25791/",
+    "https://www.loc.gov/pictures/item/00651094/",
+    "http://www.loc.gov/pictures/item/00651094/",
+    "https://www.loc.gov/pictures/collection/stereo/item/00651094/",
+    "http://www.loc.gov/pictures/collection/stereo/item/00651094/",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25791",
+    "https://www.loc.gov/pictures/collection/cph/item/00651094/",
+    "http://www.loc.gov/pictures/collection/cph/item/00651094/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "centennial photographic co"
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Aerial view of entrance to Centennial Exhibition, with crowds of people."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-25T11:57:22.709Z",
+   "group": [
+    "catalog-split-09",
+    "catalog",
+    "stereo",
+    "cph",
+    "main-catalog-split-09",
+    "stereograph-cards",
+    "miscellaneous-items-high-demand"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/00651094/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c25000/3c25700/3c25791_150px.jpg#h=121&w=150"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "pennsylvania",
+    "philadelphia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/00651094",
+    "00651094",
+    "2026-08-24t21:47:03.800000",
+    "http://www.loc.gov/item/12022694",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "stereograph cards",
+    "prints and photographs division",
+    "catalog",
+    "lot 13354"
+   ],
+   "score": 25.66696,
+   "shelf_id": "LOT 13354, no. 185",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "pennsylvania",
+    "philadelphia, pa.)",
+    "philadelphia",
+    "stereographs",
+    "photographic prints",
+    "exhibition buildings",
+    "centennial celebrations",
+    "aerial views",
+    "crowds",
+    "centennial exhibition",
+    "buildings"
+   ],
+   "timestamp": "2026-08-25T12:01:35.134Z",
+   "title": "Centennial opening - The Choristers",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/00651094/"
+  },
+  {
+   "access_restricted": true,
+   "aka": [
+    "http://lccn.loc.gov/00651095",
+    "http://www.loc.gov/item/00651095/",
+    "https://search.catalog.loc.gov/instances/2e8a8a22-12ea-559b-94f1-72c4fe92a7f7",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25792",
+    "http://www.loc.gov/resource/cph.3c25792/",
+    "https://www.loc.gov/pictures/item/00651095/",
+    "http://www.loc.gov/pictures/item/00651095/",
+    "https://www.loc.gov/pictures/collection/stereo/item/00651095/",
+    "http://www.loc.gov/pictures/collection/stereo/item/00651095/",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25792",
+    "https://www.loc.gov/pictures/collection/cph/item/00651095/",
+    "http://www.loc.gov/pictures/collection/cph/item/00651095/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "centennial photographic co"
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Aerial view of entrance to Centennial Exhibition, with throngs of people."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-25T11:57:55.817Z",
+   "group": [
+    "catalog-split-10",
+    "catalog",
+    "stereo",
+    "cph",
+    "main-catalog-split-10",
+    "stereograph-cards",
+    "miscellaneous-items-high-demand"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/00651095/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c25000/3c25700/3c25792_150px.jpg#h=121&w=150"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "pennsylvania",
+    "philadelphia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "online resource",
+    "00651095",
+    "http://www.loc.gov/item/00651095",
+    "2026-08-24t21:48:49.700000",
+    "http://www.loc.gov/item/12097326"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "stereograph cards",
+    "prints and photographs division",
+    "catalog",
+    "lot 13354"
+   ],
+   "score": 25.66696,
+   "shelf_id": "LOT 13354, no. 183",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "pennsylvania",
+    "philadelphia, pa.)",
+    "philadelphia",
+    "stereographs",
+    "photographic prints",
+    "exhibition buildings",
+    "centennial celebrations",
+    "aerial views",
+    "crowds",
+    "centennial exhibition",
+    "buildings"
+   ],
+   "timestamp": "2026-08-25T12:01:35.134Z",
+   "title": "Centennial opening - The Choristers",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/00651095/"
+  },
+  {
+   "access_restricted": true,
+   "aka": [
+    "http://lccn.loc.gov/00651096",
+    "http://www.loc.gov/item/00651096/",
+    "https://search.catalog.loc.gov/instances/f266e315-1a6f-5aec-a548-3e2695bcd1f9",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25793",
+    "http://www.loc.gov/resource/cph.3c25793/",
+    "https://www.loc.gov/pictures/item/00651096/",
+    "http://www.loc.gov/pictures/item/00651096/",
+    "https://www.loc.gov/pictures/collection/stereo/item/00651096/",
+    "http://www.loc.gov/pictures/collection/stereo/item/00651096/",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25793",
+    "https://www.loc.gov/pictures/collection/cph/item/00651096/",
+    "http://www.loc.gov/pictures/collection/cph/item/00651096/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "centennial photographic co"
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Aerial view of side of Centennial Exhibition building with throngs of people."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-25T11:56:38.392Z",
+   "group": [
+    "catalog-split-11",
+    "catalog",
+    "stereo",
+    "cph",
+    "main-catalog-split-11",
+    "stereograph-cards",
+    "miscellaneous-items-high-demand"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/00651096/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c25000/3c25700/3c25793_150px.jpg#h=121&w=150"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "pennsylvania",
+    "philadelphia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/12022796",
+    "http://www.loc.gov/item/00651096",
+    "2026-08-24t21:47:54.500000",
+    "00651096",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "stereograph cards",
+    "prints and photographs division",
+    "catalog",
+    "lot 13354"
+   ],
+   "score": 25.66696,
+   "shelf_id": "LOT 13354, no. 186",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "pennsylvania",
+    "philadelphia, pa.)",
+    "philadelphia",
+    "stereographs",
+    "photographic prints",
+    "exhibition buildings",
+    "centennial celebrations",
+    "aerial views",
+    "crowds",
+    "centennial exhibition",
+    "buildings"
+   ],
+   "timestamp": "2026-08-25T12:01:35.134Z",
+   "title": "Centennial opening - The Orators",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/00651096/"
+  },
+  {
+   "access_restricted": true,
+   "aka": [
+    "http://lccn.loc.gov/00651097",
+    "http://www.loc.gov/item/00651097/",
+    "https://search.catalog.loc.gov/instances/359b968b-4f2f-5047-a950-219a91505666",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25794",
+    "http://www.loc.gov/resource/cph.3c25794/",
+    "https://www.loc.gov/pictures/item/00651097/",
+    "http://www.loc.gov/pictures/item/00651097/",
+    "https://www.loc.gov/pictures/collection/stereo/item/00651097/",
+    "http://www.loc.gov/pictures/collection/stereo/item/00651097/",
+    "https://hdl.loc.gov/loc.pnp/cph.3c25794",
+    "https://www.loc.gov/pictures/collection/cph/item/00651097/",
+    "http://www.loc.gov/pictures/collection/cph/item/00651097/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "centennial photographic co"
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Exhibition building filled with plants."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-25T11:55:24.865Z",
+   "group": [
+    "catalog-split-12",
+    "catalog",
+    "stereo",
+    "cph",
+    "main-catalog-split-12",
+    "stereograph-cards",
+    "miscellaneous-items-high-demand"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/00651097/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c25000/3c25700/3c25794_150px.jpg#h=121&w=150"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "pennsylvania",
+    "philadelphia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/12024636",
+    "2026-08-24t21:51:55.800000",
+    "00651097",
+    "http://www.loc.gov/item/00651097",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "stereograph cards",
+    "prints and photographs division",
+    "catalog",
+    "lot 13354"
+   ],
+   "score": 25.66696,
+   "shelf_id": "LOT 13354, no. 47",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "pennsylvania",
+    "philadelphia, pa.)",
+    "philadelphia",
+    "stereographs",
+    "botanical gardens",
+    "photographic prints",
+    "exhibition buildings",
+    "centennial celebrations",
+    "aerial views",
+    "exhibitions & displays",
+    "centennial exhibition"
+   ],
+   "timestamp": "2026-08-25T12:01:35.134Z",
+   "title": "Horticultrual Hall from West gallery",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/00651097/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2023707847/",
+    "http://www.loc.gov/item/2023707847/",
+    "http://www.loc.gov/pictures/item/2023707847/",
+    "https://www.loc.gov/pictures/collection/ade/item/2023707847/",
+    "http://www.loc.gov/pictures/collection/ade/item/2023707847/",
+    "https://hdl.loc.gov/loc.pnp/ade.2a03445",
+    "https://hdl.loc.gov/loc.pnp/ade.2a03445",
+    "http://www.loc.gov/resource/ade.2a03445/",
+    "http://lccn.loc.gov/2023707847"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "central bureau f\u00fcr die weltausstellung in philadelphia 1876",
+    "bocklin"
+   ],
+   "date": "1875",
+   "dates": [
+    "1875"
+   ],
+   "description": [
+    "1 drawing : graphite, ink, wash, and gouache on wove paper."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-12-09T13:29:31.516Z",
+   "group": [
+    "ade",
+    "catalog-split-08",
+    "catalog",
+    "architecture-design-and-engineering-drawings",
+    "main-catalog-split-08"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2023707847/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/ade/2a03000/2a03400/2a03445_150px.jpg#h=150&w=113",
+    "https://tile.loc.gov/storage-services/service/pnp/ade/2a03000/2a03400/2a03445t.gif#h=150&w=113",
+    "https://tile.loc.gov/storage-services/service/pnp/ade/2a03000/2a03400/2a03445r.jpg#h=640&w=484"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "pennsylvania",
+    "philadelphia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/2023707847",
+    "2023707847",
+    "sheet",
+    "2023-12-01t12:07:57",
+    "http://www.loc.gov/item/ade1997000003/pp",
+    "http://www.loc.gov/item/23345258"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "architecture, design & engineering drawings",
+    "catalog"
+   ],
+   "score": 21.501999,
+   "shelf_id": "ADE 11 - Bocklin, no. 1 (B size) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "architectural drawings",
+    "pennsylvania",
+    "pavilions (facilities)",
+    "beer halls",
+    "philadelphia, pa.)",
+    "united states",
+    "philadelphia",
+    "proposed works",
+    "exhibitions",
+    "banners",
+    "centennial exhibition"
+   ],
+   "timestamp": "2023-12-09T13:31:14.382Z",
+   "title": "[Centennial Exhibition, Philadelphia, Pennsylvania.] [Proposed German beer hall.] [Elevation and plan]",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/2023707847/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1078,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008293/full/pct:12.5/0/default.jpg",
+      "width": 1546
+     },
+     {
+      "height": 2156,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008293/full/pct:25/0/default.jpg",
+      "width": 3092
+     },
+     {
+      "height": 8624,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008293/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 21776480,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008293.jp2",
+      "width": 12368
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 12601,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008293.gif",
+      "width": 215
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 319985084,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd382/g3824/g3824p/pm008293.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008293.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3824p.pm008293/"
+  }
+ ],
+ "timestamp": 1796654804404
+}

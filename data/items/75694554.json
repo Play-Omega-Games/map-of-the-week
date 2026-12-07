@@ -1,0 +1,1571 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.8910546,
+   "title": "John Bachmann\u2019s Bird\u2019s Eye Views",
+   "url": "https://blogs.loc.gov/maps/2022/05/john-bachmanns-birds-eye-views/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Bachmann, J. &amp; L. Prang & Co. (1877) <cite>Boston Bird's-Eye View from the North</cite>. [n.p. L. Prang & Co] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/75694554/.",
+  "chicago": "Bachmann, John, Active, and  L. Prang & Co. <cite>Boston Bird's-Eye View from the North</cite>. [n.p. L. Prang & Co, 1877] Map. https://www.loc.gov/item/75694554/.",
+  "mla": "Bachmann, John, Active, and  L. Prang & Co. <cite>Boston Bird's-Eye View from the North</cite>. [n.p. L. Prang & Co, 1877] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/75694554/&gt;."
+ },
+ "item": {
+  "_version_": 1874234341831213056,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/75694554",
+   "http://www.loc.gov/item/75694554/",
+   "https://search.catalog.loc.gov/instances/cf148bc4-b46c-596c-a225-f1d437cd855a",
+   "https://hdl.loc.gov/loc.gmd/g3764b.pm002760",
+   "http://www.loc.gov/resource/g3764b.pm002760/"
+  ],
+  "call_number": [
+   "G3764.B6A3 1877 .B3"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Bachmann, John, active 1849-1885",
+   "L. Prang & Co"
+  ],
+  "contributors": [
+   {
+    "bachmann, john": "https://www.loc.gov/search/?fa=contributor:bachmann,+john&fo=json"
+   },
+   {
+    "l. prang & co": "https://www.loc.gov/search/?fa=contributor:l.+prang+%26+co&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[n.p.] L. Prang & Co., c1877."
+  ],
+  "date": "1877",
+  "dates": [
+   {
+    "1877": "https://www.loc.gov/search/?dates=1877/1877&fo=json"
+   }
+  ],
+  "description": [
+   "Bird's-eye-view. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 276 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1; 710/1"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3764b.pm002760"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-08-22T14:30:55.426Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/75694554#gmd.mar",
+   "http://lccn.loc.gov/75694554#catalog-split-13"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Aerial views"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-13",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-13"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/75694554/",
+  "iiif_manifest_url": "https://www.loc.gov/item/75694554/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002760.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002760.gif#h=150&w=189",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002760/full/pct:12.5/0/default.jpg#h=784&w=986",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002760/full/pct:25/0/default.jpg#h=1568&w=1972"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3764.B6A3 1877 .B3"
+   ],
+   "contributors": [
+    "Bachmann, John, active 1849-1885",
+    "L. Prang & Co"
+   ],
+   "created_published": [
+    "[n.p.] L. Prang & Co., c1877."
+   ],
+   "date": "1877",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3764b.pm002760"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Aerial views"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Boston (Mass.)"
+   ],
+   "medium": [
+    "col. map 47 x 64 cm."
+   ],
+   "notes": [
+    "Bird's-eye-view.",
+    "Perspective map not drawn to scale.",
+    "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 276",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "AACR2: 651/1; 710/1"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Boston (Mass.)",
+    "United States--Massachusetts--Boston"
+   ],
+   "title": "Boston bird's-eye view from the north"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "75694554",
+  "location": [
+   "boston",
+   "united states",
+   "massachusetts"
+  ],
+  "location_city": [
+   "boston"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "massachusetts"
+  ],
+  "locations": [
+   {
+    "boston": "https://www.loc.gov/search/?fa=location:boston&fo=json"
+   },
+   {
+    "massachusetts": "https://www.loc.gov/search/?fa=location:massachusetts&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "boston": "https://www.loc.gov/search/?fa=location_city:boston&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "massachusetts": "https://www.loc.gov/search/?fa=location_state:massachusetts&fo=json"
+   }
+  ],
+  "medium": [
+   "col. map 47 x 64 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Bird's-eye-view.",
+   "Perspective map not drawn to scale.",
+   "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 276",
+   "AACR2: 651/1; 710/1"
+  ],
+  "number": [
+   "75694554",
+   "2026-08-19t16:19:28"
+  ],
+  "number_lccn": [
+   "75694554"
+  ],
+  "number_source_modified": [
+   "2026-08-19t16:19:28"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/75694554/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/75694554/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/75694554/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002760.gif",
+    "url": "https://www.loc.gov/resource/g3764b.pm002760/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 16.654627,
+  "shard": "01",
+  "shelf_id": "G3764.B6A3 1877 .B3",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "united states",
+   "massachusetts",
+   "boston (mass.)",
+   "boston",
+   "aerial views"
+  ],
+  "subject_headings": [
+   "Boston (Mass.)",
+   "United States--Massachusetts--Boston"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "boston": "https://www.loc.gov/search/?fa=subject:boston&fo=json"
+   },
+   {
+    "boston (mass.)": "https://www.loc.gov/search/?fa=subject:boston+%28mass.%29&fo=json"
+   },
+   {
+    "massachusetts": "https://www.loc.gov/search/?fa=subject:massachusetts&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-08-22T14:32:34.608Z",
+  "title": "Boston bird's-eye view from the north",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/75694554/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694552",
+    "http://www.loc.gov/item/75694552/",
+    "https://search.catalog.loc.gov/instances/474141f3-02ec-5515-9451-cb4303f5b07b",
+    "https://hdl.loc.gov/loc.gmd/g3764b.pm002740",
+    "http://www.loc.gov/resource/g3764b.pm002740/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "sulman, t."
+   ],
+   "date": "1870",
+   "dates": [
+    "1870"
+   ],
+   "description": [
+    "Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 274 Available also through the Library of Congress Web site as a raster image. AACR2: 651"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:37.700Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694552/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002740.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002740.gif#h=150&w=225",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002740/full/pct:12.5/0/default.jpg#h=498&w=748",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002740/full/pct:25/0/default.jpg#h=996&w=1496"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "boston",
+    "united states",
+    "massachusetts"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75694552",
+    "2026-03-16t15:45:02.100000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 43.211792,
+   "shelf_id": "G3764.B6A3 187- .S8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:16:09.563Z",
+   "title": "Bird's-eye view of Boston, United States",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694552/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694557",
+    "http://www.loc.gov/item/75694557/",
+    "https://search.catalog.loc.gov/instances/82ece180-de8b-501b-bf0a-8245bae559ca",
+    "https://hdl.loc.gov/loc.gmd/g3764b.pm002780",
+    "http://www.loc.gov/resource/g3764b.pm002780/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "beck & pauli",
+    "h.h. rowley & co"
+   ],
+   "date": "1880",
+   "dates": [
+    "1880"
+   ],
+   "description": [
+    "Bird's-eye-view. Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 278 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:37.178Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694557/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002780.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002780.gif#h=150&w=267",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002780/full/pct:12.5/0/default.jpg#h=1172&w=2085",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002780/full/pct:25/0/default.jpg#h=2345&w=4171"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "boston",
+    "united states",
+    "massachusetts"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-03-12t18:01:49.500000",
+    "75694557"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 43.211792,
+   "shelf_id": "G3764.B6A3 1880 .R6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:16:09.563Z",
+   "title": "View of Boston, Massachusetts 1880",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694557/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694558",
+    "http://www.loc.gov/item/75694558/",
+    "https://search.catalog.loc.gov/instances/645c3062-d506-58da-9514-b03d8a02564c",
+    "https://hdl.loc.gov/loc.gmd/g3764b.pm002790",
+    "http://www.loc.gov/resource/g3764b.pm002790/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "downs, a. e. (albert e.)",
+    "geo. h. walker & co"
+   ],
+   "date": "1899",
+   "dates": [
+    "1899"
+   ],
+   "description": [
+    "Bird's-eye-view. Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 279 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:36.710Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694558/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002790.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002790.gif#h=150&w=226",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002790/full/pct:12.5/0/default.jpg#h=1012&w=1528",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002790/full/pct:25/0/default.jpg#h=2024&w=3056"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "boston",
+    "united states",
+    "massachusetts"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75694558",
+    "2026-03-12t15:23:06.300000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 43.211792,
+   "shelf_id": "G3764.B6A3 1899 .D6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:16:09.563Z",
+   "title": "Boston 1899",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694558/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694559",
+    "http://www.loc.gov/item/75694559/",
+    "https://search.catalog.loc.gov/instances/2261c624-7b89-5ba1-a0b2-0905c2c89d63",
+    "https://hdl.loc.gov/loc.gmd/g3764b.pm002791",
+    "http://www.loc.gov/resource/g3764b.pm002791/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "geo. h. walker & co"
+   ],
+   "date": "1902",
+   "dates": [
+    "1902"
+   ],
+   "description": [
+    "Indexed for points of interest. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 279.1 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:40.108Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694559/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002791.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002791.gif#h=150&w=218",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002791/full/pct:12.5/0/default.jpg#h=714&w=1036",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002791/full/pct:25/0/default.jpg#h=1428&w=2072"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "boston",
+    "united states",
+    "massachusetts"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-03-18t21:07:21.300000",
+    "75694559"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 43.211792,
+   "shelf_id": "G3764.B6A35 1902 .W3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:16:09.563Z",
+   "title": "Bird's eye view of Boston",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694559/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694562",
+    "http://www.loc.gov/item/75694562/",
+    "https://search.catalog.loc.gov/instances/cb6c6983-4448-5494-be38-d7e995e680c7",
+    "https://hdl.loc.gov/loc.gmd/g3764b.pm002810",
+    "http://www.loc.gov/resource/g3764b.pm002810/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "o.h. bailey & co"
+   ],
+   "date": "1888",
+   "dates": [
+    "1888"
+   ],
+   "description": [
+    "AACR2: 651/1; 710/1 Bird's-eye-view. Includes illus. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 281 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:33.066Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694562/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002810.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002810.gif#h=150&w=194",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002810/full/pct:12.5/0/default.jpg#h=1170&w=1514",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002810/full/pct:25/0/default.jpg#h=2340&w=3028"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "boston",
+    "united states",
+    "massachusetts"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-02-24t18:23:31",
+    "75694562"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 43.211792,
+   "shelf_id": "G3764.B6A3 1888 .F3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:16:09.563Z",
+   "title": "Boston Highlands, Massachusetts. Wards 19, 20, 21 & 22 of Boston",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694562/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694551",
+    "http://www.loc.gov/item/75694551/",
+    "https://search.catalog.loc.gov/instances/66eb0162-b61c-5908-b6ca-b96615c2a30c",
+    "https://hdl.loc.gov/loc.gmd/g3764b.pm002730",
+    "http://www.loc.gov/resource/g3764b.pm002730/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "fuchs, f.",
+    "new england lithographic co",
+    "weik, john"
+   ],
+   "date": "1870",
+   "dates": [
+    "1870"
+   ],
+   "description": [
+    "Bird's-eye-view. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 273 Available also through the Library of Congress Web site as a raster image. AACR2: 100; 651/1"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-22T14:30:37.380Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694551/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002730.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002730.gif#h=150&w=196",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002730/full/pct:12.5/0/default.jpg#h=1086&w=1422",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002730/full/pct:25/0/default.jpg#h=2172&w=2844"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "boston",
+    "united states",
+    "massachusetts"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75694551",
+    "2026-08-14t17:55:30.900000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 43.211792,
+   "shelf_id": "G3764.B6A3 1870 .F8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "aerial views"
+   ],
+   "timestamp": "2026-08-22T14:32:34.608Z",
+   "title": "View of Boston, July 4th 1870",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694551/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-13",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-13",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "ndnp/dlc-2020_now",
+   "library-of-congress-washington-dc-awardee-8"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 0.6124553680419922,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "75694554/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/75694554/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/75694554/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654968.4776068,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84025816/1900-02-17/ed-1/",
+    "http://www.loc.gov/resource/sn84025816/1900-02-17/ed-1/"
+   ],
+   "batch": [
+    "dlc_bigstone_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1900-02-17",
+   "dates": [
+    "1900-02-17"
+   ],
+   "description": [
+    "Boston, Mass."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-21T17:45:41.532Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84025816/1900-02-17/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025816:00220720457:1900021701:0001/full/pct:3.125/0/default.jpg#h=290&w=184",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025816:00220720457:1900021701:0001/full/pct:6.25/0/default.jpg#h=581&w=369",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025816:00220720457:1900021701:0001/full/pct:12.5/0/default.jpg#h=1162&w=738"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston",
+    "suffolk county"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "1",
+    "00220720457",
+    "sn84025816"
+   ],
+   "numeric_shelf_id": 190002171,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "the boston advance (boston, mass.) 1896-1907",
+    "chronicling america",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 32.97604,
+   "shelf_id": "sn84025816, 1900-02-17, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "newspapers",
+    "suffolk",
+    "african american",
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "suffolk county",
+    "african americans",
+    "suffolk county (mass.)",
+    "african american newspapers"
+   ],
+   "timestamp": "2026-06-21T17:46:37.232Z",
+   "title": "The Boston advance (Boston, Mass.), February 17, 1900",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84025816/1900-02-17/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84025817/1900-01-06/ed-1/",
+    "http://www.loc.gov/resource/sn84025817/1900-01-06/ed-1/"
+   ],
+   "batch": [
+    "dlc_bigstone_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1900-01-06",
+   "dates": [
+    "1900-01-06"
+   ],
+   "description": [
+    "Boston, Mass."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-21T17:45:41.532Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84025817/1900-01-06/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025817:00220720457:1900010601:0001/full/pct:3.125/0/default.jpg#h=286&w=214",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025817:00220720457:1900010601:0001/full/pct:6.25/0/default.jpg#h=572&w=428",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025817:00220720457:1900010601:0001/full/pct:12.5/0/default.jpg#h=1144&w=856"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston",
+    "suffolk county"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "sn84025817",
+    "1",
+    "00220720457"
+   ],
+   "numeric_shelf_id": 190001061,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "the boston courant (boston, mass.) 1890-19??",
+    "chronicling america",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 32.97604,
+   "shelf_id": "sn84025817, 1900-01-06, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "newspapers",
+    "suffolk",
+    "african american",
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "suffolk county",
+    "african americans",
+    "suffolk county (mass.)",
+    "african american newspapers"
+   ],
+   "timestamp": "2026-06-21T17:46:37.232Z",
+   "title": "The Boston courant (Boston, Mass.), January 6, 1900",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84025817/1900-01-06/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn83020482/1776-04-25/ed-1/",
+    "http://www.loc.gov/resource/sn83020482/1776-04-25/ed-1/"
+   ],
+   "batch": [
+    "dlc_elizabethholt_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1776-04-25",
+   "dates": [
+    "1776-04-25"
+   ],
+   "description": [
+    "Boston [Mass.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-03-29T10:17:01.894Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn83020482/1776-04-25/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776042501:0001/full/pct:6.25/0/default.jpg#h=379&w=251",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776042501:0001/full/pct:12.5/0/default.jpg#h=759&w=502"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston",
+    "suffolk county"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "1",
+    "sn83020482"
+   ],
+   "numeric_shelf_id": 177604251,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "serial and government publications division",
+    "the new-england chronicle (boston [mass.]) 1776-1776"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 32.97604,
+   "shelf_id": "sn83020482, 1776-04-25, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "newspapers",
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "suffolk county",
+    "suffolk county (mass.)"
+   ],
+   "timestamp": "2026-03-29T10:32:51.344Z",
+   "title": "The New-England chronicle (Boston [Mass.]), April 25, 1776",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn83020482/1776-04-25/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn83020482/1776-05-02/ed-1/",
+    "http://www.loc.gov/resource/sn83020482/1776-05-02/ed-1/"
+   ],
+   "batch": [
+    "dlc_elizabethholt_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1776-05-02",
+   "dates": [
+    "1776-05-02"
+   ],
+   "description": [
+    "Boston [Mass.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-03-29T10:17:01.894Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn83020482/1776-05-02/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776050201:0001/full/pct:6.25/0/default.jpg#h=380&w=250",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776050201:0001/full/pct:12.5/0/default.jpg#h=761&w=500"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston",
+    "suffolk county"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "1",
+    "sn83020482"
+   ],
+   "numeric_shelf_id": 177605021,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "serial and government publications division",
+    "the new-england chronicle (boston [mass.]) 1776-1776"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 32.97604,
+   "shelf_id": "sn83020482, 1776-05-02, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "newspapers",
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "suffolk county",
+    "suffolk county (mass.)"
+   ],
+   "timestamp": "2026-03-29T10:32:51.344Z",
+   "title": "The New-England chronicle (Boston [Mass.]), May 2, 1776",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn83020482/1776-05-02/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn83020482/1776-05-09/ed-1/",
+    "http://www.loc.gov/resource/sn83020482/1776-05-09/ed-1/"
+   ],
+   "batch": [
+    "dlc_elizabethholt_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1776-05-09",
+   "dates": [
+    "1776-05-09"
+   ],
+   "description": [
+    "Boston [Mass.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-03-29T10:17:01.894Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn83020482/1776-05-09/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776050901:0001/full/pct:6.25/0/default.jpg#h=380&w=248",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776050901:0001/full/pct:12.5/0/default.jpg#h=761&w=496"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston",
+    "suffolk county"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "1",
+    "sn83020482"
+   ],
+   "numeric_shelf_id": 177605091,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "serial and government publications division",
+    "the new-england chronicle (boston [mass.]) 1776-1776"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 32.97604,
+   "shelf_id": "sn83020482, 1776-05-09, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "newspapers",
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "suffolk county",
+    "suffolk county (mass.)"
+   ],
+   "timestamp": "2026-03-29T10:32:51.344Z",
+   "title": "The New-England chronicle (Boston [Mass.]), May 9, 1776",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn83020482/1776-05-09/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn83020482/1776-05-16/ed-1/",
+    "http://www.loc.gov/resource/sn83020482/1776-05-16/ed-1/"
+   ],
+   "batch": [
+    "dlc_elizabethholt_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1776-05-16",
+   "dates": [
+    "1776-05-16"
+   ],
+   "description": [
+    "Boston [Mass.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-03-29T10:17:01.894Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn83020482/1776-05-16/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776051601:0001/full/pct:6.25/0/default.jpg#h=391&w=246",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_elizabethholt_ver02:data:sn83020482:print:1776051601:0001/full/pct:12.5/0/default.jpg#h=782&w=492"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston",
+    "suffolk county"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "1",
+    "sn83020482"
+   ],
+   "numeric_shelf_id": 177605161,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "serial and government publications division",
+    "the new-england chronicle (boston [mass.]) 1776-1776"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 32.97604,
+   "shelf_id": "sn83020482, 1776-05-16, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "newspapers",
+    "suffolk",
+    "united states",
+    "massachusetts",
+    "boston (mass.)",
+    "boston",
+    "suffolk county",
+    "suffolk county (mass.)"
+   ],
+   "timestamp": "2026-03-29T10:32:51.344Z",
+   "title": "The New-England chronicle (Boston [Mass.]), May 16, 1776",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn83020482/1776-05-16/ed-1/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 784,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002760/full/pct:12.5/0/default.jpg",
+      "width": 986
+     },
+     {
+      "height": 1568,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002760/full/pct:25/0/default.jpg",
+      "width": 1972
+     },
+     {
+      "height": 6272,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002760/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 12026875,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002760.jp2",
+      "width": 7888
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 8489,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002760.gif",
+      "width": 189
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 148420796,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd376/g3764/g3764b/pm002760.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd376/g3764/g3764b/pm002760.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3764b.pm002760/"
+  }
+ ],
+ "timestamp": 1796654969090
+}

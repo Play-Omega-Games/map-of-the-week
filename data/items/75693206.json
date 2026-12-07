@@ -1,0 +1,1593 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.8910546,
+   "title": "Chicago\u2019s South Park by Fredrick Law Olmsted",
+   "url": "https://blogs.loc.gov/maps/2022/05/olmsted-bicentennial/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Roy, P. (1892) <cite>Bird's eye view of Chicago</cite>. Chicago. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/75693206/.",
+  "chicago": "Roy, Peter. <cite>Bird's eye view of Chicago</cite>. Chicago, 1892. Map. https://www.loc.gov/item/75693206/.",
+  "mla": "Roy, Peter. <cite>Bird's eye view of Chicago</cite>. Chicago, 1892. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/75693206/&gt;."
+ },
+ "item": {
+  "_version_": 1863822193157210112,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/75693206",
+   "http://www.loc.gov/item/75693206/",
+   "https://search.catalog.loc.gov/instances/7d57fe50-572e-5a4d-9b49-325ba9337754",
+   "https://hdl.loc.gov/loc.gmd/g4104c.pm001510",
+   "http://www.loc.gov/resource/g4104c.pm001510/"
+  ],
+  "call_number": [
+   "G4104.C6A3 1892 .R6"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Roy, Peter"
+  ],
+  "contributors": [
+   {
+    "roy, peter": "https://www.loc.gov/search/?fa=contributor:roy,+peter&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "Chicago, c1892."
+  ],
+  "date": "1892",
+  "dates": [
+   {
+    "1892": "https://www.loc.gov/search/?dates=1892/1892&fo=json"
+   }
+  ],
+  "description": [
+   "Includes index to points of interest and inset \"View of Chicago in 1832.\" Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 151 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g4104c.pm001510"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:39:41.311Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/75693206#gmd.mar",
+   "http://lccn.loc.gov/75693206#catalog-split-06"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Aerial views"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-06",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-06"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/75693206/",
+  "iiif_manifest_url": "https://www.loc.gov/item/75693206/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001510.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001510.gif#h=150&w=263",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001510/full/pct:12.5/0/default.jpg#h=706&w=1238",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001510/full/pct:25/0/default.jpg#h=1412&w=2476"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G4104.C6A3 1892 .R6"
+   ],
+   "contributors": [
+    "Roy, Peter"
+   ],
+   "created_published": [
+    "Chicago, c1892."
+   ],
+   "date": "1892",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g4104c.pm001510"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Aerial views"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Chicago (Ill.)"
+   ],
+   "medium": [
+    "col. map 43 x 82 cm."
+   ],
+   "notes": [
+    "Includes index to points of interest and inset \"View of Chicago in 1832.\"",
+    "Perspective map not drawn to scale.",
+    "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 151",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "AACR2: 651/1"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Chicago (Ill.)--Maps",
+    "United States--Illinois--Chicago"
+   ],
+   "title": "Bird's eye view of Chicago, 1892"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "75693206",
+  "location": [
+   "united states",
+   "chicago",
+   "illinois"
+  ],
+  "location_city": [
+   "chicago"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "illinois"
+  ],
+  "locations": [
+   {
+    "chicago": "https://www.loc.gov/search/?fa=location:chicago&fo=json"
+   },
+   {
+    "illinois": "https://www.loc.gov/search/?fa=location:illinois&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "chicago": "https://www.loc.gov/search/?fa=location_city:chicago&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "illinois": "https://www.loc.gov/search/?fa=location_state:illinois&fo=json"
+   }
+  ],
+  "medium": [
+   "col. map 43 x 82 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Includes index to points of interest and inset \"View of Chicago in 1832.\"",
+   "Perspective map not drawn to scale.",
+   "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 151",
+   "AACR2: 651/1"
+  ],
+  "number": [
+   "75693206",
+   "2026-03-19t16:02:05.400000"
+  ],
+  "number_lccn": [
+   "75693206"
+  ],
+  "number_source_modified": [
+   "2026-03-19t16:02:05.400000"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/75693206/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/75693206/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/75693206/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001510.gif",
+    "url": "https://www.loc.gov/resource/g4104c.pm001510/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 16.654613,
+  "shard": "01",
+  "shelf_id": "G4104.C6A3 1892 .R6",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "united states",
+   "chicago",
+   "aerial views",
+   "illinois",
+   "maps",
+   "chicago (ill.)"
+  ],
+  "subject_headings": [
+   "Chicago (Ill.)--Maps",
+   "United States--Illinois--Chicago"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "chicago": "https://www.loc.gov/search/?fa=subject:chicago&fo=json"
+   },
+   {
+    "chicago (ill.)": "https://www.loc.gov/search/?fa=subject:chicago+%28ill.%29&fo=json"
+   },
+   {
+    "illinois": "https://www.loc.gov/search/?fa=subject:illinois&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:15:55.865Z",
+  "title": "Bird's eye view of Chicago, 1892",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/75693206/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/97686545",
+    "http://www.loc.gov/item/97686545/",
+    "https://search.catalog.loc.gov/instances/a61157aa-f148-5133-b7d9-c2367ee9c514",
+    "https://hdl.loc.gov/loc.gmd/g4104c.pm001511",
+    "http://www.loc.gov/resource/g4104c.pm001511/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "roy, peter"
+   ],
+   "date": "1893",
+   "dates": [
+    "1893"
+   ],
+   "description": [
+    "\"Copyright, 1892, by Peter Roy ...\" Includes index and inset of \"View of Chicago in 1832.\" Indexed \"Map of the buildings and grounds of the World's Columbian Exposition at Jackson Park and Midway Plaisance, Chicago, Ill., U.S.A. 1893\" and ill. on verso. Available also through the Library of Congress Web site as a raster image. PM3"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:01.797Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/97686545/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001511.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001511.gif#h=150&w=305",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001511/full/pct:12.5/0/default.jpg#h=560&w=1138",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001511/full/pct:25/0/default.jpg#h=1120&w=2276"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2002-12-14t20:32:17",
+    "2025-06-07t18:44:19.100000",
+    "97686545"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 52.626434,
+   "shelf_id": "G4104.C6A3 1893 .R6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "chicago",
+    "aerial views",
+    "illinois",
+    "chicago (ill.)"
+   ],
+   "timestamp": "2026-04-29T16:30:34.542Z",
+   "title": "Bird's eye view of Chicago, 1893",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/97686545/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75693204",
+    "http://www.loc.gov/item/75693204/",
+    "https://search.catalog.loc.gov/instances/ada19821-3653-5dcb-8ff7-a947546db88f",
+    "https://hdl.loc.gov/loc.gmd/g4104c.pm001460",
+    "http://www.loc.gov/resource/g4104c.pm001460/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herline & hensel",
+    "braunhold & sonne",
+    "palmatary, j. t. (james t.)",
+    "inger, christian"
+   ],
+   "date": "1857",
+   "dates": [
+    "1857"
+   ],
+   "description": [
+    "AACR2: 651/1; 710/2 Bird's-eye-view. Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 146 Available also through the Library of Congress Web site as a raster image. LC copy imperfect: Deteriorated along edges."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:42.645Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-04",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-04"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75693204/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001460.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001460.gif#h=150&w=247",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001460/full/pct:12.5/0/default.jpg#h=1892&w=3116",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001460/full/pct:25/0/default.jpg#h=3784&w=6232"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75693204",
+    "2026-02-24t14:54:30.100000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 45.78573,
+   "shelf_id": "G4104.C6A3 1857 .P3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "chicago",
+    "aerial views",
+    "illinois",
+    "maps",
+    "chicago (ill.)"
+   ],
+   "timestamp": "2026-04-29T16:15:55.865Z",
+   "title": "Chicago",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75693204/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75693205",
+    "http://www.loc.gov/item/75693205/",
+    "https://search.catalog.loc.gov/instances/f0bb971f-59a3-5ef8-bf25-08d91930c5f4",
+    "https://hdl.loc.gov/loc.gmd/g4104c.pm001470",
+    "http://www.loc.gov/resource/g4104c.pm001470/"
+   ],
+   "campaigns": [],
+   "date": "1873",
+   "dates": [
+    "1873"
+   ],
+   "description": [
+    "Bird's-eye-view. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 147 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:41.742Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-05",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-05"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75693205/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001470.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001470.gif#h=150&w=209",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001470/full/pct:12.5/0/default.jpg#h=255&w=355",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001470/full/pct:25/0/default.jpg#h=510&w=710"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-03-19t18:34:37",
+    "75693205"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 45.78573,
+   "shelf_id": "G4104.C6A3 1873 .C5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "chicago",
+    "aerial views",
+    "illinois",
+    "maps",
+    "chicago (ill.)"
+   ],
+   "timestamp": "2026-04-29T16:15:55.865Z",
+   "title": "[Chicago",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75693205/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75693212",
+    "http://www.loc.gov/item/75693212/",
+    "https://search.catalog.loc.gov/instances/091fe3b8-5c92-5889-9218-da377f9c9b79",
+    "https://hdl.loc.gov/loc.gmd/g4104c.pm001530",
+    "http://www.loc.gov/resource/g4104c.pm001530/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "poole brothers"
+   ],
+   "date": "1898",
+   "dates": [
+    "1898"
+   ],
+   "description": [
+    "AACR2 Oriented with north to the right. Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 153 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:00.765Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75693212/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001530.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001530.gif#h=150&w=209",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001530/full/pct:12.5/0/default.jpg#h=1624&w=2268",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001530/full/pct:25/0/default.jpg#h=3248&w=4536"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75693212",
+    "2026-02-23t17:53:56.200000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 45.78573,
+   "shelf_id": "G4104.C6A3 1898 .P6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "chicago",
+    "central business districts",
+    "aerial views",
+    "illinois",
+    "maps",
+    "chicago (ill.)"
+   ],
+   "timestamp": "2026-04-29T16:15:55.865Z",
+   "title": "Bird's-eye-view of the business district of Chicago",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75693212/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75693213",
+    "http://www.loc.gov/item/75693213/",
+    "https://search.catalog.loc.gov/instances/bd55d81f-29e0-5ee2-a5d9-7975e7f6d300",
+    "https://hdl.loc.gov/loc.gmd/g4104c.pm001550",
+    "http://www.loc.gov/resource/g4104c.pm001550/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "reincke, arno b."
+   ],
+   "date": "1916",
+   "dates": [
+    "1916"
+   ],
+   "description": [
+    "AACR2: 651/1; 650/2 Bird's-eye-view. Oriented with north to the right. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 155 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:36.285Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-04",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-04"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75693213/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001550.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001550.gif#h=150&w=221",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001550/full/pct:12.5/0/default.jpg#h=778&w=1148",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001550/full/pct:25/0/default.jpg#h=1556&w=2296"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75693213",
+    "2026-02-23t16:15:46.600000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 45.78573,
+   "shelf_id": "G4104.C6A3 1916 .R4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "chicago",
+    "central business districts",
+    "aerial views",
+    "illinois",
+    "maps",
+    "chicago (ill.)"
+   ],
+   "timestamp": "2026-04-29T16:15:55.865Z",
+   "title": "Chicago, central business section",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75693213/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/76693072",
+    "http://www.loc.gov/item/76693072/",
+    "https://search.catalog.loc.gov/instances/10126ff6-4405-5e11-8d55-9ccea29656ac",
+    "https://hdl.loc.gov/loc.gmd/g4104c.pm001551",
+    "http://www.loc.gov/resource/g4104c.pm001551/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "reincke, arno b."
+   ],
+   "date": "1916",
+   "dates": [
+    "1916"
+   ],
+   "description": [
+    "K98389 U.S. Copyright Office Bird's-eye view. Oriented with north to the right. Perspective map not drawn to scale. Available also through the Library of Congress Web site as a raster image. PM3 AACR2: 651/1; 650/2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:37.700Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-08",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-08"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/76693072/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001551.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001551.gif#h=150&w=223",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001551/full/pct:12.5/0/default.jpg#h=772&w=1148",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001551/full/pct:25/0/default.jpg#h=1544&w=2296"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2002-12-14t18:44:40",
+    "2025-06-07t18:31:36.300000",
+    "76693072"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 45.78573,
+   "shelf_id": "G4104.C6A3 1916 .R41",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "chicago",
+    "central business districts",
+    "aerial views",
+    "illinois",
+    "maps",
+    "chicago (ill.)"
+   ],
+   "timestamp": "2026-04-29T16:17:55.318Z",
+   "title": "Chicago, central business section",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/76693072/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-06",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-06",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-04",
+   "main-catalog-split-04",
+   "catalog-split-05",
+   "main-catalog-split-05",
+   "catalog-split-03",
+   "main-catalog-split-03",
+   "catalog-split-08",
+   "main-catalog-split-08",
+   "catalog-split-13",
+   "pga",
+   "main-catalog-split-13",
+   "popular-graphic-arts",
+   "ndnp/dlc-2020_now",
+   "library-of-congress-washington-dc-awardee-8"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 1.144646406173706,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "75693206/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/75693206/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/75693206/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654966.9824116,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/90715977",
+    "http://www.loc.gov/item/90715977/",
+    "https://search.catalog.loc.gov/instances/a60e9d1d-2ced-5b44-a6d6-794450dfeda5",
+    "https://hdl.loc.gov/loc.gmd/g4104c.pm001492",
+    "http://www.loc.gov/resource/g4104c.pm001492/",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.08968",
+    "http://www.loc.gov/resource/ppmsca.08968/",
+    "https://hdl.loc.gov/loc.pnp/cph.3g06093",
+    "http://www.loc.gov/resource/cph.3g06093/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a24735",
+    "http://www.loc.gov/resource/cph.3a24735/",
+    "https://www.loc.gov/pictures/item/90715977/",
+    "http://www.loc.gov/pictures/item/90715977/",
+    "https://www.loc.gov/pictures/collection/pga/item/90715977/",
+    "http://www.loc.gov/pictures/collection/pga/item/90715977/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons & atwater"
+   ],
+   "date": "1874",
+   "dates": [
+    "1874"
+   ],
+   "description": [
+    "Bird's-eye view of Chicago, Illinois from above Lake Michigan; prominent features listed below image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:56.921Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-13",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90715977/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001492.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001492.gif#h=150&w=213",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001492/full/pct:12.5/0/default.jpg#h=900&w=1275",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001492/full/pct:25/0/default.jpg#h=1800&w=2550"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-06t17:39:07.100000",
+    "90715977",
+    "http://www.loc.gov/item/90715977",
+    "2013-05-25t10:16:02",
+    "http://www.loc.gov/item/11540391",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "geography and map division",
+    "cities and towns",
+    "prints and photographs division",
+    "catalog",
+    "panoramic maps",
+    "popular graphic arts"
+   ],
+   "score": 36.48288,
+   "shelf_id": "PGA - Currier & Ives--City of Chicago",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "united states",
+    "chicago",
+    "bird's-eye view prints",
+    "lithographs",
+    "hand-colored",
+    "illinois",
+    "chicago (ill.)",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:26:41.052Z",
+   "title": "The City of Chicago",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90715977/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84025819/1900-01-27/ed-1/",
+    "http://www.loc.gov/resource/sn84025819/1900-01-27/ed-1/"
+   ],
+   "batch": [
+    "dlc_bigstone_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1900-01-27",
+   "dates": [
+    "1900-01-27"
+   ],
+   "description": [
+    "Chicago, Ill."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-21T17:45:41.532Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84025819/1900-01-27/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025819:00220720457:1900012701:0001/full/pct:3.125/0/default.jpg#h=289&w=188",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025819:00220720457:1900012701:0001/full/pct:6.25/0/default.jpg#h=579&w=376",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025819:00220720457:1900012701:0001/full/pct:12.5/0/default.jpg#h=1159&w=752"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "cook",
+    "illinois",
+    "cook county"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "sn84025819",
+    "00220720457",
+    "1"
+   ],
+   "numeric_shelf_id": 190001271,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "the chicago world (chicago, ill.) 1900-19??",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 35.438953,
+   "shelf_id": "sn84025819, 1900-01-27, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "african americans",
+    "newspapers",
+    "african american newspapers",
+    "united states",
+    "chicago",
+    "cook county (ill.)",
+    "cook",
+    "illinois",
+    "african american",
+    "chicago (ill.)",
+    "cook county"
+   ],
+   "timestamp": "2026-06-21T17:46:37.232Z",
+   "title": "The Chicago world (Chicago, Ill.), January 27, 1900",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84025819/1900-01-27/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84024048/1882-11-18/ed-1/",
+    "http://www.loc.gov/resource/sn84024048/1882-11-18/ed-1/"
+   ],
+   "batch": [
+    "dlc_crater_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1882-11-18",
+   "dates": [
+    "1882-11-18"
+   ],
+   "description": [
+    "Chicago, Ill."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-08-07T20:30:34.324Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84024048/1882-11-18/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1882111801:0001/full/pct:3.125/0/default.jpg#h=275&w=203",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1882111801:0001/full/pct:6.25/0/default.jpg#h=550&w=407",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1882111801:0001/full/pct:12.5/0/default.jpg#h=1101&w=815"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "cook county",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "sn84024048",
+    "00220720391",
+    "1"
+   ],
+   "numeric_shelf_id": 188211181,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "the conservator (chicago, ill.) 18??-1???",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 35.438953,
+   "shelf_id": "sn84024048, 1882-11-18, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "african americans",
+    "newspapers",
+    "united states",
+    "chicago",
+    "illinois",
+    "african american",
+    "chicago (ill.)",
+    "cook county"
+   ],
+   "timestamp": "2023-08-08T02:12:11.475Z",
+   "title": "The conservator (Chicago, Ill.), November 18, 1882",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84024048/1882-11-18/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84024048/1882-12-23/ed-1/",
+    "http://www.loc.gov/resource/sn84024048/1882-12-23/ed-1/"
+   ],
+   "batch": [
+    "dlc_crater_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1882-12-23",
+   "dates": [
+    "1882-12-23"
+   ],
+   "description": [
+    "Chicago, Ill."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-08-07T20:30:34.324Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84024048/1882-12-23/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1882122301:0001/full/pct:3.125/0/default.jpg#h=273&w=203",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1882122301:0001/full/pct:6.25/0/default.jpg#h=546&w=406",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1882122301:0001/full/pct:12.5/0/default.jpg#h=1092&w=812"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "cook county",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "sn84024048",
+    "00220720391",
+    "1"
+   ],
+   "numeric_shelf_id": 188212231,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "the conservator (chicago, ill.) 18??-1???",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 35.438953,
+   "shelf_id": "sn84024048, 1882-12-23, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "african americans",
+    "newspapers",
+    "united states",
+    "chicago",
+    "illinois",
+    "african american",
+    "chicago (ill.)",
+    "cook county"
+   ],
+   "timestamp": "2023-08-08T02:12:11.475Z",
+   "title": "The conservator (Chicago, Ill.), December 23, 1882",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84024048/1882-12-23/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84024048/1883-09-08/ed-1/",
+    "http://www.loc.gov/resource/sn84024048/1883-09-08/ed-1/"
+   ],
+   "batch": [
+    "dlc_crater_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1883-09-08",
+   "dates": [
+    "1883-09-08"
+   ],
+   "description": [
+    "Chicago, Ill."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-08-07T20:30:34.324Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84024048/1883-09-08/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1883090801:0001/full/pct:3.125/0/default.jpg#h=273&w=203",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1883090801:0001/full/pct:6.25/0/default.jpg#h=547&w=406",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1883090801:0001/full/pct:12.5/0/default.jpg#h=1095&w=812"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "cook county",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "sn84024048",
+    "00220720391",
+    "1"
+   ],
+   "numeric_shelf_id": 188309081,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "the conservator (chicago, ill.) 18??-1???",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 35.438953,
+   "shelf_id": "sn84024048, 1883-09-08, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "african americans",
+    "newspapers",
+    "united states",
+    "chicago",
+    "illinois",
+    "african american",
+    "chicago (ill.)",
+    "cook county"
+   ],
+   "timestamp": "2023-08-08T02:12:11.475Z",
+   "title": "The conservator (Chicago, Ill.), September 8, 1883",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84024048/1883-09-08/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84024048/1886-12-18/ed-1/",
+    "http://www.loc.gov/resource/sn84024048/1886-12-18/ed-1/"
+   ],
+   "batch": [
+    "dlc_crater_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1886-12-18",
+   "dates": [
+    "1886-12-18"
+   ],
+   "description": [
+    "Chicago, Ill."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-08-07T20:30:34.324Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84024048/1886-12-18/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1886121801:0001/full/pct:3.125/0/default.jpg#h=281&w=219",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1886121801:0001/full/pct:6.25/0/default.jpg#h=563&w=438",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_crater_ver01:data:sn84024048:00220720391:1886121801:0001/full/pct:12.5/0/default.jpg#h=1127&w=876"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "chicago",
+    "cook county",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "sn84024048",
+    "00220720391",
+    "1"
+   ],
+   "numeric_shelf_id": 188612181,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "chronicling america",
+    "the conservator (chicago, ill.) 18??-1???",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 35.438953,
+   "shelf_id": "sn84024048, 1886-12-18, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "african americans",
+    "newspapers",
+    "united states",
+    "chicago",
+    "illinois",
+    "african american",
+    "chicago (ill.)",
+    "cook county"
+   ],
+   "timestamp": "2023-08-08T02:12:11.475Z",
+   "title": "The conservator (Chicago, Ill.), December 18, 1886",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84024048/1886-12-18/ed-1/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 706,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001510/full/pct:12.5/0/default.jpg",
+      "width": 1238
+     },
+     {
+      "height": 1412,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001510/full/pct:25/0/default.jpg",
+      "width": 2476
+     },
+     {
+      "height": 5648,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001510/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 11043349,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001510.jp2",
+      "width": 9904
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 14593,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001510.gif",
+      "width": 263
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 167813564,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd410/g4104/g4104c/pm001510.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd410/g4104/g4104c/pm001510.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g4104c.pm001510/"
+  }
+ ],
+ "timestamp": 1796654968127
+}

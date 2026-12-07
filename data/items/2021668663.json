@@ -1,0 +1,2310 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.4312477,
+   "title": "The Changing Geography of the Gift Giver",
+   "url": "https://blogs.loc.gov/maps/2024/12/the-changing-geography-of-the-gift-giver/"
+  },
+  {
+   "score": 6.4312477,
+   "title": "The Hans Island \u201cPeace\u201d Agreement between Canada, Denmark, and Greenland",
+   "url": "https://blogs.loc.gov/law/2022/06/the-hans-island-peace-agreement-between-canada-denmark-and-greenland/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Barnes, R. F. D., Noetzel, G. L., Southerland, W. H. H. &amp; United States Hydrographic Office. Division Of Chart Construction Contributor. (1903) <cite>North America Polar Regions, Baffin Bay to Lincoln Sea</cite>. Washington, D.C.: United States Department of the Navy, Bureau of Equipment. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/2021668663/.",
+  "chicago": "Barnes, R. F. Draftsman, Gregor Lithographer Noetzel, William Henry Hudson Southerland, and  United States Hydrographic Office. Division Of Chart Construction Contributor. <cite>North America Polar Regions, Baffin Bay to Lincoln Sea</cite>. Washington, D.C.: United States Department of the Navy, Bureau of Equipment, 1903. Map. https://www.loc.gov/item/2021668663/.",
+  "mla": "Barnes, R. F. Draftsman, et al. <cite>North America Polar Regions, Baffin Bay to Lincoln Sea</cite>. Washington, D.C.: United States Department of the Navy, Bureau of Equipment, 1903. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2021668663/&gt;."
+ },
+ "item": {
+  "_version_": 1743711294823858176,
+  "access_restricted": false,
+  "aka": [
+   "https://hdl.loc.gov/loc.wdl/wdl.15668",
+   "http://www.loc.gov/resource/gdcwdl.wdl_15668/",
+   "http://www.loc.gov/item/2021668663/",
+   "http://lccn.loc.gov/2021668663",
+   "http://www.loc.gov/resource/wdl.15668/"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Barnes, R. F. Draftsman.",
+   "Noetzel, Gregor Lithographer.",
+   "Southerland, William Henry Hudson, 1852-1933 Associated Name.",
+   "United States. Hydrographic Office. Division of Chart Construction Contributor."
+  ],
+  "contributors": [
+   {
+    "barnes, r. f.": "https://www.loc.gov/search/?fa=contributor:barnes,+r.+f.&fo=json"
+   },
+   {
+    "noetzel, gregor": "https://www.loc.gov/search/?fa=contributor:noetzel,+gregor&fo=json"
+   },
+   {
+    "southerland, william henry hudson": "https://www.loc.gov/search/?fa=contributor:southerland,+william+henry+hudson&fo=json"
+   },
+   {
+    "united states. hydrographic office. division of chart construction": "https://www.loc.gov/search/?fa=contributor:united+states.+hydrographic+office.+division+of+chart+construction&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "Washington, D.C. : United States Department of the Navy, Bureau of Equipment, 1903."
+  ],
+  "date": "1903-01-01",
+  "dates": [
+   {
+    "1903": "https://www.loc.gov/search/?dates=1903/1903&fo=json"
+   }
+  ],
+  "description": [
+   "This map of the Arctic regions, published in 1903 by the Hydrographic Office of the U.S. Department of the Navy, shows the routes of three 19th-century British and American polar expeditions: the U.S.S. Polaris Expedition in 1871--72, under Captain C.F. Hall; the British Arctic Expedition in 1875--76, under Captain G.S. Nares, Royal Navy; and the Lady Franklin Bay Expedition in 1881--84, under Lieutenant A.W. Greely, U.S. Army. The map is annotated in red and blue to show two more recent expeditions led Robert E. Peary in 1900 and 1902. Relief is shown by contours, hachures, and spot elevations. Ocean depths are given in fathoms, heights in feet. The illustration at the top gives a view of the north coast of Greenland looking southward, with mountains shown in relief. Peary (1856--1920), a U.S. Navy officer, made a total of eight Arctic voyages, all starting from the west coast of Greenland. On his voyage of 1900, he reached and named Cape Morris Jesup at the northern tip of Greenland. The map includes an illustration of Peary and a companion raising the American flag over a cairn at the cape, which at 83\u00b0 39' North is identified as \"probably the most northern land on the Globe.\" On this same voyage, Peary ventured for the first time onto the pack ice and traveled as far north as 84\u00b0 17' (the map shows 83\u00b0 50') before turning back. In 1906 Peary claimed a \"furthest north\" of 87\u00b0 06'. On yet another expedition, in 1909, Peary claimed, on April 7, finally to have reached the North Pole, at 90\u00b0 North. He was accompanied by the African-American explorer Matthew Henson and four Greenland Eskimos, who had pushed off from the larger expedition comprised of seven Americans, 17 Eskimos, 19 sledges, and 133 dogs. Later analyses of Peary's personal log book and other evidence from the journey, however, have questioned his navigational record and raised doubts about whether he and Henson ever actually reached the pole."
+  ],
+  "digital_id": [
+   "https://hdl.loc.gov/loc.wdl/wdl.15668"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2021-07-24T06:05:30.421Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/2021668663#wdlpartner",
+   "http://lccn.loc.gov/2021668663#catalog-split-08"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "group": [
+   "wdlpartner",
+   "catalog-split-08",
+   "catalog",
+   "world-digital-library-partners",
+   "main-catalog-split-08",
+   "main-catalog"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/2021668663/",
+  "iiif_manifest_url": "https://www.loc.gov/item/2021668663/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:3.125/0/default.jpg",
+   "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:3.125/0/default.jpg#h=338&w=304",
+   "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:6.25/0/default.jpg#h=677&w=609",
+   "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:12.5/0/default.jpg#h=1354&w=1218",
+   "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:25/0/default.jpg#h=2709&w=2436",
+   "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:50/0/default.jpg#h=5418&w=4872",
+   "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:100/0/default.jpg#h=10836&w=9744"
+  ],
+  "index": 1,
+  "item": {
+   "contributors": [
+    "Barnes, R. F. Draftsman.",
+    "Noetzel, Gregor Lithographer.",
+    "Southerland, William Henry Hudson, 1852-1933 Associated Name.",
+    "United States. Hydrographic Office. Division of Chart Construction Contributor."
+   ],
+   "created_published": [
+    "Washington, D.C. : United States Department of the Navy, Bureau of Equipment, 1903."
+   ],
+   "date": "1903",
+   "digital_id": [
+    "https://hdl.loc.gov/loc.wdl/wdl.15668"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "language": [
+    "eng"
+   ],
+   "medium": [
+    "1 online resource."
+   ],
+   "notes": [
+    "Title devised, in English, by Library staff.",
+    "\"Scale approximately 1:1,320,000\"--Note extracted from World Digital Library.",
+    "Original resource extent: 1 map : color, annotated ; 84 x 79 centimeters.",
+    "Original resource at: University of Wisconsin-Milwaukee Libraries.",
+    "Content in English.",
+    "Description based on data extracted from World Digital Library, which may be extracted from partner institutions."
+   ],
+   "other_title": [
+    "North America Polar Regions Baffin Bay to Lincoln Sea"
+   ],
+   "source_collection": [
+    "American Geographical Society Library Digital Map Collection"
+   ],
+   "subjects": [
+    "Denmark--Greenland",
+    "Canada--Nunavut",
+    "1871 to 1902",
+    "Arctic regions",
+    "Ellesmere Island (Nunavut)",
+    "Exploration and encounters",
+    "Explorers",
+    "Greely, A.W. (Adolphus Washington), 1844-1935",
+    "Hall, Charles Francis, 1821-1871",
+    "Nares, George S. (George Strong), 1831-1915",
+    "Peary, Robert E. (Robert Edwin), 1856-1920",
+    "United States. Navy"
+   ],
+   "summary": [
+    "This map of the Arctic regions, published in 1903 by the Hydrographic Office of the U.S. Department of the Navy, shows the routes of three 19th-century British and American polar expeditions: the U.S.S. Polaris Expedition in 1871--72, under Captain C.F. Hall; the British Arctic Expedition in 1875--76, under Captain G.S. Nares, Royal Navy; and the Lady Franklin Bay Expedition in 1881--84, under Lieutenant A.W. Greely, U.S. Army. The map is annotated in red and blue to show two more recent expeditions led Robert E. Peary in 1900 and 1902. Relief is shown by contours, hachures, and spot elevations. Ocean depths are given in fathoms, heights in feet. The illustration at the top gives a view of the north coast of Greenland looking southward, with mountains shown in relief. Peary (1856--1920), a U.S. Navy officer, made a total of eight Arctic voyages, all starting from the west coast of Greenland. On his voyage of 1900, he reached and named Cape Morris Jesup at the northern tip of Greenland. The map includes an illustration of Peary and a companion raising the American flag over a cairn at the cape, which at 83\u00b0 39' North is identified as \"probably the most northern land on the Globe.\" On this same voyage, Peary ventured for the first time onto the pack ice and traveled as far north as 84\u00b0 17' (the map shows 83\u00b0 50') before turning back. In 1906 Peary claimed a \"furthest north\" of 87\u00b0 06'. On yet another expedition, in 1909, Peary claimed, on April 7, finally to have reached the North Pole, at 90\u00b0 North. He was accompanied by the African-American explorer Matthew Henson and four Greenland Eskimos, who had pushed off from the larger expedition comprised of seven Americans, 17 Eskimos, 19 sledges, and 133 dogs. Later analyses of Peary's personal log book and other evidence from the journey, however, have questioned his navigational record and raised doubts about whether he and Henson ever actually reached the pole."
+   ],
+   "title": "North America Polar Regions, Baffin Bay to Lincoln Sea."
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "2021668663",
+  "location": [
+   "denmark",
+   "nunavut",
+   "greenland",
+   "canada"
+  ],
+  "location_country": [
+   "denmark",
+   "canada"
+  ],
+  "location_state": [
+   "greenland",
+   "nunavut"
+  ],
+  "locations": [
+   {
+    "canada": "https://www.loc.gov/search/?fa=location:canada&fo=json"
+   },
+   {
+    "denmark": "https://www.loc.gov/search/?fa=location:denmark&fo=json"
+   },
+   {
+    "greenland": "https://www.loc.gov/search/?fa=location:greenland&fo=json"
+   },
+   {
+    "nunavut": "https://www.loc.gov/search/?fa=location:nunavut&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "canada": "https://www.loc.gov/search/?fa=location_country:canada&fo=json"
+   },
+   {
+    "denmark": "https://www.loc.gov/search/?fa=location_country:denmark&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "greenland": "https://www.loc.gov/search/?fa=location_state:greenland&fo=json"
+   },
+   {
+    "nunavut": "https://www.loc.gov/search/?fa=location_state:nunavut&fo=json"
+   }
+  ],
+  "medium": [
+   "1 online resource."
+  ],
+  "mime_type": [
+   "application/zip",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Title devised, in English, by Library staff.",
+   "\"Scale approximately 1:1,320,000\"--Note extracted from World Digital Library.",
+   "Original resource extent: 1 map : color, annotated ; 84 x 79 centimeters.",
+   "Original resource at: University of Wisconsin-Milwaukee Libraries.",
+   "Content in English.",
+   "Description based on data extracted from World Digital Library, which may be extracted from partner institutions."
+  ],
+  "number": [
+   "2021-07-14t08:39:38",
+   "2021668663"
+  ],
+  "number_lccn": [
+   "2021668663"
+  ],
+  "number_source_modified": [
+   "2021-07-14t08:39:38"
+  ],
+  "online_format": [
+   "compressed data",
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/2021668663/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/2021668663/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/2021668663/dc"
+   }
+  ],
+  "other_title": [
+   "North America Polar Regions Baffin Bay to Lincoln Sea"
+  ],
+  "partof": [
+   {
+    "count": 195,
+    "title": "university of wisconsin-milwaukee libraries",
+    "url": "https://www.loc.gov/search/?fa=partof:university+of+wisconsin-milwaukee+libraries&fo=json"
+   },
+   {
+    "count": 5089,
+    "title": "world digital library - partner items",
+    "url": "https://www.loc.gov/search/?fa=partof:world+digital+library+-+partner+items&fo=json"
+   },
+   {
+    "count": 20945,
+    "title": "world digital library",
+    "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:3.125/0/default.jpg",
+    "url": "https://www.loc.gov/resource/gdcwdl.wdl_15668/",
+    "zip": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/15/66/8/wdl_15668/wdl_15668.zip"
+   }
+  ],
+  "rights": [
+   "<p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>"
+  ],
+  "score": 17.157442,
+  "shard": "01",
+  "shelf_id": "http://lccn.loc.gov/2021668663",
+  "site": [
+   "catalog"
+  ],
+  "source_collection": [
+   "American Geographical Society Library Digital Map Collection"
+  ],
+  "subject": [
+   "peary, robert e. (robert edwin)",
+   "nunavut",
+   "greenland",
+   "nares, george s. (george strong)",
+   "greely, a.w. (adolphus washington)",
+   "arctic regions",
+   "exploration and encounters",
+   "denmark",
+   "united states. navy",
+   "canada",
+   "hall, charles francis",
+   "explorers",
+   "ellesmere island (nunavut)",
+   "1871 to 1902"
+  ],
+  "subject_headings": [
+   "Denmark--Greenland",
+   "Canada--Nunavut",
+   "1871 to 1902",
+   "Arctic regions",
+   "Ellesmere Island (Nunavut)",
+   "Exploration and encounters",
+   "Explorers",
+   "Greely, A.W. (Adolphus Washington), 1844-1935",
+   "Hall, Charles Francis, 1821-1871",
+   "Nares, George S. (George Strong), 1831-1915",
+   "Peary, Robert E. (Robert Edwin), 1856-1920",
+   "United States. Navy"
+  ],
+  "subjects": [
+   {
+    "1871 to 1902": "https://www.loc.gov/search/?fa=subject:1871+to+1902&fo=json"
+   },
+   {
+    "arctic regions": "https://www.loc.gov/search/?fa=subject:arctic+regions&fo=json"
+   },
+   {
+    "canada": "https://www.loc.gov/search/?fa=subject:canada&fo=json"
+   },
+   {
+    "denmark": "https://www.loc.gov/search/?fa=subject:denmark&fo=json"
+   },
+   {
+    "ellesmere island (nunavut)": "https://www.loc.gov/search/?fa=subject:ellesmere+island+%28nunavut%29&fo=json"
+   },
+   {
+    "exploration and encounters": "https://www.loc.gov/search/?fa=subject:exploration+and+encounters&fo=json"
+   },
+   {
+    "explorers": "https://www.loc.gov/search/?fa=subject:explorers&fo=json"
+   },
+   {
+    "greely, a.w. (adolphus washington)": "https://www.loc.gov/search/?fa=subject:greely,+a.w.+%28adolphus+washington%29&fo=json"
+   },
+   {
+    "greenland": "https://www.loc.gov/search/?fa=subject:greenland&fo=json"
+   },
+   {
+    "hall, charles francis": "https://www.loc.gov/search/?fa=subject:hall,+charles+francis&fo=json"
+   },
+   {
+    "nares, george s. (george strong)": "https://www.loc.gov/search/?fa=subject:nares,+george+s.+%28george+strong%29&fo=json"
+   },
+   {
+    "nunavut": "https://www.loc.gov/search/?fa=subject:nunavut&fo=json"
+   },
+   {
+    "peary, robert e. (robert edwin)": "https://www.loc.gov/search/?fa=subject:peary,+robert+e.+%28robert+edwin%29&fo=json"
+   },
+   {
+    "united states. navy": "https://www.loc.gov/search/?fa=subject:united+states.+navy&fo=json"
+   }
+  ],
+  "summary": [
+   "This map of the Arctic regions, published in 1903 by the Hydrographic Office of the U.S. Department of the Navy, shows the routes of three 19th-century British and American polar expeditions: the U.S.S. Polaris Expedition in 1871--72, under Captain C.F. Hall; the British Arctic Expedition in 1875--76, under Captain G.S. Nares, Royal Navy; and the Lady Franklin Bay Expedition in 1881--84, under Lieutenant A.W. Greely, U.S. Army. The map is annotated in red and blue to show two more recent expeditions led Robert E. Peary in 1900 and 1902. Relief is shown by contours, hachures, and spot elevations. Ocean depths are given in fathoms, heights in feet. The illustration at the top gives a view of the north coast of Greenland looking southward, with mountains shown in relief. Peary (1856--1920), a U.S. Navy officer, made a total of eight Arctic voyages, all starting from the west coast of Greenland. On his voyage of 1900, he reached and named Cape Morris Jesup at the northern tip of Greenland. The map includes an illustration of Peary and a companion raising the American flag over a cairn at the cape, which at 83\u00b0 39' North is identified as \"probably the most northern land on the Globe.\" On this same voyage, Peary ventured for the first time onto the pack ice and traveled as far north as 84\u00b0 17' (the map shows 83\u00b0 50') before turning back. In 1906 Peary claimed a \"furthest north\" of 87\u00b0 06'. On yet another expedition, in 1909, Peary claimed, on April 7, finally to have reached the North Pole, at 90\u00b0 North. He was accompanied by the African-American explorer Matthew Henson and four Greenland Eskimos, who had pushed off from the larger expedition comprised of seven Americans, 17 Eskimos, 19 sledges, and 133 dogs. Later analyses of Peary's personal log book and other evidence from the journey, however, have questioned his navigational record and raised doubts about whether he and Henson ever actually reached the pole."
+  ],
+  "timestamp": "2022-09-11T21:44:36.781Z",
+  "title": "North America Polar Regions, Baffin Bay to Lincoln Sea.",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/2021668663/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/2021668436/",
+    "http://lccn.loc.gov/2021668436",
+    "http://www.loc.gov/resource/gdcwdl.wdl_06767/",
+    "https://hdl.loc.gov/loc.wdl/wdl.6767",
+    "http://www.loc.gov/resource/wdl.6767/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "flaherty, robert joseph",
+    "wetallok"
+   ],
+   "date": "1909-01-01",
+   "dates": [
+    "1909"
+   ],
+   "description": [
+    "This map is the central object in the story of how geographical knowledge was passed from an Inuk man named Wetalltok to a non-native explorer. In an article in the Geographical Review in 1918, Robert J. Flaherty (1884--1951) recounted the story of how, while he was searching for iron ore deposits on the east coast of Hudson Bay, Canada, Wetallok explained the intricacies of the bay's island system and shared with him this remarkably accurate Eskimo map, which Flaherty reproduced in the article. Flaherty later became a director and producer whose first film, Nanook of the North (1922), was one of the best known documentaries of the silent-era. Flaherty also told the story of his encounter with Wetallok in his 1924 book, My Eskimo Friends: \"Nanook of the North.\" Recent historians of cartography, notably G. Malcolm Lewis in Cartographic Encounters: Perspectives on Native American Mapmaking and Map Use, and Lewis and David Woodward in History of Cartography, also have used the map as an example of indigenous cartography. The map is drawn with pencil on the back of a missionary lithograph. Notations are in English and Inuktitut syllabics. Flaherty's annotations include \"Little Whale River\" [with arrow], \"Whale River\" [with arrow], and \"3 days = dogs = app. 70 miles.\""
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T06:03:15.105Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-06",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-06",
+    "main-catalog"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2021668436/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:7:wdl_06767:002_am004589/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:7:wdl_06767:002_am004589/full/pct:6.25/0/default.jpg#h=264&w=234",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:7:wdl_06767:002_am004589/full/pct:12.5/0/default.jpg#h=529&w=469",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:7:wdl_06767:002_am004589/full/pct:25/0/default.jpg#h=1059&w=939",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:7:wdl_06767:002_am004589/full/pct:50/0/default.jpg#h=2118&w=1879",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:7:wdl_06767:002_am004589/full/pct:100/0/default.jpg#h=4237&w=3759"
+   ],
+   "index": 1,
+   "language": [
+    "inuktitut",
+    "english"
+   ],
+   "location": [
+    "belcher islands",
+    "nunavut",
+    "canada"
+   ],
+   "mime_type": [
+    "application/zip",
+    "application/pdf",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021-07-14t08:38:15",
+    "2021668436"
+   ],
+   "online_format": [
+    "compressed data",
+    "pdf",
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "catalog",
+    "world digital library - partner items",
+    "university of wisconsin-milwaukee libraries"
+   ],
+   "score": 39.50073,
+   "shelf_id": "http://lccn.loc.gov/2021668436",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "nunavut",
+    "indians of north america",
+    "canada",
+    "belcher islands",
+    "inuit",
+    "eskimo cartography",
+    "indigenous peoples"
+   ],
+   "timestamp": "2022-09-11T21:44:17.806Z",
+   "title": "Map of Belcher Islands.",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2021668436/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/2021668471/",
+    "http://lccn.loc.gov/2021668471",
+    "http://www.loc.gov/resource/gdcwdl.wdl_11258/",
+    "http://www.loc.gov/resource/wdl.11258/",
+    "https://hdl.loc.gov/loc.wdl/wdl.11258"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "egede, hans"
+   ],
+   "date": "1737-01-01",
+   "dates": [
+    "1737"
+   ],
+   "description": [
+    "This map of Greenland is by Hans Poulsen Egede (1686--1758), the Norwegian-born Lutheran clergyman and missionary known as the \"Apostle of Greenland.\" Egede made two journeys, in 1723 and in 1724, to explore the west coast of Greenland with the goals of mapping the coastline and obtaining information about the ancient Norse settlements on the island. Egede lived and worked in Greenland from 1721 to 1736. Upon his return to Denmark, he had this map made and published a book, Omst\u00e6ndelig og udf\u00f8rlig relation, angaaende den gr\u00f8nlandske missions begyndelse og forts\u00e6ttelse, samt hvad ellers mere der ved landets recognoscering (Relation, about the beginning and continuation of the Greenland missions; Copenhagen, 1738), in which he described his many initial difficulties. The map is extensively annotated in Danish and includes a scene at the lower right apparently depicting Inuits and Europeans in a fight with bows and arrows. The cartouche reads: \"A new outline of the western side of Old Greenland from 60 to 67 degrees surveyed in 1723 and 1724 and along the land and in the fiords diligently reconnoitered by Hans Egede, first Royal Danish Missionary in Greenland. Copenhagen, 4 January, 1737.\""
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T13:31:20.382Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-05",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-05",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2021668471/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:25:8:wdl_11258:511883/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:25:8:wdl_11258:511883/full/pct:6.25/0/default.jpg#h=330&w=413",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:25:8:wdl_11258:511883/full/pct:12.5/0/default.jpg#h=660&w=827",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:25:8:wdl_11258:511883/full/pct:25/0/default.jpg#h=1320&w=1654",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:25:8:wdl_11258:511883/full/pct:50/0/default.jpg#h=2640&w=3309",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:25:8:wdl_11258:511883/full/pct:100/0/default.jpg#h=5281&w=6619"
+   ],
+   "index": 2,
+   "language": [
+    "danish"
+   ],
+   "location": [
+    "denmark",
+    "greenland"
+   ],
+   "mime_type": [
+    "application/zip",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021668471",
+    "2021-07-14t08:38:27"
+   ],
+   "online_format": [
+    "compressed data",
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Gr\u00f8nlandia Antiqua"
+   ],
+   "partof": [
+    "world digital library",
+    "catalog",
+    "royal library, denmark",
+    "world digital library - partner items"
+   ],
+   "score": 33.725525,
+   "shelf_id": "http://lccn.loc.gov/2021668471",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "missionaries",
+    "greenland",
+    "exploration and encounters",
+    "denmark",
+    "manuscript maps",
+    "indigenous peoples",
+    "1723 to 1724"
+   ],
+   "timestamp": "2022-09-11T21:44:17.806Z",
+   "title": "Map of Greenland.",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2021668471/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/resource/gdcwdl.wdl_15486/",
+    "https://hdl.loc.gov/loc.wdl/wdl.15486",
+    "http://www.loc.gov/item/2021668634/",
+    "http://lccn.loc.gov/2021668634",
+    "http://www.loc.gov/resource/wdl.15486/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "buache, jean-nicolas",
+    "la p\u00e9rouse, jean-fran\u00e7ois de galaup, comte de"
+   ],
+   "date": "1785-01-01",
+   "dates": [
+    "1785"
+   ],
+   "description": [
+    "Carte de l'Oce\u0301an ou\u0300 sont trace\u0301es les diffe\u0301rentes routes des navigateurs au tour du monde (Map of the ocean showing the different routes of the navigators around the world) was made by the French cartographer Jean-Nicolas Buache (1741-1825) to plan and subsequently chart the discoveries made on the voyage around the world of the French explorer Jean-Franc\u0327ois de Galaup La Pe\u0301rouse (1741-88). In 1783 the French government decided to send an expedition to the Pacific to complete the work begun by the British explorer James Cook, and in particular to chart the Bering Sea, the geography of which was still poorly understood by Europeans. La Pe\u0301rouse, a naval officer who had distinguished himself in two wars, including the American Revolution, was chosen to head the expedition. The preparatory map made for La Pe\u0301rouse's voyage constituted a veritable catalog of geographic uncertainties in the Pacific Ocean. The map showed both the planned itinerary of La Pe\u0301rouse and the routes of the principal European voyages in the Pacific up to the 1780s. In North America, a large part of the coast between Mount Saint Elias (in present-day Alaska) and the port of Monterey had yet to be explored. Five copies of the map were made; one copy was sent to King Louis XVI, who had it filled in as he received news about the progress of the expedition. Findings from the exploration of the western coasts of America were carefully noted in a loose-leaf folio. The image showing La Pe\u0301rouse's route and discoveries then could be superimposed, for direct comparison, on those showing the discoveries of Cook, the Spanish, and other explorers. La Pe\u0301rouse sailed from Brest August 1, 1785. He made important discoveries in the North Pacific--determining, for example, that Sakhalin is an island--but he never made it back to France. In March 1788 he was shipwrecked at Vanikoro, Santa Cruz (present-day Solomon Islands)."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T06:05:13.207Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-06",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-06",
+    "main-catalog"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2021668634/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:6:wdl_15486:F0000001/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:6:wdl_15486:F0000001/full/pct:6.25/0/default.jpg#h=150&w=379",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:6:wdl_15486:F0000001/full/pct:12.5/0/default.jpg#h=301&w=759",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:6:wdl_15486:F0000001/full/pct:25/0/default.jpg#h=602&w=1518",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:6:wdl_15486:F0000001/full/pct:50/0/default.jpg#h=1205&w=3036",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:6:wdl_15486:F0000001/full/pct:100/0/default.jpg#h=2411&w=6072"
+   ],
+   "index": 3,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "united states of america",
+    "republic of korea",
+    "china",
+    "democratic people's republic of korea",
+    "japan",
+    "canada",
+    "russian federation",
+    "mexico"
+   ],
+   "mime_type": [
+    "application/zip",
+    "application/pdf",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021668634",
+    "2021-07-14t08:39:27"
+   ],
+   "online_format": [
+    "compressed data",
+    "pdf",
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Carte de l'Oc\u00e9an o\u00f9 sont trac\u00e9es les diff\u00e9rentes routes des navigateurs au tour du monde"
+   ],
+   "partof": [
+    "world digital library",
+    "catalog",
+    "world digital library - partner items",
+    "national library of france"
+   ],
+   "score": 23.912546,
+   "shelf_id": "http://lccn.loc.gov/2021668634",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states of america",
+    "republic of korea",
+    "china",
+    "exploration and encounters",
+    "democratic people's republic of korea",
+    "cook, james",
+    "japan",
+    "explorers",
+    "canada",
+    "pacific ocean",
+    "russian federation",
+    "manuscript maps",
+    "la p\u00e9rouse, jean-fran\u00e7ois de galaup, comte de",
+    "mexico"
+   ],
+   "timestamp": "2022-09-11T21:44:36.781Z",
+   "title": "Map of the Ocean Showing the Different Routes of the Navigators around the World.",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2021668634/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2021668666",
+    "http://www.loc.gov/resource/gdcwdl.wdl_15671/",
+    "http://www.loc.gov/item/2021668666/",
+    "http://www.loc.gov/resource/wdl.15671/",
+    "https://hdl.loc.gov/loc.wdl/wdl.15671"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "j. & c. walker",
+    "ross, james clark, sir"
+   ],
+   "date": "1847-01-01",
+   "dates": [
+    "1847"
+   ],
+   "description": [
+    "This chart of the South Pole and the polar seas was produced in 1847 by Sir James Clark Ross (1800--1862), a British polar explorer and naval officer who was also one of Britain's leading authorities on terrestrial magnetism. After several voyages to the Arctic, from 1839 to 1843 Ross commanded the Royal Navy expedition to the Antarctic. He made important geographic and magnetic observations and discovered Victoria Land, McMurdo Sound, Mount Erebus, the Ross ice barrier, and other features of the continent. The map shows the track of Ross's two ships, H.M.S. Erebus and H.M.S. Terror, and documents the measurements and observations made by the expedition. Relief is shown by hachures. Located more than 2,800 kilometers from the South geographic pole, the South magnetic pole is the point on the surface of the Earth at which the direction of the Earth's magnetic field is vertically upward. The \"magnetic dip,\" the angle between the horizontal plane and the Earth's magnetic field lines, is 90\u00b0 at the South and North magnetic poles. The measurements of the dip recorded on the map show Ross's attempt to locate the magnetic pole, which he approximated but never reached."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T06:05:41.860Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-11",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-11",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2021668666/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:1:wdl_15671:am007447/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:1:wdl_15671:am007447/full/pct:6.25/0/default.jpg#h=323&w=321",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:1:wdl_15671:am007447/full/pct:12.5/0/default.jpg#h=646&w=643",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:1:wdl_15671:am007447/full/pct:25/0/default.jpg#h=1292&w=1286",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:1:wdl_15671:am007447/full/pct:50/0/default.jpg#h=2584&w=2572",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:1:wdl_15671:am007447/full/pct:100/0/default.jpg#h=5168&w=5144"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "mime_type": [
+    "application/zip",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021-07-14t08:39:39",
+    "2021668666"
+   ],
+   "online_format": [
+    "compressed data",
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "South Polar Chart Shewing the Discoveries and Track of H.M.S. Erebus and Terror during the Years 1840,1,2,3"
+   ],
+   "partof": [
+    "world digital library",
+    "catalog",
+    "world digital library - partner items",
+    "university of wisconsin-milwaukee libraries"
+   ],
+   "score": 23.839424,
+   "shelf_id": "http://lccn.loc.gov/2021668666",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "great britain. royal navy",
+    "expeditions and surveys",
+    "exploration and encounters",
+    "1840 to 1843",
+    "geomagnetism",
+    "ross, james clark, sir",
+    "magnetic declination",
+    "magnetic pole",
+    "terror (ship)",
+    "erebus (ship)",
+    "explorers"
+   ],
+   "timestamp": "2022-09-11T21:44:36.781Z",
+   "title": "South Polar Chart Showing the Discoveries and Track of H.M.S. Erebus and Terror during the Years 1840, 1841, 1842, and 1843.",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2021668666/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://hdl.loc.gov/loc.wdl/wdl.15484",
+    "http://www.loc.gov/resource/wdl.15484/",
+    "http://lccn.loc.gov/2021668632",
+    "http://www.loc.gov/resource/gdcwdl.wdl_15484/",
+    "http://www.loc.gov/item/2021668632/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "l'isle, guillaume de",
+    "ochagac, flourished 18th century"
+   ],
+   "date": "1722-01-01",
+   "dates": [
+    "1722"
+   ],
+   "description": [
+    "Shown here is a manuscript map depicting the \"course of the rivers and streams flowing westward from the north of Lake Superior.\" The anonymous author of the map composed it \"following a chart made by the Indian Ochagac and others.\" Ochagac's description of an \"undrinkable body of water\" with \"ebb and flow\" led the anonymous French mapmaker to draw conclusions about a great \"Western River\" that discharged itself into the \"South Sea\" (Pacific Ocean). The map shows different Native American nations, including the Sioux and the Assiniboine. The scale is given in lieues (leagues), an old French measurement that varied by degrees and time (very approximately, one lieu = three kilometers). In December 1730 the French explorer and fur trader Pierre Gaultier de Varennes, sieur de La Ve\u0301rendrye (1685--1749), presented to the governor of Canada, Charles de la Boische, Marquis de Beauharnois, a plan to find the Western Sea, based upon information provided by Ochagac (also seen as Auchagah, a Cree from around Fort Kaministiquia). In 1731, La Ve\u0301rendrye obtained a concession for the fur trade monopoly in the lands of the Sioux to finance his expeditions. From 1731 to 1744 La Ve\u0301rendrye and three of his sons, Jean-Baptiste, Pierre, and Franc\u0327ois, searched for the Western Sea by way of the Great Lakes. Although he did not find the Western Sea, La Ve\u0301rendrye explored the region from Fort Kaministiquia (north of Lake Superior) to Lakes Winnipeg and Manitoba and the White River (Saskatchewan) and created a series of trading posts, including Fort Maurepas (on the Red River) in 1734 and Fort La Reine (at present-day Portage La Prairie) in 1738."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T06:05:13.207Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-04",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-04",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2021668632/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:4:wdl_15484:F0000001/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:4:wdl_15484:F0000001/full/pct:6.25/0/default.jpg#h=150&w=417",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:4:wdl_15484:F0000001/full/pct:12.5/0/default.jpg#h=301&w=835",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:4:wdl_15484:F0000001/full/pct:25/0/default.jpg#h=603&w=1670",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:4:wdl_15484:F0000001/full/pct:50/0/default.jpg#h=1207&w=3340",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:4:wdl_15484:F0000001/full/pct:100/0/default.jpg#h=2415&w=6681"
+   ],
+   "index": 5,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "manitoba",
+    "ontario",
+    "canada"
+   ],
+   "mime_type": [
+    "application/zip",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021668632",
+    "2021-07-14t08:39:26"
+   ],
+   "online_format": [
+    "compressed data",
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Cours des rivi\u00e8res, et fleuves, courant \u00e0 l'ouest du nord du Lac Sup\u00e9rieur"
+   ],
+   "partof": [
+    "world digital library",
+    "catalog",
+    "world digital library - partner items",
+    "national library of france"
+   ],
+   "score": 18.150433,
+   "shelf_id": "http://lccn.loc.gov/2021668632",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "ontario",
+    "manitoba",
+    "exploration and encounters",
+    "indians of north america",
+    "superior, lake",
+    "canada",
+    "river of the west (mythical body of water)",
+    "manuscript maps",
+    "indigenous peoples"
+   ],
+   "timestamp": "2022-09-11T21:44:36.781Z",
+   "title": "Course of the Rivers and Streams Flowing to the West from the North of Lake Superior.",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2021668632/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/2021668633/",
+    "http://lccn.loc.gov/2021668633",
+    "http://www.loc.gov/resource/gdcwdl.wdl_15485/",
+    "http://www.loc.gov/resource/wdl.15485/",
+    "https://hdl.loc.gov/loc.wdl/wdl.15485"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "l'isle, joseph-nicolas de",
+    "buache, philippe"
+   ],
+   "date": "1750-01-01",
+   "dates": [
+    "1750"
+   ],
+   "description": [
+    "Carte des nouvelles de\u0301couvertes au nord de la mer du sud tant a\u0300 l'est de la Sibe\u0301rie et du Kamtchatka qu'a\u0300 l'ouest de la Nouvelle France (Map of new discoveries north of the South Sea, in Eastern Siberia and Kamchatka, and in western New France) was created in 1750 by the Philippe Buache (1700-73), son-in-law of the great French cartographer Guillaume de L'Isle (1675-1726), and Joseph-Nicolas de L'Isle (1688-1768), brother of Guillaume de L'Isle. The map is centered on the North Pacific Ocean, referred to here as the northern part of the Southern Sea, and shows an enormous \"Bay or Western Sea\" cutting deeply into the Pacific coast of western Canada. Buache and de L'Isle based the map on the pseudo-discoveries of Bartholomew de Fonte, a Spanish admiral who was purported to have made a journey to the northwest coast of North America in around 1640 and discovered a passage linking the Pacific and Atlantic oceans. De Fonte's supposed findings were published in 1708 in a London magazine, Monthly Miscellany or Memoirs for the Curious. There is no evidence that de Fonte made the claimed discoveries or that he even existed. Buache and de L'Isle both were experienced cartographers, and de L'Isle had worked for a time in Saint Petersburg, where he learned about Russian explorations in the North Pacific (several Russian voyages in the region are marked on this map). Both men nonetheless were taken in by de Fonte, who appears to have been a fictional creation of the London magazine editor or a contributor."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T06:05:13.207Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-05",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-05",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2021668633/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:5:wdl_15485:F0000001/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:5:wdl_15485:F0000001/full/pct:6.25/0/default.jpg#h=257&w=363",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:5:wdl_15485:F0000001/full/pct:12.5/0/default.jpg#h=515&w=726",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:5:wdl_15485:F0000001/full/pct:25/0/default.jpg#h=1030&w=1453",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:5:wdl_15485:F0000001/full/pct:50/0/default.jpg#h=2060&w=2906",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:5:wdl_15485:F0000001/full/pct:100/0/default.jpg#h=4121&w=5813"
+   ],
+   "index": 6,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "united states of america",
+    "republic of korea",
+    "china",
+    "democratic people's republic of korea",
+    "japan",
+    "canada",
+    "russian federation",
+    "mexico"
+   ],
+   "mime_type": [
+    "application/zip",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021668633",
+    "2021-07-14t08:39:26"
+   ],
+   "online_format": [
+    "compressed data",
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Carte des nouvelles d\u00e9couvertes au nord de la mer du sud tant \u00e0 l'est de la Sib\u00e9rie et du Kamtchatka qu'\u00e0 l'ouest de la Nouvelle France"
+   ],
+   "partof": [
+    "world digital library",
+    "catalog",
+    "world digital library - partner items",
+    "national library of france"
+   ],
+   "score": 18.150433,
+   "shelf_id": "http://lccn.loc.gov/2021668633",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states of america",
+    "republic of korea",
+    "china",
+    "exploration and encounters",
+    "democratic people's republic of korea",
+    "japan",
+    "canada",
+    "western sea (mythical body of water)",
+    "russian federation",
+    "mexico"
+   ],
+   "timestamp": "2022-09-11T21:44:36.781Z",
+   "title": "Map of New Discoveries North of the South Sea, in Eastern Siberia and Kamchatka, and in Western New France.",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2021668633/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "wdlpartner",
+   "catalog-split-08",
+   "catalog",
+   "world-digital-library-partners",
+   "main-catalog-split-08",
+   "main-catalog",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-05",
+   "main-catalog-split-05",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "catalog-split-04",
+   "main-catalog-split-04",
+   "cph",
+   "miscellaneous-items-high-demand",
+   "gdc/scd",
+   "general-collections-scan-on-demand-new",
+   "ll/glrd",
+   "publications-of-the-law-library-of-congress",
+   "catalog-split-03",
+   "main-catalog-split-03"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 1.5646233558654785,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "2021668663/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/2021668663/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/2021668663/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654962.3722506,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/resource/wdl.1527/",
+    "http://www.loc.gov/item/2021669471/",
+    "http://lccn.loc.gov/2021669471",
+    "https://hdl.loc.gov/loc.wdl/wdl.1527",
+    "http://www.loc.gov/resource/gdcwdl.wdl_01527/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "anthony, edward",
+    "brady, mathew b."
+   ],
+   "date": "1861-01-01",
+   "dates": [
+    "1861"
+   ],
+   "description": [
+    "Elisha Kent Kane (1820--57) was an American Arctic explorer. He studied medicine in his native Philadelphia and in 1843 entered the U.S. Navy as a surgeon. In 1850 he sailed as the senior medical officer and naturalist on an expedition in search of Sir John Franklin (1786--1847), the British naval officer and explorer who had been missing in the Canadian Arctic since 1845. Funded by New York merchant Henry Grinnell and carried out by the U.S. Navy, the expedition explored Lancaster Sound and Wellington Channel and found one of Franklin's camps but no trace of the men. The expedition was led by Lieutenant Edwin Jesse De Haven and consisted of two ships, the brigs Advance and Rescue. In 1853--55 Kane commanded a second expedition, also funded by Grinnell, which also failed to find Franklin. Kane wrote books about both of his Arctic adventures. The image is from an album of mostly Civil War-era portraits by the famous American photographer Matthew Brady (circa 1823-96) that belonged to Emperor Pedro II of Brazil (1825-91), a collector of photography as well as a photographer himself. The album was a gift to the emperor from Edward Anthony (1818-88), another early American photographer who, in partnership with his brother, owned a company that in the 1850s became the leading seller of photographic supplies in the United States. Dom Pedro may have acquired the album during a trip to the United States in 1876 when he, along with President Ulysses S. Grant, opened the Centennial Exposition in Philadelphia. Brady was born in upstate New York, the son of immigrants from Ireland. Best known for his photographs documenting the battles of the American Civil War, he began his career in 1844 when he opened a daguerreotype portrait studio at the corner of Broadway and Fulton Streets in New York City. Over the course of the next several decades, Brady produced portraits of leading American public figures, many of which were published as engravings in magazines and newspapers. In 1858 he opened a branch in Washington, DC. The album, which also contains a small number of non-photographic prints, is part of the Thereza Christina Maria Collection at the National Library of Brazil. The collection is composed of 21,742 photos assembled by Emperor Pedro II throughout his life and donated by him to the national library. The collection covers a wide variety of subjects. It documents the achievements of Brazil and Brazilians in the 19th century and also includes many photographs of Europe, Africa, and North America."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T06:13:10.249Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-06",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-06",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2021669471/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:52:7:wdl_01527:icon966397/full/pct:12.5/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:52:7:wdl_01527:icon966397/full/pct:12.5/0/default.jpg#h=340&w=223",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:52:7:wdl_01527:icon966397/full/pct:25/0/default.jpg#h=680&w=447",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:52:7:wdl_01527:icon966397/full/pct:50/0/default.jpg#h=1360&w=894",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:52:7:wdl_01527:icon966397/full/pct:100/0/default.jpg#h=2720&w=1789"
+   ],
+   "index": 1,
+   "language": [
+    "no linguistic content",
+    "not applicable"
+   ],
+   "location": [
+    "pennsylvania",
+    "united states of america",
+    "nunavut",
+    "canada"
+   ],
+   "mime_type": [
+    "application/zip",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021-07-16t09:11:08",
+    "2021669471"
+   ],
+   "online_format": [
+    "compressed data",
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "world digital library",
+    "national library of brazil",
+    "catalog",
+    "world digital library - partner items"
+   ],
+   "score": 43.919132,
+   "shelf_id": "http://lccn.loc.gov/2021669471",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "united states of america",
+    "memory of the world",
+    "nunavut",
+    "northwest passage",
+    "portrait photographs",
+    "arctic regions",
+    "canada",
+    "grinnell expedition",
+    "kane, elisha kent",
+    "explorers",
+    "portraits",
+    "1850 to 1857"
+   ],
+   "timestamp": "2022-09-11T21:46:55.359Z",
+   "title": "Elisha Kane.",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/2021669471/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2009634184/",
+    "http://www.loc.gov/item/2009634184/",
+    "http://www.loc.gov/pictures/item/2009634184/",
+    "https://www.loc.gov/pictures/collection/cph/item/2009634184/",
+    "http://www.loc.gov/pictures/collection/cph/item/2009634184/",
+    "http://www.loc.gov/resource/cph.3c38820/",
+    "https://hdl.loc.gov/loc.pnp/cph.3c38820",
+    "http://lccn.loc.gov/2009634184"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "rice, george w. (george walter)"
+   ],
+   "date": "1881-01-01",
+   "dates": [
+    "1881"
+   ],
+   "description": [
+    "1 photographic print. | Photograph showing village during the Lady Franklin Bay Expedition."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-24T23:34:13.752Z",
+   "group": [
+    "cph",
+    "catalog-split-05",
+    "catalog",
+    "miscellaneous-items-high-demand",
+    "main-catalog-split-05",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2009634184/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c38000/3c38800/3c38820_150px.jpg#h=123&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c38000/3c38800/3c38820t.gif#h=123&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c38000/3c38800/3c38820r.jpg#h=524&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c38000/3c38800/3c38820v.jpg#h=838&w=1024"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "upernavik",
+    "nunavut",
+    "greenland",
+    "arctic regions",
+    "canada"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/16016161",
+    "2019-09-02t15:06:48",
+    "2009634184"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "miscellaneous items in high demand",
+    "lot 4262",
+    "prints and photographs division",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 36.76114,
+   "shelf_id": "LOT 4262 [item] [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "upernavik",
+    "nunavut",
+    "upernavik (greenland)",
+    "greenland",
+    "expeditions & surveys",
+    "expedition photographs",
+    "arctic regions",
+    "photographic prints",
+    "lady franklin bay expedition",
+    "canada",
+    "villages",
+    "inuit",
+    "subsistence activities"
+   ],
+   "timestamp": "2022-05-02T05:21:44.946Z",
+   "title": "Upernivik [i.e. Upernavik], Greenland, July, 1881",
+   "url": "https://www.loc.gov/item/2009634184/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2019667453",
+    "http://lccn.loc.gov/2019667453",
+    "http://www.loc.gov/resource/gdcebookspublic.2019667453/",
+    "http://www.loc.gov/item/2019667453/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ives, jack d"
+   ],
+   "date": "2016-01-01",
+   "dates": [
+    "2016"
+   ],
+   "description": [
+    "\"A geographer with extensive research experience in the Canadian North, Jack D. Ives has written a lively and informative account of several expeditions to Baffin Island during the \"golden age\" of federal research. In the 1960s, scientists from the Geographical Branch of Canada's Department of Energy, Mines, and Resources travelled to Baffin to study glacial geomorphology and glaciology. Their fieldwork resulted in vastly increased knowledge of the Far North-from its ice caps and glaciers to its lichens and microfossils. Drawing from the recollections of his Baffin colleagues as well as from his own memories, Ives takes readers on a remarkable adventure, describing the day-to-day experiences of the field teams in the context of both contemporary Arctic research and bureaucratic decision making. Along the way, his narrative illustrates the role played by the Cold War-era Distant Early Warning Line and other northern infrastructure, the crucial importance of his pioneering aerial photography, the unpredictable nature of planes, helicopters, and radios in Arctic regions, and of course, the vast and breathtaking scenery of the North. Baffin Island encompasses both field research and High Arctic adventure. The research trips to Baffin between 1961 and 1967 also served as a vital training ground in polar studies for university students; further, they represented a breakthrough in gender equality in government-sponsored science, thanks to the author's persistence in having women permitted on the teams. The book contains a special section detailing the subsequent professional achievements of the many researchers involved (in addition to the later career moves of Ives himself) and a chapter that delves deeper into the science behind their fieldwork in the North. Readers need not be versed in glaciology, however. Ives has produced a highly readable book that seamlessly combines research and adventure.\"-- Provided by publisher."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-03T13:20:42.831Z",
+   "group": [
+    "gdc/scd",
+    "catalog-split-11",
+    "catalog",
+    "general-collections-scan-on-demand-new",
+    "main-catalog-split-11",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2019667453/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/74/53/2019667453/2019667453.gif",
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/74/53/2019667453/2019667453.gif#h=465&w=310"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "\u00eele de",
+    "baffin",
+    "nunavut",
+    "arctic regions",
+    "canada",
+    "baffin island",
+    "arctique"
+   ],
+   "mime_type": [
+    "image/gif",
+    "application/pdf"
+   ],
+   "number": [
+    "2019667453",
+    "2021-06-17t15:34:17",
+    "online resource"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "open access books",
+    "catalog",
+    "general collections"
+   ],
+   "score": 33.128773,
+   "shelf_id": "G69.I9",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "arctic regions",
+    "baffin island (nunavut)",
+    "biographies",
+    "recherche",
+    "travel",
+    "g\u00e9ographes",
+    "baffin, \u00eele de (nunavut)",
+    "nunavut",
+    "g\u00e9ographie",
+    "government policy",
+    "history",
+    "voyage",
+    "research",
+    "geographers",
+    "baffin, \u00eele de",
+    "canada",
+    "baffin island",
+    "histoire",
+    "20e si\u00e8cle",
+    "arctique",
+    "biography",
+    "recherche sur le terrain",
+    "geography",
+    "ives, jack d.",
+    "20th century",
+    "fieldwork",
+    "politique gouvernementale"
+   ],
+   "timestamp": "2022-12-10T08:54:10.752Z",
+   "title": "Baffin Island : field research and high Arctic adventure, 1961-1967",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2019667453/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2018296019",
+    "http://www.loc.gov/item/2018296019/",
+    "https://search.catalog.loc.gov/instances/816cc599-6d08-5faf-b55a-36fbdd1afb4c",
+    "https://hdl.loc.gov/loc.law/llglrd.2018296019",
+    "http://www.loc.gov/resource/llglrd.2018296019/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "law library of congress (u.s.). global legal research directorate"
+   ],
+   "date": "2017",
+   "dates": [
+    "2017"
+   ],
+   "description": [
+    "\"December 2017.\" \"Albania, Argentina, Armenia, Australia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Benin, Botswana, Brazil, Brunei Darussalam, Bulgaria, Burkina Faso, Cameroon, Canada, Chile, China, Congo, Democratic Republic of the, Croatia, Cuba, Cyprus, Czech Republic, Denmark, Dominica, Dominican Republic, Egypt, Estonia, Ethiopia, Faeroe Islands, Fiji, Finland, France, Gabon, Gambia, The, Georgia, Germany, Ghana, Greece, Greenland, Grenada, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Israel, Italy, Jamaica, Japan, Jordan, Kazakhstan, Kenya, Kuwait, Kyrgyzstan, Laos, Latvia, Lebanon, Liberia, Liechtenstein, Lithuania, Luxembourg, Malawi, Malaysia, Mauritius, Mexico, Micronesia, Federated States of, Moldova, Montenegro, Myanmar, Namibia, New Zealand, Netherlands, Nicaragua, Niue, Norway, Oman, Pakistan, Panama, Papua New Guinea, Philippines, Poland, Portugal, Qatar, Romania, Russia, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Slovakia, Slovenia, Solomon Islands, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tajikistan, Tanzania (Mainland), Thailand, Togo, Trinidad and Tobago, Turkey, Uganda, Ukraine, United Kingdom, United States, Uzbekistan, Vanuatu, Vietnam, Yemen, Zambia, Zimbabwe. Also available in digital form on the Library of Congress Web site."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-25T17:58:19.215Z",
+   "group": [
+    "ll/glrd",
+    "catalog-split-06",
+    "catalog",
+    "publications-of-the-law-library-of-congress",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2018296019/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ll:llglrd:2018296019:2018296019/full/pct:25/0/default.jpg"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "brunei darussalam",
+    "uzbekistan",
+    "croatia",
+    "moldova",
+    "cuba",
+    "dominica",
+    "singapore",
+    "latvia",
+    "armenia",
+    "malawi",
+    "seychelles",
+    "kenya",
+    "kuwait",
+    "denmark",
+    "turkey",
+    "bahrain",
+    "uganda",
+    "vanuatu",
+    "liberia",
+    "greenland",
+    "united states",
+    "indonesia",
+    "niue",
+    "burkina faso",
+    "ethiopia",
+    "botswana",
+    "montenegro",
+    "fiji",
+    "solomon islands",
+    "saudi arabia",
+    "china",
+    "jamaica",
+    "republic",
+    "luxembourg",
+    "panama",
+    "albania",
+    "finland",
+    "egypt",
+    "tanzania",
+    "gambia",
+    "tajikistan",
+    "papua new guinea",
+    "russia",
+    "myanma",
+    "austria",
+    "dominican republic",
+    "spain",
+    "poland",
+    "azerbaijan",
+    "togo",
+    "ghana",
+    "bulgaria",
+    "belgium",
+    "belarus",
+    "zambia",
+    "zimbabwe",
+    "south africa",
+    "slovakia",
+    "iraq",
+    "hong kong",
+    "czech republic",
+    "france",
+    "yemen",
+    "cyprus",
+    "sweden",
+    "faroe islands",
+    "laos",
+    "iceland",
+    "lithuania",
+    "senegal",
+    "india",
+    "pakistan",
+    "japan",
+    "vietnam",
+    "switzerland",
+    "benin",
+    "iran",
+    "micronesia",
+    "netherlands",
+    "philippines",
+    "democratic republic",
+    "israel",
+    "serbia",
+    "kazakhstan",
+    "hungary",
+    "new zealand",
+    "lebanon",
+    "mauritius",
+    "cameroon",
+    "canada",
+    "qatar",
+    "kyrgyzstan",
+    "mexico",
+    "slovenia",
+    "taiwan",
+    "sierra leone",
+    "malaysia",
+    "ukraine",
+    "portugal",
+    "liechtenstein",
+    "greece",
+    "grenada",
+    "brazil",
+    "trinidad and tobago",
+    "norway",
+    "bangladesh",
+    "argentina",
+    "chile",
+    "congo",
+    "sri lanka",
+    "jordan",
+    "nicaragua",
+    "thailand",
+    "estonia",
+    "namibia",
+    "australia",
+    "federated states",
+    "italy",
+    "great britain",
+    "gabon",
+    "romania",
+    "oman",
+    "south korea",
+    "germany",
+    "georgia"
+   ],
+   "mime_type": [
+    "application/pdf"
+   ],
+   "number": [
+    "2018296019",
+    "2025-02-12t11:41:21",
+    "2025-06-07t09:01:16.300000"
+   ],
+   "online_format": [
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "legal reports (publications of the law library of congress)",
+    "law library of congress",
+    "catalog"
+   ],
+   "score": 29.77129,
+   "shelf_id": "K1426 .M36 2017 Z663.5 .M355 2017",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "brunei darussalam",
+    "uzbekistan",
+    "croatia",
+    "moldova",
+    "cuba",
+    "dominica",
+    "korea (south)",
+    "singapore",
+    "latvia",
+    "armenia",
+    "malawi",
+    "seychelles",
+    "kenya",
+    "kuwait",
+    "denmark",
+    "turkey",
+    "bahrain",
+    "uganda",
+    "vanuatu",
+    "greenland",
+    "liberia",
+    "united states",
+    "indonesia",
+    "niue",
+    "burkina faso",
+    "ethiopia",
+    "botswana",
+    "montenegro",
+    "fiji",
+    "solomon islands",
+    "saudi arabia",
+    "china",
+    "jamaica",
+    "luxembourg",
+    "panama",
+    "micronesia (federated states)",
+    "albania",
+    "finland",
+    "egypt",
+    "tanzania",
+    "gambia",
+    "tajikistan",
+    "papua new guinea",
+    "russia",
+    "myanma",
+    "austria",
+    "dominican republic",
+    "spain",
+    "poland",
+    "azerbaijan",
+    "togo",
+    "bulgaria",
+    "ghana",
+    "belgium",
+    "belarus",
+    "zambia",
+    "zimbabwe",
+    "south africa",
+    "slovakia",
+    "iraq",
+    "czech republic",
+    "france",
+    "cyprus",
+    "sweden",
+    "faroe islands",
+    "iceland",
+    "laos",
+    "lithuania",
+    "senegal",
+    "india",
+    "legal deposit of books, etc",
+    "pakistan",
+    "japan",
+    "vietnam",
+    "benin",
+    "switzerland",
+    "iran",
+    "yemen (republic)",
+    "netherlands",
+    "philippines",
+    "israel",
+    "serbia",
+    "kazakhstan",
+    "new zealand",
+    "hungary",
+    "lebanon",
+    "canada",
+    "cameroon",
+    "mauritius",
+    "qatar",
+    "kyrgyzstan",
+    "mexico",
+    "slovenia",
+    "taiwan",
+    "sierra leone",
+    "malaysia",
+    "ukraine",
+    "portugal",
+    "liechtenstein",
+    "grenada",
+    "greece",
+    "brazil",
+    "trinidad and tobago",
+    "norway",
+    "bangladesh",
+    "argentina",
+    "congo (democratic republic)",
+    "chile",
+    "sri lanka",
+    "jordan",
+    "nicaragua",
+    "thailand",
+    "estonia",
+    "namibia",
+    "australia",
+    "hong kong (china)",
+    "italy",
+    "great britain",
+    "gabon",
+    "romania",
+    "oman",
+    "germany",
+    "georgia"
+   ],
+   "timestamp": "2026-06-25T18:22:08.884Z",
+   "title": "Mandatory deposit laws in selected jurisdictions (2017 update)",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2018296019/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2024555219",
+    "http://www.loc.gov/item/2024555219/",
+    "https://search.catalog.loc.gov/instances/6c9d0b36-bd83-5cd7-bc38-bde6cdf3305a",
+    "https://hdl.loc.gov/loc.law/llglrd.2024555219",
+    "http://www.loc.gov/resource/llglrd.2024555219/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "law library of congress (u.s.). global legal research directorate"
+   ],
+   "date": "2024",
+   "dates": [
+    "2024"
+   ],
+   "description": [
+    "\"Albania, Algeria, Andorra, Angola, Antigua and Barbuda, Argentina, Armenia, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Benin, Bhutan, Bolivia, Brazil, Brunei, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon, Canada, Cape Verde, Cayman Islands, Central African Republic, Chad, Chile, China, Colombia, Comoros, Congo, Democratic Republic of the, Congo, Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Cyprus, Czech Republic, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Faeroe Islands, Fiji, Finland, France, Gabon, Georgia, Germany, Gibraltar, Greece, Greenland, Grenada, Guatemala, Guernsey, Guinea, Guin\u00e9-Bissau, Guyana, Haiti, Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iraq, Ireland, Isle of Man, Israel, Italy, Ivory Coast, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kuwait, Kyrgyzstan, Laos, Latvia, Lebanon, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malaysia, Maldives, Mali, Malta, Mauritania, Mexico, Moldova, Monaco, Montenegro, Morocco, Mozambique, Myanmar, Nauru, Netherlands, New Caledonia, Nicaragua, Niger, Nigeria, Niue, Norway, Oman, Pakistan, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Russia, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, S\u00e3o Tom\u00e9 e Pr\u00edncipe, San Marino, Saudi Arabia, Senegal, Serbia, Seychelles, Singapore, Slovenia, Solomon Islands, South Africa, South Korea, Spain, Sri Lanka, Sudan, Sweden, Switzerland, Taiwan, Tajikistan, Thailand, Timor Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Tuvalu, Ukraine, United Arab Emirates, United Kingdom, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Yemen.\" \"LL File No. 2024-023508.\" \"November 2024.\" Also available in digital form on the Library of Congress Web site. Description based on online resource, PDF version; title from cover (LOC, viewed Jan. 28, 2025)."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-25T17:58:27.085Z",
+   "group": [
+    "ll/glrd",
+    "catalog-split-03",
+    "catalog",
+    "publications-of-the-law-library-of-congress",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2024555219/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ll:llglrd:2024555219:2024555219/full/pct:25/0/default.jpg"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "monaco",
+    "uzbekistan",
+    "ireland",
+    "croatia",
+    "moldova",
+    "cuba",
+    "dominica",
+    "singapore",
+    "latvia",
+    "armenia",
+    "bahamas",
+    "algeria",
+    "sudan",
+    "seychelles",
+    "kenya",
+    "colombia",
+    "kuwait",
+    "tokelau",
+    "bolivia",
+    "jersey",
+    "denmark",
+    "turkey",
+    "paraguay",
+    "costa rica",
+    "bahrain",
+    "vanuatu",
+    "greenland",
+    "guinea",
+    "indonesia",
+    "niue",
+    "burkina faso",
+    "peru",
+    "madagascar",
+    "nauru",
+    "montenegro",
+    "fiji",
+    "solomon islands",
+    "saudi arabia",
+    "china",
+    "jamaica",
+    "republic",
+    "luxembourg",
+    "panama",
+    "albania",
+    "finland",
+    "egypt",
+    "tajikistan",
+    "papua new guinea",
+    "sao tome and principe",
+    "russia",
+    "central african republic",
+    "austria",
+    "samoa",
+    "guinea-bissau",
+    "guatemala",
+    "dominican republic",
+    "spain",
+    "poland",
+    "chad",
+    "guyana",
+    "azerbaijan",
+    "togo",
+    "bulgaria",
+    "belgium",
+    "belarus",
+    "cook islands",
+    "libya",
+    "burundi",
+    "iraq",
+    "hong kong",
+    "new caledonia",
+    "czech republic",
+    "france",
+    "yemen",
+    "morocco",
+    "tonga",
+    "souh africa",
+    "antigua and barbuda",
+    "cyprus",
+    "tunisia",
+    "sweden",
+    "mali",
+    "laos",
+    "honduras",
+    "faroe islands",
+    "brunei",
+    "iceland",
+    "lithuania",
+    "senegal",
+    "ecuador",
+    "gibraltar",
+    "india",
+    "pakistan",
+    "japan",
+    "vietnam",
+    "switzerland",
+    "benin",
+    "cayman islands",
+    "angola",
+    "timor leste",
+    "san marino",
+    "c\u00f4te d'ivoire",
+    "netherlands",
+    "philippines",
+    "democratic republic",
+    "saint kitts and nevis",
+    "isle of man",
+    "haiti",
+    "israel",
+    "united arab emirates",
+    "serbia",
+    "kazakhstan",
+    "hungary",
+    "lebanon",
+    "canada",
+    "cameroon",
+    "cambodia",
+    "qatar",
+    "kyrgyzstan",
+    "mexico",
+    "slovenia",
+    "venezuela",
+    "taiwan",
+    "ukraine",
+    "malaysia",
+    "malta",
+    "portugal",
+    "bhutan",
+    "liechtenstein",
+    "djibouti",
+    "mauritania",
+    "barbados",
+    "greece",
+    "grenada",
+    "uruguay",
+    "brazil",
+    "cabo verde",
+    "trinidad and tobago",
+    "comoros",
+    "guernsey",
+    "norway",
+    "bangladesh",
+    "argentina",
+    "chile",
+    "burma",
+    "congo",
+    "sri lanka",
+    "jordan",
+    "nicaragua",
+    "kiribati",
+    "thailand",
+    "saint lucia",
+    "estonia",
+    "brazzaville",
+    "australia",
+    "italy",
+    "great britain",
+    "niger",
+    "nigeria",
+    "gabon",
+    "rwanda",
+    "saint vincent and the grenadines",
+    "maldives",
+    "romania",
+    "oman",
+    "tuvalu",
+    "south korea",
+    "germany",
+    "mozambique",
+    "georgia",
+    "el salvador",
+    "turkmenistan",
+    "andorra"
+   ],
+   "mime_type": [
+    "application/pdf"
+   ],
+   "number": [
+    "2024555219",
+    "2025-01-28t15:27:30",
+    "2025-06-07t13:24:17.400000",
+    "online resource"
+   ],
+   "online_format": [
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "legal reports (publications of the law library of congress)",
+    "law library of congress",
+    "catalog"
+   ],
+   "score": 29.77129,
+   "shelf_id": "K1426",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "monaco",
+    "uzbekistan",
+    "ireland",
+    "croatia",
+    "moldova",
+    "cuba",
+    "dominica",
+    "korea (south)",
+    "singapore",
+    "latvia",
+    "armenia",
+    "bahamas",
+    "algeria",
+    "seychelles",
+    "kenya",
+    "sudan",
+    "colombia",
+    "kuwait",
+    "tokelau",
+    "bolivia",
+    "jersey",
+    "denmark",
+    "costa rica",
+    "paraguay",
+    "turkey",
+    "bahrain",
+    "vanuatu",
+    "greenland",
+    "guinea",
+    "indonesia",
+    "niue",
+    "burkina faso",
+    "peru",
+    "madagascar",
+    "montenegro",
+    "nauru",
+    "fiji",
+    "solomon islands",
+    "saudi arabia",
+    "china",
+    "jamaica",
+    "luxembourg",
+    "panama",
+    "albania",
+    "finland",
+    "egypt",
+    "tajikistan",
+    "papua new guinea",
+    "russia",
+    "sao tome and principe",
+    "central african republic",
+    "austria",
+    "samoa",
+    "guatemala",
+    "guinea-bissau",
+    "dominican republic",
+    "spain",
+    "poland",
+    "chad",
+    "legal desposit of books, etc",
+    "guyana",
+    "azerbaijan",
+    "togo",
+    "bulgaria",
+    "belgium",
+    "belarus",
+    "cook islands",
+    "burundi",
+    "libya",
+    "hong kong",
+    "iraq",
+    "new caledonia",
+    "czech republic",
+    "france",
+    "yemen",
+    "morocco",
+    "tonga",
+    "souh africa",
+    "antigua and barbuda",
+    "georgia (republic)",
+    "cyprus",
+    "tunisia",
+    "sweden",
+    "faroe islands",
+    "iceland",
+    "honduras",
+    "laos",
+    "brunei",
+    "mali",
+    "lithuania",
+    "senegal",
+    "ecuador",
+    "legal deposit of books, etc",
+    "gibraltar",
+    "india",
+    "pakistan",
+    "japan",
+    "vietnam",
+    "benin",
+    "switzerland",
+    "cayman islands",
+    "angola",
+    "timor leste",
+    "san marino",
+    "c\u00f4te d'ivoire",
+    "netherlands",
+    "philippines",
+    "saint kitts and nevis",
+    "isle of man",
+    "haiti",
+    "israel",
+    "united arab emirates",
+    "serbia",
+    "kazakhstan",
+    "hungary",
+    "lebanon",
+    "canada",
+    "cameroon",
+    "cambodia",
+    "qatar",
+    "kyrgyzstan",
+    "mexico",
+    "slovenia",
+    "venezuela",
+    "taiwan",
+    "congo (brazzaville)",
+    "malaysia",
+    "malta",
+    "ukraine",
+    "portugal",
+    "bhutan",
+    "liechtenstein",
+    "djibouti",
+    "mauritania",
+    "barbados",
+    "greece",
+    "grenada",
+    "uruguay",
+    "brazil",
+    "cabo verde",
+    "comoros",
+    "guernsey",
+    "trinidad and tobago",
+    "norway",
+    "bangladesh",
+    "argentina",
+    "congo (democratic republic)",
+    "chile",
+    "burma",
+    "sri lanka",
+    "jordan",
+    "nicaragua",
+    "kiribati",
+    "thailand",
+    "saint lucia",
+    "estonia",
+    "australia",
+    "italy",
+    "great britain",
+    "niger",
+    "gabon",
+    "nigeria",
+    "rwanda",
+    "saint vincent and the grenadines",
+    "maldives",
+    "romania",
+    "oman",
+    "tuvalu",
+    "germany",
+    "mozambique",
+    "el salvador",
+    "turkmenistan",
+    "andorra"
+   ],
+   "timestamp": "2026-06-25T19:29:01.921Z",
+   "title": "Mandatory deposit laws in selected jurisdictions (2024 update)",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2024555219/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2019043982",
+    "http://www.loc.gov/item/2019043982/",
+    "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2019043982",
+    "http://www.loc.gov/resource/gdcebookspublic.2019043982/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "lubowicka, agata"
+   ],
+   "date": "2019",
+   "dates": [
+    "2019"
+   ],
+   "description": [
+    "\"The book addresses the relationship between the literary representations of North Greenland and the Inughuit people in Knud Rasmussen's expedition accounts The New People and My Travel Diary and the historical process of Danish colonization of North Greenland. The aim of reading both works is to demonstrate the ambivalence in representing North Greenland and the Inughuit, and, through this, to prove the existence of common mechanisms and cultural practices connected to mapping of the Other in a situation of asymmetric power relations. Applying a textual approach founded on colonial discourse analysis, the reading proves that literary mappings of geography and identity can never be stable, as they are in the state of constant transformation, perpetually recontextualized and reinvented\"-- Provided by publisher."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-08-05T14:27:30.533Z",
+   "group": [
+    "gdc/scd",
+    "catalog-split-06",
+    "catalog",
+    "general-collections-scan-on-demand-new",
+    "main-catalog-split-06",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2019043982/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/04/39/82/2019043982/2019043982.gif",
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/04/39/82/2019043982/2019043982.gif#h=440&w=310"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "denmark",
+    "greenland"
+   ],
+   "mime_type": [
+    "image/gif",
+    "application/pdf"
+   ],
+   "number": [
+    "2023-08-02t13:14:51",
+    "2019043982",
+    "online resource"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Representations of North Greenland in the expedition accounts of Knud Rasmussen"
+   ],
+   "partof": [
+    "lc online resource",
+    "open access books",
+    "catalog",
+    "general collections"
+   ],
+   "score": 28.435305,
+   "shelf_id": "G635.R3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "rasmussen, knud",
+    "greenland",
+    "danish",
+    "denmark",
+    "inuit",
+    "thule expedition",
+    "explorers",
+    "discovery and exploration",
+    "biography"
+   ],
+   "timestamp": "2023-08-05T14:29:50.980Z",
+   "title": "Mapping Ultima Thule : representations of North Greenland in the expedition accounts of Knud Rasmussen",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2019043982/"
+  }
+ ],
+ "resources": [
+  {
+   "files": [
+    [
+     {
+      "height": 338,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:3.125/0/default.jpg",
+      "width": 304
+     },
+     {
+      "height": 677,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:6.25/0/default.jpg",
+      "width": 609
+     },
+     {
+      "height": 1354,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:12.5/0/default.jpg",
+      "width": 1218
+     },
+     {
+      "height": 2709,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:25/0/default.jpg",
+      "width": 2436
+     },
+     {
+      "height": 5418,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:50/0/default.jpg",
+      "width": 4872
+     },
+     {
+      "height": 10836,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:100/0/default.jpg",
+      "width": 9744
+     },
+     {
+      "height": 10836,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/info.json",
+      "levels": 7,
+      "mimetype": "image/jp2",
+      "size": 18487248,
+      "url": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/15/66/8/wdl_15668/am006050.jp2",
+      "width": 9744
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/pct:3.125/0/default.jpg",
+   "url": "https://www.loc.gov/resource/gdcwdl.wdl_15668/",
+   "zip": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/15/66/8/wdl_15668/wdl_15668.zip"
+  }
+ ],
+ "timestamp": 1796654963937
+}

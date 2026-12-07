@@ -1,0 +1,1730 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Parsons & Atwater &amp; Currier & Ives. (1876) <cite>The city of New York</cite>. New York, Currier & Ives. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/75694810/.",
+  "chicago": "Parsons & Atwater, and  Currier & Ives. <cite>The city of New York</cite>. New York, Currier & Ives, 1876. Map. https://www.loc.gov/item/75694810/.",
+  "mla": "Parsons & Atwater, and  Currier & Ives. <cite>The city of New York</cite>. New York, Currier & Ives, 1876. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/75694810/&gt;."
+ },
+ "item": {
+  "_version_": 1863822233559891968,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/75694810",
+   "http://www.loc.gov/item/75694810/",
+   "https://search.catalog.loc.gov/instances/6e9a3c24-90c1-5399-92c0-1b0177c5505e",
+   "https://hdl.loc.gov/loc.gmd/g3804n.pm005970",
+   "http://www.loc.gov/resource/g3804n.pm005970/"
+  ],
+  "call_number": [
+   "G3804.N4A3 1876 .P3"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Parsons & Atwater",
+   "Currier & Ives"
+  ],
+  "contributors": [
+   {
+    "currier & ives": "https://www.loc.gov/search/?fa=contributor:currier+%26+ives&fo=json"
+   },
+   {
+    "parsons & atwater": "https://www.loc.gov/search/?fa=contributor:parsons+%26+atwater&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "New York, Currier & Ives, 1876."
+  ],
+  "date": "1876",
+  "dates": [
+   {
+    "1876": "https://www.loc.gov/search/?dates=1876/1876&fo=json"
+   }
+  ],
+  "description": [
+   "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 597 Available also through the Library of Congress Web site as a raster image. AACR2"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3804n.pm005970"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:39:36.285Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/75694810#gmd.mar",
+   "http://lccn.loc.gov/75694810#catalog-split-08"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Aerial views"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-08",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-08"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/75694810/",
+  "iiif_manifest_url": "https://www.loc.gov/item/75694810/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005970.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005970.gif#h=150&w=213",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005970/full/pct:12.5/0/default.jpg#h=990&w=1406",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005970/full/pct:25/0/default.jpg#h=1980&w=2812"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3804.N4A3 1876 .P3"
+   ],
+   "contributors": [
+    "Parsons & Atwater",
+    "Currier & Ives"
+   ],
+   "created_published": [
+    "New York, Currier & Ives, 1876."
+   ],
+   "date": "1876",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3804n.pm005970"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Aerial views"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "New York (N.Y.)"
+   ],
+   "medium": [
+    "col. map 54 x 86 cm."
+   ],
+   "notes": [
+    "Bird's-eye-view.",
+    "Shows points of interest.",
+    "Perspective map not drawn to scale.",
+    "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 597",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "AACR2"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "New York (N.Y.)--Maps",
+    "United States--New York (State)--New York"
+   ],
+   "title": "The city of New York"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "75694810",
+  "location": [
+   "united states",
+   "new york",
+   "new york (state)",
+   "new york city"
+  ],
+  "location_city": [
+   "new york"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "new york (state)"
+  ],
+  "locations": [
+   {
+    "new york": "https://www.loc.gov/search/?fa=location:new+york&fo=json"
+   },
+   {
+    "new york (state)": "https://www.loc.gov/search/?fa=location:new+york+%28state%29&fo=json"
+   },
+   {
+    "new york city": "https://www.loc.gov/search/?fa=location:new+york+city&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "new york": "https://www.loc.gov/search/?fa=location_city:new+york&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "new york (state)": "https://www.loc.gov/search/?fa=location_state:new+york+%28state%29&fo=json"
+   }
+  ],
+  "medium": [
+   "col. map 54 x 86 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Bird's-eye-view.",
+   "Shows points of interest.",
+   "Perspective map not drawn to scale.",
+   "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 597",
+   "AACR2"
+  ],
+  "number": [
+   "75694810",
+   "2026-03-11t18:43:28"
+  ],
+  "number_lccn": [
+   "75694810"
+  ],
+  "number_source_modified": [
+   "2026-03-11t18:43:28"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/75694810/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/75694810/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/75694810/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005970.gif",
+    "url": "https://www.loc.gov/resource/g3804n.pm005970/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 16.654627,
+  "shard": "01",
+  "shelf_id": "G3804.N4A3 1876 .P3",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "united states",
+   "new york",
+   "aerial views",
+   "new york (state)",
+   "maps",
+   "new york (n.y.)"
+  ],
+  "subject_headings": [
+   "New York (N.Y.)--Maps",
+   "United States--New York (State)--New York"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "new york": "https://www.loc.gov/search/?fa=subject:new+york&fo=json"
+   },
+   {
+    "new york (n.y.)": "https://www.loc.gov/search/?fa=subject:new+york+%28n.y.%29&fo=json"
+   },
+   {
+    "new york (state)": "https://www.loc.gov/search/?fa=subject:new+york+%28state%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:16:34.314Z",
+  "title": "The city of New York",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/75694810/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694807",
+    "http://www.loc.gov/item/75694807/",
+    "https://search.catalog.loc.gov/instances/73a04665-e9cd-5b56-b5a0-cb428055d223",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005980",
+    "http://www.loc.gov/resource/g3804n.pm005980/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons & atwater"
+   ],
+   "date": "1877",
+   "dates": [
+    "1877"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 598 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-22T14:30:37.380Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694807/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005980.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005980.gif#h=150&w=216",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005980/full/pct:12.5/0/default.jpg#h=1034&w=1492",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005980/full/pct:25/0/default.jpg#h=2068&w=2984"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "brooklyn",
+    "united states",
+    "new york",
+    "brooklyn (new york)",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-08-14t17:46:42.500000",
+    "75694807"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 59.88646,
+   "shelf_id": "G3804.N4A3 1877 .P3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "brooklyn (new york)",
+    "aerial views",
+    "new york (state)",
+    "brooklyn (new york, n.y.)",
+    "new york (n.y.)"
+   ],
+   "timestamp": "2026-08-22T14:32:46.354Z",
+   "title": "New York and Brooklyn, with Jersey City and Hoboken water front",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694807/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694823",
+    "http://www.loc.gov/item/75694823/",
+    "https://search.catalog.loc.gov/instances/78520a08-5e5b-5fe5-9dba-b52de89c5e50",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm006040",
+    "http://www.loc.gov/resource/g3804n.pm006040/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons & atwater"
+   ],
+   "date": "1889",
+   "dates": [
+    "1889"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 604 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-22T14:30:55.426Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694823/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006040.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006040.gif#h=150&w=210",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006040/full/pct:12.5/0/default.jpg#h=992&w=1392",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006040/full/pct:25/0/default.jpg#h=1984&w=2784"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-08-17t15:53:33.500000",
+    "75694823"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 59.88646,
+   "shelf_id": "G3804.N4A3 1889 .P3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "aerial views",
+    "new york (state)",
+    "new york (n.y.)"
+   ],
+   "timestamp": "2026-08-22T14:32:46.354Z",
+   "title": "The city of New York",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694823/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694822",
+    "http://www.loc.gov/item/75694822/",
+    "https://search.catalog.loc.gov/instances/da4d1bbe-3b03-516d-aaea-e058eea45fa9",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm006030",
+    "http://www.loc.gov/resource/g3804n.pm006030/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons & atwater"
+   ],
+   "date": "1886",
+   "dates": [
+    "1886"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 603 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-09-26T14:16:53.229Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694822/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006030.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006030.gif#h=150&w=215",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006030/full/pct:12.5/0/default.jpg#h=1026&w=1472",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006030/full/pct:25/0/default.jpg#h=2052&w=2944"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-09-18t15:23:46.300000",
+    "75694822"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 59.88646,
+   "shelf_id": "G3804.N4A3 1886 .P3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "aerial views",
+    "new york (state)",
+    "new york (n.y.)"
+   ],
+   "timestamp": "2026-09-26T14:19:02.365Z",
+   "title": "The city of New York",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694822/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694806",
+    "http://www.loc.gov/item/75694806/",
+    "https://search.catalog.loc.gov/instances/ef2b54d2-c309-5951-ad1f-127681b57a09",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm006070",
+    "http://www.loc.gov/resource/g3804n.pm006070/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons & atwater"
+   ],
+   "date": "1892",
+   "dates": [
+    "1892"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 607 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-07-25T14:51:10.132Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-13"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694806/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006070.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm006070.gif#h=150&w=217",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006070/full/pct:12.5/0/default.jpg#h=1004&w=1452",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm006070/full/pct:25/0/default.jpg#h=2008&w=2904"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "brooklyn",
+    "united states",
+    "new york",
+    "brooklyn (new york)",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-07-13t12:08:23.600000",
+    "75694806"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 59.88646,
+   "shelf_id": "G3804.N4A3 1892 .P3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "brooklyn (new york)",
+    "aerial views",
+    "new york (state)",
+    "brooklyn (new york, n.y.)",
+    "new york (n.y.)"
+   ],
+   "timestamp": "2026-07-25T14:53:42.168Z",
+   "title": "New York and Brooklyn, with Jersey City and Hoboken water front",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694806/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694808",
+    "http://www.loc.gov/item/75694808/",
+    "https://search.catalog.loc.gov/instances/a52a86e2-d9d8-51bb-8d96-f806b52960dc",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005960",
+    "http://www.loc.gov/resource/g3804n.pm005960/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons & atwater"
+   ],
+   "date": "1875",
+   "dates": [
+    "1875"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 596 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-09-12T14:00:51.693Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-15",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-15"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694808/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005960.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005960.gif#h=150&w=214",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005960/full/pct:12.5/0/default.jpg#h=968&w=1384",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005960/full/pct:25/0/default.jpg#h=1936&w=2768"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "brooklyn",
+    "united states",
+    "new york",
+    "brooklyn (new york)",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-08-27t17:45:02",
+    "75694808"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 59.88646,
+   "shelf_id": "G3804.N4A3 1875 .P3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "brooklyn (new york)",
+    "aerial views",
+    "new york (state)",
+    "brooklyn (new york, n.y.)",
+    "new york (n.y.)"
+   ],
+   "timestamp": "2026-09-12T14:03:32.593Z",
+   "title": "New York and Brooklyn",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694808/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694809",
+    "http://www.loc.gov/item/75694809/",
+    "https://search.catalog.loc.gov/instances/6ac3966c-eb9b-566a-b203-370dd7d91435",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005950",
+    "http://www.loc.gov/resource/g3804n.pm005950/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives"
+   ],
+   "date": "1870",
+   "dates": [
+    "1870"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 595 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-07-11T14:01:18.633Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694809/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005950.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005950.gif#h=150&w=218",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005950/full/pct:12.5/0/default.jpg#h=878&w=1278",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005950/full/pct:25/0/default.jpg#h=1756&w=2556"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-07-06t20:23:21.600000",
+    "75694809"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 54.089394,
+   "shelf_id": "G3804.N4A3 1870 .C8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "aerial views",
+    "new york (state)",
+    "maps",
+    "new york (n.y.)"
+   ],
+   "timestamp": "2026-07-11T14:02:35.322Z",
+   "title": "The city of New York",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694809/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-08",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-08",
+   "catalog-split-14",
+   "main-catalog-split-14",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "catalog-split-15",
+   "main-catalog-split-15",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-09",
+   "pga",
+   "main-catalog-split-09",
+   "popular-graphic-arts",
+   "catalog-split-07",
+   "main-catalog-split-07",
+   "catalog-split-03",
+   "main-catalog-split-03"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 2.6176226139068604,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "75694810/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/75694810/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/75694810/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654964.2036886,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/90707101",
+    "http://www.loc.gov/item/90707101/",
+    "https://search.catalog.loc.gov/instances/bf2ce305-54a4-597b-b0e0-7a311c78dabc",
+    "https://hdl.loc.gov/loc.pnp/pga.03106",
+    "http://www.loc.gov/resource/pga.03106/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b45168",
+    "http://www.loc.gov/resource/cph.3b45168/",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005943",
+    "http://www.loc.gov/resource/g3804n.pm005943/",
+    "https://www.loc.gov/pictures/item/90707101/",
+    "http://www.loc.gov/pictures/item/90707101/",
+    "https://www.loc.gov/pictures/collection/pga/item/90707101/",
+    "http://www.loc.gov/pictures/collection/pga/item/90707101/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachmann, john"
+   ],
+   "date": "1851",
+   "dates": [
+    "1851"
+   ],
+   "description": [
+    "Bird's-eye view of New York City and Brooklyn showing Battery Park and Governors Island in the foreground; prominent features numbered with key below image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:08.356Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-09",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90707101/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005943.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005943.gif#h=150&w=200",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005943/full/pct:12.5/0/default.jpg#h=1005&w=1343",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005943/full/pct:25/0/default.jpg#h=2011&w=2687"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new jersey",
+    "new york county",
+    "governors island",
+    "new york harbor",
+    "governors island (new york county)",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/90707101",
+    "2017-01-12t13:54:47",
+    "sheet",
+    "2025-06-06t17:38:21.300000",
+    "90707101",
+    "http://www.loc.gov/item/11532758",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "geography and map division",
+    "cities and towns",
+    "prints and photographs division",
+    "catalog",
+    "panoramic maps",
+    "popular graphic arts"
+   ],
+   "score": 37.040043,
+   "shelf_id": "PGA - Bachmann--Bird's eye view of New-York & Brooklyn",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "lithographs",
+    "bird's-eye view prints",
+    "governors island (new york county, n.y.)",
+    "new york (state)",
+    "governors island (new york county)",
+    "new york (n.y.)",
+    "new york harbor (n.y. and n.j.)",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:26:41.052Z",
+   "title": "Bird's eye view of New-York & Brooklyn",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90707101/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/90715981",
+    "http://www.loc.gov/item/90715981/",
+    "https://search.catalog.loc.gov/instances/13a3aefc-9299-5a00-927c-5f02f31afb49",
+    "https://hdl.loc.gov/loc.pnp/pga.03183",
+    "http://www.loc.gov/resource/pga.03183/",
+    "https://hdl.loc.gov/loc.pnp/cph.3g02106",
+    "http://www.loc.gov/resource/cph.3g02106/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b51232",
+    "http://www.loc.gov/resource/cph.3b51232/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a19880",
+    "http://www.loc.gov/resource/cph.3a19880/",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005945",
+    "http://www.loc.gov/resource/g3804n.pm005945/",
+    "https://www.loc.gov/pictures/item/90715981/",
+    "http://www.loc.gov/pictures/item/90715981/",
+    "https://www.loc.gov/pictures/collection/pga/item/90715981/",
+    "http://www.loc.gov/pictures/collection/pga/item/90715981/",
+    "https://hdl.loc.gov/loc.pnp/pga.03183",
+    "https://hdl.loc.gov/loc.pnp/cph.3g02106",
+    "https://hdl.loc.gov/loc.pnp/cph.3b51232",
+    "https://hdl.loc.gov/loc.pnp/cph.3a19880"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "parsons, charles",
+    "n. currier (firm)"
+   ],
+   "date": "1856",
+   "dates": [
+    "1856"
+   ],
+   "description": [
+    "Bird's-eye view of New York City with Battery Park in the foreground and Brooklyn Heights in the lower right corner."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:42.206Z",
+   "group": [
+    "gmd.mar",
+    "pga",
+    "catalog-split-08",
+    "catalog",
+    "general-maps",
+    "popular-graphic-arts",
+    "main-catalog-split-08"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90715981/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005945.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005945.gif#h=150&w=194",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005945/full/pct:12.5/0/default.jpg#h=983&w=1273",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005945/full/pct:25/0/default.jpg#h=1967&w=2547"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "90715981",
+    "sheet",
+    "http://www.loc.gov/item/11540395",
+    "http://www.loc.gov/item/90715981",
+    "2025-06-06t17:39:07.200000",
+    "2025-04-20t23:15:46",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "geography and map division",
+    "cities and towns",
+    "prints and photographs division",
+    "catalog",
+    "panoramic maps",
+    "popular graphic arts"
+   ],
+   "score": 37.040043,
+   "shelf_id": "PGA - Currier & Ives--City of New York",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "lithographs",
+    "bird's-eye view prints",
+    "waterfronts",
+    "new york (state)",
+    "color",
+    "new york (n.y.)",
+    "cityscape prints",
+    "cities & towns"
+   ],
+   "timestamp": "2026-04-29T16:26:41.052Z",
+   "title": "City of New York",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90715981/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/93510427",
+    "http://www.loc.gov/item/93510427/",
+    "https://search.catalog.loc.gov/instances/e64be251-d051-5f11-9dbe-1000eaa68e8a",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.08309",
+    "http://www.loc.gov/resource/ppmsca.08309/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b39776",
+    "http://www.loc.gov/resource/cph.3b39776/",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005842",
+    "http://www.loc.gov/resource/g3804n.pm005842/",
+    "https://www.loc.gov/pictures/item/93510427/",
+    "http://www.loc.gov/pictures/item/93510427/",
+    "https://www.loc.gov/pictures/collection/pga/item/93510427/",
+    "http://www.loc.gov/pictures/collection/pga/item/93510427/"
+   ],
+   "campaigns": [],
+   "date": "1905",
+   "dates": [
+    "1905"
+   ],
+   "description": [
+    "Bird's-eye view of greater New York with Battery Park on the right and showing the boroughs of Bronx, Queens, Manhattan, Brooklyn, and Richmond, with the Hudson River in the foreground; prominent features and locations are listed below image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:54.578Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-15",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-15",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/93510427/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005842.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005842.gif#h=150&w=218",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005842/full/pct:12.5/0/default.jpg#h=984&w=1432",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005842/full/pct:25/0/default.jpg#h=1968&w=2864"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2013-01-17t15:54:19",
+    "sheet",
+    "2025-06-06t17:46:52.300000",
+    "93510427",
+    "http://www.loc.gov/item/11621617",
+    "http://www.loc.gov/item/93510427",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "geography and map division",
+    "cities and towns",
+    "prints and photographs division",
+    "catalog",
+    "panoramic maps",
+    "popular graphic arts"
+   ],
+   "score": 37.040043,
+   "shelf_id": "PGA - Hart (C.)--City of greater New York",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "united states",
+    "new york",
+    "lithographs",
+    "bird's-eye view prints",
+    "new york (state)",
+    "color",
+    "new york (n.y.)",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:28:04.386Z",
+   "title": "The city of greater New York",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/93510427/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98508522",
+    "http://www.loc.gov/item/98508522/",
+    "https://search.catalog.loc.gov/instances/1106b512-5598-5207-bc40-9fa3aeb3aea0",
+    "https://hdl.loc.gov/loc.pnp/pga.03467",
+    "http://www.loc.gov/resource/pga.03467/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a41603",
+    "http://www.loc.gov/resource/cph.3a41603/",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005954",
+    "http://www.loc.gov/resource/g3804n.pm005954/",
+    "https://www.loc.gov/pictures/item/98508522/",
+    "http://www.loc.gov/pictures/item/98508522/",
+    "https://www.loc.gov/pictures/collection/pga/item/98508522/",
+    "http://www.loc.gov/pictures/collection/pga/item/98508522/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "schlegel, george",
+    "bachmann, john"
+   ],
+   "date": "1874",
+   "dates": [
+    "1874"
+   ],
+   "description": [
+    "Bird's-eye view of New York showing the waterfront, Brooklyn Bridge, with Battery Park and Governors Island in the foreground."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:48.967Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-07",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-07",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98508522/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005954.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005954.gif#h=150&w=210",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005954/full/pct:12.5/0/default.jpg#h=896&w=1256",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005954/full/pct:25/0/default.jpg#h=1792&w=2512"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new york county",
+    "battery park (new york)",
+    "governors island",
+    "battery park",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/11715630",
+    "http://www.loc.gov/item/98508522",
+    "sheet",
+    "98508522",
+    "2013-06-15t11:45:15",
+    "2025-06-06t17:55:54.400000",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "geography and map division",
+    "cities and towns",
+    "prints and photographs division",
+    "catalog",
+    "panoramic maps",
+    "popular graphic arts"
+   ],
+   "score": 37.040043,
+   "shelf_id": "PGA - Schlegel--New York",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "battery park (new york, n.y.)",
+    "parks",
+    "united states",
+    "new york",
+    "battery park (new york)",
+    "bird's-eye view prints",
+    "waterfronts",
+    "lithographs",
+    "governors island (new york county, n.y.)",
+    "new york (state)",
+    "color",
+    "new york (n.y.)",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "New York",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98508522/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98508572",
+    "http://www.loc.gov/item/98508572/",
+    "https://search.catalog.loc.gov/instances/c1e0499b-35e3-5529-aea6-ed57dd71b2ae",
+    "https://hdl.loc.gov/loc.pnp/pga.03958",
+    "http://www.loc.gov/resource/pga.03958/",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.11602",
+    "http://www.loc.gov/resource/ppmsca.11602/",
+    "https://hdl.loc.gov/loc.pnp/ppmsc.05739",
+    "http://www.loc.gov/resource/ppmsc.05739/",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005951",
+    "http://www.loc.gov/resource/g3804n.pm005951/",
+    "https://www.loc.gov/pictures/item/98508572/",
+    "http://www.loc.gov/pictures/item/98508572/",
+    "https://www.loc.gov/pictures/collection/pga/item/98508572/",
+    "http://www.loc.gov/pictures/collection/pga/item/98508572/"
+   ],
+   "campaigns": [],
+   "date": "1873",
+   "dates": [
+    "1873"
+   ],
+   "description": [
+    "Bird's-eye view of New York with Battery Park in the foreground and ships in the harbor."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:54.578Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-12",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98508572/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005951.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005951.gif#h=150&w=226",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005951/full/pct:12.5/0/default.jpg#h=624&w=941",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005951/full/pct:25/0/default.jpg#h=1248&w=1882"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "battery park (new york)",
+    "battery park",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2025-06-06t17:55:54.600000",
+    "http://www.loc.gov/item/98508572",
+    "sheet",
+    "98508572",
+    "http://www.loc.gov/item/11715674",
+    "2017-09-08t07:33:55",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "geography and map division",
+    "cities and towns",
+    "prints and photographs division",
+    "catalog",
+    "panoramic maps",
+    "popular graphic arts"
+   ],
+   "score": 37.040043,
+   "shelf_id": "PGA - Mayer (Ferdinand) & Sons--New York",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "battery park (new york, n.y.)",
+    "parks",
+    "united states",
+    "new york",
+    "battery park (new york)",
+    "bird's-eye view prints",
+    "waterfronts",
+    "lithographs",
+    "new york (state)",
+    "color",
+    "new york (n.y.)",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "New York,",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98508572/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98508588",
+    "http://www.loc.gov/item/98508588/",
+    "https://search.catalog.loc.gov/instances/73e1489e-7d15-5853-8144-13eab154302d",
+    "https://hdl.loc.gov/loc.pnp/pga.03938",
+    "http://www.loc.gov/resource/pga.03938/",
+    "https://hdl.loc.gov/loc.pnp/pga.03939",
+    "http://www.loc.gov/resource/pga.03939/",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005972",
+    "http://www.loc.gov/resource/g3804n.pm005972/",
+    "https://www.loc.gov/pictures/item/98508588/",
+    "http://www.loc.gov/pictures/item/98508588/",
+    "https://www.loc.gov/pictures/collection/pga/item/98508588/",
+    "http://www.loc.gov/pictures/collection/pga/item/98508588/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "loudan, robert",
+    "sulman, t."
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Bird's-eye view of New York City, New York, showing Battery Park on the right and Central Park on the left; also visible are the foundations for the Brooklyn Bridge."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:40.108Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-03",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98508588/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005972.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005972.gif#h=150&w=322",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005972/full/pct:12.5/0/default.jpg#h=813&w=1812",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005972/full/pct:25/0/default.jpg#h=1626&w=3625"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "new york",
+    "new york (state)",
+    "new york city"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2013-06-15t11:42:53",
+    "2025-06-06t17:55:54.500000",
+    "sheet",
+    "http://www.loc.gov/item/11715689",
+    "98508588",
+    "http://www.loc.gov/item/98508588",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "geography and map division",
+    "cities and towns",
+    "prints and photographs division",
+    "catalog",
+    "panoramic maps",
+    "popular graphic arts"
+   ],
+   "score": 37.040043,
+   "shelf_id": "PGA - Loudan--New York from Bergen Hill, Hoboken",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "engravings",
+    "united states",
+    "new york",
+    "bird's-eye view prints",
+    "new york (state)",
+    "new york (n.y.)",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "New York From Bergen Hill, Hoboken",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98508588/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 990,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005970/full/pct:12.5/0/default.jpg",
+      "width": 1406
+     },
+     {
+      "height": 1980,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005970/full/pct:25/0/default.jpg",
+      "width": 2812
+     },
+     {
+      "height": 7920,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005970/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 20894344,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005970.jp2",
+      "width": 11248
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 9270,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005970.gif",
+      "width": 213
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 267252668,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd380/g3804/g3804n/pm005970.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005970.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3804n.pm005970/"
+  }
+ ],
+ "timestamp": 1796654966821
+}

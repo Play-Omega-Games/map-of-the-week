@@ -1,0 +1,1673 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Ortelius, A., Hogenberg, F. &amp; Ortelius, A. (1579) <cite>Typvs Orbis Terrarvm</cite>. [Antwerp: Abraham Ortelius, ?] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/2017585794/.",
+  "chicago": "Ortelius, Abraham, Cartographer, Frans Hogenberg, and Abraham Ortelius. <cite>Typvs Orbis Terrarvm</cite>. [Antwerp: Abraham Ortelius, ?, 1579] Map. https://www.loc.gov/item/2017585794/.",
+  "mla": "Ortelius, Abraham, Cartographer, Frans Hogenberg, and Abraham Ortelius. <cite>Typvs Orbis Terrarvm</cite>. [Antwerp: Abraham Ortelius, ?, 1579] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/2017585794/&gt;."
+ },
+ "item": {
+  "_version_": 1863821818160218112,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/2017585794",
+   "http://www.loc.gov/item/2017585794/",
+   "https://search.catalog.loc.gov/instances/7f26a742-a95d-5e61-afab-c584d4280817",
+   "https://hdl.loc.gov/loc.gmd/g3200.ct007008",
+   "http://www.loc.gov/resource/g3200.ct007008/"
+  ],
+  "call_number": [
+   "G3200 1579 .O7"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Ortelius, Abraham, 1527-1598, cartographer",
+   "Hogenberg, Frans, approximately 1539-1590, engraver",
+   "Ortelius, Abraham, 1527-1598"
+  ],
+  "contributors": [
+   {
+    "hogenberg, frans": "https://www.loc.gov/search/?fa=contributor:hogenberg,+frans&fo=json"
+   },
+   {
+    "ortelius, abraham": "https://www.loc.gov/search/?fa=contributor:ortelius,+abraham&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[Antwerp] : [Abraham Ortelius], [1579?]"
+  ],
+  "date": "1579",
+  "dates": [
+   {
+    "1579": "https://www.loc.gov/search/?dates=1579/1579&fo=json"
+   }
+  ],
+  "description": [
+   "Oval map within illustrated border, showing clouds. Appears in Latin edition of Ortelius's Theatrum orbis terrarum. Includes illustrations. Latin text on verso. In lower left: cum privilegio. Has a crack and re-engraved clouds in lower left corner, which, according to Shirley, dates the map to 1579 or later. LC copy mounted on cloth. Shirley, R.W. Mapping of the world, 122 Available also through the Library of Congress Web site as a raster image."
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3200.ct007008"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:40:17.531Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/2017585794#gmd.mar",
+   "http://lccn.loc.gov/2017585794#catalog-split-00"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "World maps",
+   "Early maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-00",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-00"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/2017585794/",
+  "iiif_manifest_url": "https://www.loc.gov/item/2017585794/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007008.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007008.gif#h=118&w=150",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007008/full/pct:12.5/0/default.jpg#h=617&w=784",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007008/full/pct:25/0/default.jpg#h=1234&w=1569"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3200 1579 .O7"
+   ],
+   "contributors": [
+    "Ortelius, Abraham, 1527-1598, cartographer",
+    "Hogenberg, Frans, approximately 1539-1590, engraver",
+    "Ortelius, Abraham, 1527-1598"
+   ],
+   "created_published": [
+    "[Antwerp] : [Abraham Ortelius], [1579?]"
+   ],
+   "date": "1579",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3200.ct007008"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "World maps",
+    "Early maps"
+   ],
+   "language": [
+    "lat"
+   ],
+   "medium": [
+    "1 map ; 25 x 50 cm, on sheet 41 x 53"
+   ],
+   "notes": [
+    "Oval map within illustrated border, showing clouds.",
+    "Appears in Latin edition of Ortelius's Theatrum orbis terrarum.",
+    "Includes illustrations.",
+    "Latin text on verso.",
+    "In lower left: cum privilegio.",
+    "Has a crack and re-engraved clouds in lower left corner, which, according to Shirley, dates the map to 1579 or later.",
+    "LC copy mounted on cloth.",
+    "Shirley, R.W. Mapping of the world, 122",
+    "Available also through the Library of Congress Web site as a raster image."
+   ],
+   "other_title": [
+    "Typus orbis terrarum"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Earth (Planet)"
+   ],
+   "title": "Typvs orbis terrarvm"
+  },
+  "language": [
+   "latin"
+  ],
+  "languages": [
+   {
+    "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "2017585794",
+  "location": [
+   "earth (planet)"
+  ],
+  "location_country": [
+   "earth (planet)"
+  ],
+  "locations": [
+   {
+    "earth (planet)": "https://www.loc.gov/search/?fa=location:earth+%28planet%29&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "earth (planet)": "https://www.loc.gov/search/?fa=location_country:earth+%28planet%29&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map ; 25 x 50 cm, on sheet 41 x 53"
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Oval map within illustrated border, showing clouds.",
+   "Appears in Latin edition of Ortelius's Theatrum orbis terrarum.",
+   "Includes illustrations.",
+   "Latin text on verso.",
+   "In lower left: cum privilegio.",
+   "Has a crack and re-engraved clouds in lower left corner, which, according to Shirley, dates the map to 1579 or later.",
+   "LC copy mounted on cloth.",
+   "Shirley, R.W. Mapping of the world, 122"
+  ],
+  "number": [
+   "sheet",
+   "2025-06-07t08:19:49.500000",
+   "2017585794",
+   "2021-08-19t14:23:46"
+  ],
+  "number_carrier_type": [
+   "sheet"
+  ],
+  "number_lccn": [
+   "2017585794"
+  ],
+  "number_source_modified": [
+   "2025-06-07t08:19:49.500000",
+   "2021-08-19t14:23:46"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/2017585794/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/2017585794/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/2017585794/dc"
+   }
+  ],
+  "other_title": [
+   "Typus orbis terrarum"
+  ],
+  "partof": [
+   {
+    "count": 6946,
+    "title": "general maps",
+    "url": "https://www.loc.gov/collections/general-maps/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007008.gif",
+    "url": "https://www.loc.gov/resource/g3200.ct007008/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 17.157442,
+  "shard": "01",
+  "shelf_id": "G3200 1579 .O7",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "world maps",
+   "earth (planet)",
+   "early maps"
+  ],
+  "subject_headings": [
+   "Earth (Planet)"
+  ],
+  "subjects": [
+   {
+    "early maps": "https://www.loc.gov/search/?fa=subject:early+maps&fo=json"
+   },
+   {
+    "earth (planet)": "https://www.loc.gov/search/?fa=subject:earth+%28planet%29&fo=json"
+   },
+   {
+    "world maps": "https://www.loc.gov/search/?fa=subject:world+maps&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:09:58.267Z",
+  "title": "Typvs orbis terrarvm",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/2017585794/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2017585795",
+    "http://www.loc.gov/item/2017585795/",
+    "https://search.catalog.loc.gov/instances/44edcf99-fdad-5ff4-a4a3-a4d213bd471f",
+    "https://hdl.loc.gov/loc.gmd/g3200.ct007011",
+    "http://www.loc.gov/resource/g3200.ct007011/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ortelius, abraham",
+    "hogenberg, frans"
+   ],
+   "date": "1584",
+   "dates": [
+    "1584"
+   ],
+   "description": [
+    "Oval map within illustrated border, showing clouds. Appears in Latin edition of Ortelius's Theatrum orbis terrarum. Includes illustrations. Latin text on verso. In lower left: cum privilegio. Has a crack and re-engraved clouds in lower left corner, which, according to Shirley, dates the map to 1579 or later. Differs from LC's 1579[?] edition in having a more noticeable crack in lower left corner. Also the fish close to the east coast of South America and the sea monster in \"Mar di India\" are more elaborately engraved. LC copy mounted on cloth. All cities painted brown. Shirley, R.W. Mapping of the world, 122 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:40.410Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017585795/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007011.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007011.gif#h=130&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007011/full/pct:12.5/0/default.jpg#h=678&w=782",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007011/full/pct:25/0/default.jpg#h=1357&w=1564"
+   ],
+   "index": 1,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "earth (planet)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t08:19:50.200000",
+    "2017585795",
+    "2021-08-19t14:24:27",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Typus orbis terrarum"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 44.00927,
+   "shelf_id": "G3200 1584 .O7",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "earth (planet)",
+    "early maps"
+   ],
+   "timestamp": "2026-04-29T16:09:58.267Z",
+   "title": "Typvs orbis terrarvm",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2017585795/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2017585796",
+    "http://www.loc.gov/item/2017585796/",
+    "https://search.catalog.loc.gov/instances/25bf4e67-3daa-51b5-bffc-174021284844",
+    "https://hdl.loc.gov/loc.gmd/g3200.ct007009",
+    "http://www.loc.gov/resource/g3200.ct007009/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ortelius, abraham"
+   ],
+   "date": "1579",
+   "dates": [
+    "1579"
+   ],
+   "description": [
+    "Oval map within illustrated border, showing clouds. Includes illustrations. Appears to be an etched, probably unauthorized copy of an edition of Ortelius's map, possibly made in Italy. This map copies the re-engraved clouds in lower left corner, which, according to Shirley, dates the map to 1579 or later. The word \"occidens\" on the left edge of the map reads bottom to top rather than top to bottom as in the original. On laid paper with a watermark of a bunch of grapes. LC copy trimmed, with narrow right and bottom margins. Left margin also cut away in lower corner. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:33.067Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017585796/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007009.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007009.gif#h=111&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007009/full/pct:12.5/0/default.jpg#h=586&w=791",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007009/full/pct:25/0/default.jpg#h=1172&w=1582"
+   ],
+   "index": 2,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "earth (planet)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t08:20:02.200000",
+    "2017585796",
+    "2024-06-28t14:44:09",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Typus orbis terrarum"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 37.639153,
+   "shelf_id": "G3200 1584 .O72",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "earth (planet)",
+    "early maps"
+   ],
+   "timestamp": "2026-04-29T16:09:58.267Z",
+   "title": "Typvs orbis terrarvm",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2017585796/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2017585632",
+    "http://www.loc.gov/item/2017585632/",
+    "https://search.catalog.loc.gov/instances/df502a78-9ff9-500f-a074-848aa4f673a0",
+    "https://hdl.loc.gov/loc.gmd/g3200.ct009342",
+    "http://www.loc.gov/resource/g3200.ct009342/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "inselin, c.",
+    "fer, nicolas de"
+   ],
+   "date": "1714",
+   "dates": [
+    "1714"
+   ],
+   "description": [
+    "Includes text and illustrations. In upper right corner: 7. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:54.787Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-07",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-07"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017585632/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009342.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009342.gif#h=108&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009342/full/pct:12.5/0/default.jpg#h=448&w=621",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009342/full/pct:25/0/default.jpg#h=896&w=1242"
+   ],
+   "index": 3,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "earth (planet)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-07t08:02:58.600000",
+    "2017585632",
+    "2018-02-05t09:57:49"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 31.670815,
+   "shelf_id": "G3200 1714 .F4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "earth (planet)",
+    "early maps"
+   ],
+   "timestamp": "2026-04-29T16:09:43.220Z",
+   "title": "Mappe-monde, ou carte universelle",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2017585632/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2017585635",
+    "http://www.loc.gov/item/2017585635/",
+    "https://search.catalog.loc.gov/instances/05567440-8dd6-5cc0-9258-fa18f2f359b1",
+    "https://hdl.loc.gov/loc.gmd/g3200.ct009327",
+    "http://www.loc.gov/resource/g3200.ct009327/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "le rouge, georges-louis"
+   ],
+   "date": "1774",
+   "dates": [
+    "1774"
+   ],
+   "description": [
+    "Relief shown pictorially. Includes text and illustrations. LC copy sectioned into 21 pieces and mounted on linen. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:47.743Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017585635/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009327.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009327.gif#h=106&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009327/full/pct:12.5/0/default.jpg#h=1082&w=1536",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009327/full/pct:25/0/default.jpg#h=2165&w=3073"
+   ],
+   "index": 4,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "earth (planet)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t08:02:59.400000",
+    "2017585635",
+    "2018-02-02t14:08:54",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "discovery and exploration",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 31.670815,
+   "shelf_id": "G3200 1774 .L4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "earth (planet)",
+    "early maps"
+   ],
+   "timestamp": "2026-04-29T16:09:43.220Z",
+   "title": "Mappe monde nouvelle",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2017585635/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2017585637",
+    "http://www.loc.gov/item/2017585637/",
+    "https://search.catalog.loc.gov/instances/8e3538ca-5088-5e79-8081-fb2027a33269",
+    "https://hdl.loc.gov/loc.gmd/g3200.ct009326",
+    "http://www.loc.gov/resource/g3200.ct009326/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "janvier, jean denis"
+   ],
+   "date": "1774",
+   "dates": [
+    "1774"
+   ],
+   "description": [
+    "Relief shown pictorially. Includes illustrations. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:53.912Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017585637/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009326.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009326.gif#h=109&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009326/full/pct:12.5/0/default.jpg#h=1078&w=1483",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009326/full/pct:25/0/default.jpg#h=2156&w=2966"
+   ],
+   "index": 5,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "earth (planet)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2018-02-02t14:08:02",
+    "sheet",
+    "2017585637",
+    "2025-06-07t08:03:00"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 31.670815,
+   "shelf_id": "G3200 1774 .J3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "earth (planet)",
+    "early maps"
+   ],
+   "timestamp": "2026-04-29T16:09:43.220Z",
+   "title": "Mappe monde, ou description du globe terrestre : assujettie aux observations astronomiques",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2017585637/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2017585638",
+    "http://www.loc.gov/item/2017585638/",
+    "https://search.catalog.loc.gov/instances/1689416e-3a59-57a8-97ad-4f968f892fa4",
+    "https://hdl.loc.gov/loc.gmd/g3200.ct009341",
+    "http://www.loc.gov/resource/g3200.ct009341/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bonne, rigobert"
+   ],
+   "date": "1778",
+   "dates": [
+    "1778"
+   ],
+   "description": [
+    "Relief shown pictorially. Includes illustrations. LC copy sectioned into 28 pieces and mounted on linen. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:15.187Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-13"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017585638/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009341.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct009341.gif#h=106&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009341/full/pct:12.5/0/default.jpg#h=1072&w=1525",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009341/full/pct:25/0/default.jpg#h=2145&w=3050"
+   ],
+   "index": 6,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "earth (planet)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2017585638",
+    "2025-06-07t08:03:04.100000",
+    "2018-02-05t09:57:08"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 31.670815,
+   "shelf_id": "G3200 1778 .B6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "earth (planet)",
+    "early maps"
+   ],
+   "timestamp": "2026-04-29T16:09:43.220Z",
+   "title": "Mappe monde, ou description du globe terrestre : drojett\u00e9e e assujettie au ciel",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2017585638/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-00",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-00",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-07",
+   "main-catalog-split-07",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "paprika-rbc",
+   "gdc/scd",
+   "general-collections-scan-on-demand-new",
+   "wdlpartner",
+   "catalog-split-15",
+   "world-digital-library-partners",
+   "main-catalog-split-15",
+   "main-catalog",
+   "catalog-split-09",
+   "main-catalog-split-09"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 6.45726752281189,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "2017585794/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/2017585794/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/2017585794/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654846.8419197,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/48041351",
+    "http://www.loc.gov/item/48041351/",
+    "https://search.catalog.loc.gov/instances/48bde0ad-6c1d-5b5b-9b40-624d4caecc22",
+    "https://hdl.loc.gov/loc.rbc/Rosenwald.0624",
+    "https://hdl.loc.gov/loc.gmd/g3200m.gct00262",
+    "http://www.loc.gov/resource/g3200m.gct00262/",
+    "https://hdl.loc.gov/loc.gmd/g3200.rb000012",
+    "http://www.loc.gov/resource/g3200.rb000012/",
+    "http://www.loc.gov/resource/rbc.2019rosen0624/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ringmann, matthias",
+    "schott, johann",
+    "john boyd thacher collection (library of congress)",
+    "d'angelo, jacopo",
+    "ptolemy",
+    "\u00fcbelin, georg",
+    "essler, jacob",
+    "waldseem\u00fcller, martin",
+    "lessing j. rosenwald collection (library of congress)"
+   ],
+   "date": "1513",
+   "dates": [
+    "1513"
+   ],
+   "description": [
+    "\"This edition was commenced by ... Martin Waltzem\u00fcller ... about the year 1505 ... Mathias Ringmann ... was also employed on the work. The modern maps were prepared by Waltzem\u00fcller, and most of them--perhaps all--engraved as early as 1507. The completion of the text, however, was delayed; and in 1508 all of the material passed into the hands of Jacobus Eszler and Georgius Ubelin ... who edited and finally published the work in 1513.\"--Sabin. Imprint from colophon (N6b); date precedes printer statement. Signatures: [A]\u00b2 B-L\u2076 M\u2074 N\u2076 a\u2076 b\u2074 c\u2076. Printed in double columns; 47 maps, 45 are double maps and 2 are single maps; the last map is printed in three colors. The first two of the modern maps have interest as Americana. \"The first ... includes an outline of the northeastern part of the South American continent ... the islands Isabella and Spagnola, and another fragmentary coast line ... The other ('Tabvla Terre Nove') is one of the earliest printed maps devoted entirely to the new world.\"--Sabin. Includes index. LC copy lacks final blank leaf; maps are hand colored and hand colored initials in red and blue, with one illuminated initial. Adams P2219 Library of Congress. Lessing J. Rosenwald collection, 624 Rosenwald Collection (1954 ed.) 446 Sabin 66478 List of geographical atlases in the Library of Congress, 359 Thacher, II, p. 38 (Americana) Available also through the Library of Congress Web site as a raster image. Jacopo d'Angelo's Latin translation from the Greek of Ptolemy's Geographia. LAC knj 2019-07-02 no edits (3 cards) LAC ecr 2019-06-21 no edits (3 cards)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-13T18:13:03.800Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "paprika-rbc",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/48041351/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00262/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00262/ca000001.gif#h=214&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00262:ca000001/full/pct:12.5/0/default.jpg#h=928&w=650",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00262:ca000001/full/pct:25/0/default.jpg#h=1856&w=1301"
+   ],
+   "index": 1,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "strasbourg",
+    "earth",
+    "france"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "application/pdf"
+   ],
+   "number": [
+    "2026-10-09t14:16:02.400000",
+    "http://www.loc.gov/resource/rbc0001.2019rosen0624",
+    "48041351"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Geographie opus nouissima traductione e Grecorum archtypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+    "Geographie opus novissima traductione e Grecorum archetypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+    "Geographi[a]e opus nouissima traductione e Gr[a]ecorum archtypis castigatissime pressum, c[a]eteris ante lucubratorum multo pr[a]estantius"
+   ],
+   "partof": [
+    "general maps",
+    "rare book selections",
+    "geography and map division",
+    "rare book and special collections division",
+    "lessing j. rosenwald collection",
+    "catalog"
+   ],
+   "score": 18.754631,
+   "shelf_id": "G113 .P7 1513 G1005 1513 Thacher A825 Copy 1",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "early works to 1800",
+    "strasbourg",
+    "earth",
+    "france",
+    "geography",
+    "early maps"
+   ],
+   "timestamp": "2026-10-13T18:14:10.984Z",
+   "title": "Claudii Ptolemei viri Alexandrini mathematice discipline philosophi doctissimi Geographie opus nouissima traductione e Grecorum archetypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/48041351/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2020657371",
+    "http://www.loc.gov/item/2020657371/",
+    "https://search.catalog.loc.gov/instances/33ab177b-5278-58d5-8a20-faadbe7dd463",
+    "https://hdl.loc.gov/loc.gmd/collgmd.gm000020",
+    "https://www.loc.gov/exhibits/exploring-the-early-americas",
+    "https://www.loc.gov/exhibits/kislak"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "cort\u00e9s, hern\u00e1n",
+    "sch\u00f6ner, johann",
+    "boazio, baptista",
+    "le\u00f3n y gama, antonio de",
+    "lorenzana, francisco antonio",
+    "kislak, jay i.",
+    "jay i. kislak collection (library of congress)",
+    "molina, alonso de",
+    "waldseem\u00fcller, martin"
+   ],
+   "description": [
+    "The Jay I. Kislak Collection is composed chiefly of archaeological artifacts, rare books, manuscripts, maps, and graphic works of art documenting the earliest history of the lands that would become known as the Americas including the pre-Columbian cultures of the Caribbean and Mesoamerica. Also includes manuscripts and rare books relating to the arrival of Europeans in the Americas and to the history of the United States during the eighteenth and nineteenth century. The Archaeological Objects series consists of unique three-dimensional artifacts created by the indigenous peoples of the Caribbean, Central and South America, and Mexico during the pre-Columbian era. Provides an overview of the arts of more than twenty indigenous cultures including the Aztec, Inca, Maya, Nahua, Nuudzahui (Mixtec Indians), Olmec, Taino, and the Wari (Huari Indians). Artifacts document the customs, language, religion, and rituals of the peoples of the Americas. Includes objects, especially in ceramic or jade, such as amulets, pendants, and other jewelry; bowls, urns, vases, and other vessels; figurines; flasks; flints; funerary objects; masks; plaques; and relief carvings. Notable artifacts include a wooden offering container known as the Tortuguero Box, a dynastic codex-style vase with sixty hieroglyphs, and a ballplayer relief plaque from the ruined Maya city of La Corona. The Manuscripts series consists of correspondence, memoranda, diaries, treaties, land grants, sea journals, logbooks, sailing orders, field notes, wills, court documents, and other papers. Includes manuscripts of Philip II, King of Spain, the conquistadors Hern\u00e1n Cort\u00e9s and Francisco Pizarro, Bartolom\u00e9 de las Casas, and other individuals prominent in the earliest history of Europeans in the Americas as well as figures of special significance in the founding and early years of the United States. Includes the 1762 diary of George Washington; correspondence of John Quincy Adams, Andrew Jackson, and Thomas Jefferson; and documents pertaining to the history of Florida in the 19th century. The Anglo-American Treaty of 1806 archive consists of drafts of the treaty; correspondence of James Monroe, William Pinkney, William Eden, Baron Auckland, and Henry Richard Vassall, Baron Holland; and related papers. Also includes field notes of an unknown priest who traveled through the Guatemalan highlands in the mid-sixteenth century and translated prayers, Bible passages, and lists of numbers and important days in the calendar into the indigenous languages of Ixil, K'iche (Quich\u00e9), and Q'eqchi' (Kekchi). Graphic materials contained in the collections include three important watercolor paintings of scenes from the Popul Vuh, the creation myth of the ancient Quich\u00e9 Maya, by the Mexican artist Diego Rivera; a series of eight large paintings of the conquest and the defeat of Montezuma II, the Aztec emperor of Mexico, by an unknown indigenous artist; and early photography of archaeological sites by D\u00e9sir\u00e9 Charnay. Includes Baptista Boazio's Map and Views Illustrating Sir Francis Drake's West Indian Voyage, 1585-6; and the Sch\u00f6ner Sammelband, a compilation of materials that originally contained Martin Waldseem\u00fcller's map of 1507, his 1516 Carta Marina, and globe gores by Johann Sch\u00f6ner. Rare books and other printed matter in the Books series include the earliest dictionary of the indigenous language of Nahuatl, the Vocabulario en Lengua Castellana y Mexicana (1571) by Alonso de Molina; the Historia de Nueva-Espa\u00f1a (printed in Mexico City in 1770) written by Hern\u00e1n Cort\u00e9s with documents and notes of Francisco Antonio Lorenzana; early printed archaeological tracts like the Descripci\u00f3n Hist\u00f3rica y Cronol\u00f3gica de las Dos Piedras (1792) by Antonio de Le\u00f3n y Gama; and later works on Florida and the southeastern United States."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-30T07:09:09.172Z",
+   "group": [
+    "catalog-split-01",
+    "catalog",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://lccn.loc.gov/2020657371",
+   "image_url": [],
+   "index": 2,
+   "language": [
+    "spanish",
+    "dutch",
+    "german",
+    "nahuatl languages",
+    "english",
+    "mayan languages"
+   ],
+   "location": [
+    "western hemisphere",
+    "florida",
+    "southern states",
+    "united states",
+    "caribbean area",
+    "south america",
+    "america",
+    "mexico",
+    "central america",
+    "great britain",
+    "west indies",
+    "guatemala"
+   ],
+   "number": [
+    "2026-05-29t23:46:13.700000",
+    "2020657371"
+   ],
+   "original_format": [
+    "manuscript/mixed material",
+    "collection"
+   ],
+   "other_title": [
+    "Jay I. Kislak collection of the archaeology and history of the early Americas"
+   ],
+   "partof": [
+    "catalog",
+    "rare book and special collections division",
+    "geography and map division"
+   ],
+   "score": 17.696434,
+   "shelf_id": "http://lccn.loc.gov/2020657371",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "field notes",
+    "emperor of mexico",
+    "washington, george",
+    "adams, john quincy",
+    "king of spain",
+    "huari indians",
+    "archaeology",
+    "wills",
+    "first contact with other peoples",
+    "guatemala",
+    "flasks (bottles)",
+    "manuscript maps",
+    "offering containers",
+    "huari art",
+    "diaries",
+    "inca art",
+    "indian art",
+    "art, central american",
+    "america",
+    "memorandums",
+    "ii",
+    "gores (maps)",
+    "monroe, james",
+    "florida",
+    "pizarro, francisco",
+    "carvings (visual works)",
+    "wooden boxes",
+    "codex-style",
+    "to 1821",
+    "reliefs (sculptures)",
+    "personal correspondence",
+    "aztec art",
+    "holland, henry richard vassall",
+    "foreign relations",
+    "caribbean area",
+    "mixtec indians",
+    "pinkney, william",
+    "vases",
+    "anglo-american treaty",
+    "prayers",
+    "indians",
+    "social life and customs",
+    "spanish",
+    "records (documents)",
+    "ethnographic objects",
+    "cort\u00e9s, hern\u00e1n",
+    "art, south american",
+    "mayas",
+    "ixil language",
+    "glyphs (marks)",
+    "nahua art",
+    "taino indians",
+    "kekchi language",
+    "charnay, d\u00e9sir\u00e9",
+    "western hemisphere",
+    "first contact (anthropology)",
+    "southern states",
+    "united states",
+    "aztecs",
+    "indigenous art",
+    "great britain",
+    "plaques (flat objects)",
+    "amulets",
+    "paintings (visual works)",
+    "catholic church",
+    "maya art",
+    "correspondence",
+    "jade (rock)",
+    "mexico",
+    "early maps",
+    "central america",
+    "history",
+    "photographs",
+    "to 1806",
+    "jewelry",
+    "land grants",
+    "creation",
+    "logbooks",
+    "masks",
+    "mixtec art",
+    "rare books",
+    "jade art objects",
+    "flints",
+    "indigenous peoples",
+    "auckland, william eden",
+    "bowls (vessels)",
+    "casas, bartolom\u00e9 de las",
+    "1806 december 31)",
+    "dictionaries",
+    "pendants (jewelry)",
+    "west indies expedition",
+    "indians of south america",
+    "languages",
+    "watercolors",
+    "material culture",
+    "jefferson, thomas",
+    "treaties",
+    "maps",
+    "discovery and exploration",
+    "manuscripts (documents)",
+    "cultural artifacts",
+    "quich\u00e9 language",
+    "religious life and customs",
+    "taino art",
+    "indians of central america",
+    "urns",
+    "art, caribbean",
+    "ceramic (material)",
+    "funerary objects",
+    "conquest",
+    "maritime journals",
+    "indians of north america",
+    "incas",
+    "to 1810",
+    "translations",
+    "west indies",
+    "jackson, andrew",
+    "drake, francis",
+    "indians of mexico",
+    "mythology",
+    "nahuas",
+    "philip",
+    "antiquities",
+    "european",
+    "hieroglyphics",
+    "nahuatl language",
+    "16th century",
+    "rites and ceremonies",
+    "clergy",
+    "rivera, diego",
+    "vessels (containers)",
+    "ceramic (object genre)",
+    "figurines",
+    "world maps",
+    "photographer",
+    "art, mexican",
+    "travel",
+    "graphic arts",
+    "montezuma",
+    "revolution",
+    "popol vuh",
+    "olmec art",
+    "jade jewelry",
+    "colonial period",
+    "religion",
+    "olmecs",
+    "creation in art",
+    "19th century",
+    "archaeological objects",
+    "south america",
+    "baron"
+   ],
+   "timestamp": "2026-05-30T07:22:54.644Z",
+   "title": "Jay I. Kislak Collection, 2000 BCE-2007 CE",
+   "type": [
+    "manuscript"
+   ],
+   "url": "//lccn.loc.gov/2020657371"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2001387901",
+    "http://www.loc.gov/item/2001387901/",
+    "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2001387901",
+    "http://www.loc.gov/resource/gdcebookspublic.2001387901/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "brown, wesley a."
+   ],
+   "date": "2000",
+   "dates": [
+    "2000"
+   ],
+   "description": [
+    "Includes bibliographical references (p. 25-29). Also available in digital form."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2024-09-07T15:55:45.867Z",
+   "group": [
+    "gdc/scd",
+    "general-collections-scan-on-demand-new"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2001387901/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/01/38/79/01/2001387901/2001387901.gif",
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/01/38/79/01/2001387901/2001387901.gif#h=401&w=310"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "mime_type": [
+    "image/gif",
+    "application/pdf"
+   ],
+   "number": [
+    "2001387901",
+    "47635222",
+    "2024-08-21t10:00:58"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "philip lee phillips society",
+    "general collections",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 15.179541,
+   "shelf_id": "GA308.Z7 B76 2000 Z663.35 .B76 2000",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "early works to 1800",
+    "early maps"
+   ],
+   "timestamp": "2024-10-16T21:02:11.899Z",
+   "title": "The world image expressed in the Rudimentum novitiorum",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2001387901/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2021666800",
+    "http://www.loc.gov/resource/gdcwdl.wdl_08978/",
+    "http://www.loc.gov/item/2021666800/",
+    "http://www.loc.gov/resource/wdl.8978/",
+    "https://hdl.loc.gov/loc.wdl/wdl.8978"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ortelius, abraham"
+   ],
+   "date": "1587-01-01",
+   "dates": [
+    "1587"
+   ],
+   "description": [
+    "The Flemish scholar and geographer Abraham Ortelius (1527--98) published the first edition of his Theatrum orbis terrarum (Theater of the world) in 1570. Containing 53 maps, each with a detailed commentary, it is considered the first true atlas in the modern sense: a collection of uniform map sheets and accompanying text bound to form a book for which copper printing plates were specifically engraved. The 1570 edition was followed by editions in Latin, Dutch, French, German, and Spanish, with an ever-increasing number of maps. It is not known who engraved and printed the maps, but for printing the typographical parts of the atlases Ortelius commissioned a series of Antwerp printers: initially Aegidius Coppens van Diest, followed by Aegidius Radeus in 1575, and in 1579--89 Christopher Plantin (1520--89). Shown here is the French edition of 1587, which contains the same maps as the Latin edition of 1584. For printing the texts, Plantin charged Ortelius 177 florins in June-July of 1587. Plantin was an influential Renaissance humanist and printer. A native of France, he settled in Antwerp around 1549, where he worked first as a bookbinder and, in 1555, established his own publishing house, De Gulden Passer (The golden compasses). Plantin produced many important religious, humanistic, and scientific books, including the famous Biblia Polyglotta (Polyglot Bible) of 1568--73."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-23T22:20:22.925Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-15",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-15",
+    "main-catalog"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2021666800/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:08:97:8:wdl_08978:img001/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:08:97:8:wdl_08978:img001/full/pct:6.25/0/default.jpg#h=424&w=297",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:08:97:8:wdl_08978:img001/full/pct:12.5/0/default.jpg#h=848&w=594",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:08:97:8:wdl_08978:img001/full/pct:25/0/default.jpg#h=1697&w=1189",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:08:97:8:wdl_08978:img001/full/pct:50/0/default.jpg#h=3395&w=2379",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:08:97:8:wdl_08978:img001/full/pct:100/0/default.jpg#h=6791&w=4759"
+   ],
+   "index": 4,
+   "language": [
+    "french"
+   ],
+   "mime_type": [
+    "application/zip",
+    "application/pdf",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021666800",
+    "2021-05-27t08:38:56"
+   ],
+   "online_format": [
+    "compressed data",
+    "pdf",
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Th\u00e9\u00e2tre de l'Univers"
+   ],
+   "partof": [
+    "world digital library",
+    "museum plantin-moretus/print room",
+    "catalog",
+    "world digital library - partner items"
+   ],
+   "score": 12.49189,
+   "shelf_id": "http://lccn.loc.gov/2021666800",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "memory of the world",
+    "1584 to 1587"
+   ],
+   "timestamp": "2022-09-11T21:17:00.184Z",
+   "title": "Theater of the World.",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2021666800/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2019300064",
+    "http://deposit.d-nb.de/cgi-bin/dokserv?id=5f3d59397adf40aab54d2b2c47d65b43&prov=M&dok%5Fvar=1&dok%5Fext=htm",
+    "http://www.loc.gov/item/2019300064/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "wiedemann, julius",
+    "national geographic society (u.s.)"
+   ],
+   "date": "2016",
+   "dates": [
+    "2016"
+   ],
+   "description": [
+    "Parallel texts in English, German, and French. Includes index. From the archives of National geographic."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-06-02T20:57:29.353Z",
+   "group": [
+    "catalog-split-09",
+    "catalog",
+    "main-catalog-split-09",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://lccn.loc.gov/2019300064",
+   "image_url": [],
+   "index": 5,
+   "language": [
+    "german",
+    "french",
+    "english"
+   ],
+   "location": [
+    "planet",
+    "earth"
+   ],
+   "number": [
+    "2019-09-10t16:22:17",
+    "2019300064",
+    "n952207352"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Infographics"
+   ],
+   "partof": [
+    "catalog"
+   ],
+   "score": 12.171974,
+   "shelf_id": "Q223 .N34 2016",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "zweisprachig",
+    "mat\u00e9riaux bilingue anglais fran\u00e7aise",
+    "french language materials",
+    "communication in geography",
+    "design / history & criticism",
+    "science",
+    "communication in science",
+    "earth (planet)",
+    "german language materials",
+    "maps",
+    "art and design",
+    "materialien auf deutsch",
+    "illustrated works",
+    "pictorial works",
+    "world maps",
+    "plants",
+    "graphic methods",
+    "world history",
+    "animals",
+    "space",
+    "human beings",
+    "history / historical geography",
+    "nonfiction",
+    "bilingual",
+    "technology"
+   ],
+   "timestamp": "2023-07-09T01:29:12.416Z",
+   "title": "National Geographic infographics",
+   "type": [
+    "text"
+   ],
+   "url": "//lccn.loc.gov/2019300064"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/65059196",
+    "http://www.loc.gov/item/65059196/",
+    "https://search.catalog.loc.gov/instances/5154ef77-5adf-5755-9781-376be530bba4",
+    "http://www.loc.gov/resource/rbc.2021rosen1089/",
+    "https://hdl.loc.gov/loc.rbc/Rosenwald.1089"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "lessing j. rosenwald collection (library of congress)",
+    "sonnius, laurent",
+    "severt, jacques"
+   ],
+   "date": "1598",
+   "dates": [
+    "1598"
+   ],
+   "description": [
+    "Title page printed in red and black. Library of Congress. Lessing J. Rosenwald collection, 1089 Also available in digital form on the Library of Congress Web site. LAC scc 2019-07-03 update (1 card)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-26T15:10:47.447Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-09",
+    "catalog",
+    "main-catalog-split-09"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/65059196/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1089:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1089:0006/full/pct:6.25/0/default.jpg#h=334&w=236",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1089:0006/full/pct:12.5/0/default.jpg#h=668&w=473",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1089:0006/full/pct:25.0/0/default.jpg#h=1336&w=946",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1089:0006/full/pct:50.0/0/default.jpg#h=2673&w=1893",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2021rosen1089:0006/full/pct:100.0/0/default.jpg#h=5347&w=3787"
+   ],
+   "index": 6,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "paris",
+    "france"
+   ],
+   "mime_type": [
+    "image/jpeg",
+    "application/pdf",
+    "image/jp2"
+   ],
+   "number": [
+    "http://www.loc.gov/resource/rbc0001.2021rosen1089",
+    "65059196",
+    "2026-08-24t13:45:51.400000"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "De orbis catoptrici, seu Mapparum mundi principiis, descriptione ac usu, libri tres"
+   ],
+   "partof": [
+    "lessing j. rosenwald collection",
+    "rare book selections",
+    "rare book and special collections division",
+    "catalog"
+   ],
+   "score": 7.5329843,
+   "shelf_id": "GA103 .S4 1598",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world maps",
+    "paris",
+    "early works to 1800",
+    "france"
+   ],
+   "timestamp": "2026-08-26T15:59:08.247Z",
+   "title": "De orbis catoptrici, sev Mapparvm mvndi principiis, descriptione ac vsv, libri tres : opus cosmographicorum huiusmodi planisphaeriorum gratia recens in lucem editum & cuius vsus facioliori opera ex Guilelmi Postelli mappa qu\u00e1m ex reliquis elicitur",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/65059196/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 617,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007008/full/pct:12.5/0/default.jpg",
+      "width": 784
+     },
+     {
+      "height": 1234,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007008/full/pct:25/0/default.jpg",
+      "width": 1569
+     },
+     {
+      "height": 4937,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007008/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 4663649,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007008.jp2",
+      "width": 6278
+     },
+     {
+      "height": 118,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 6733,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007008.gif",
+      "width": 150
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 93010636,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd3/g3200/g3200/ct007008.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3200/g3200/ct007008.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3200.ct007008/"
+  }
+ ],
+ "timestamp": 1796654853299
+}

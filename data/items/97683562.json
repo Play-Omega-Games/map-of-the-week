@@ -1,0 +1,1559 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.8910546,
+   "title": "Propaganimals: Using the Lion to Politicize Geography",
+   "url": "https://blogs.loc.gov/maps/2024/01/propaganimals/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Hondius, J. (1611) <cite>Leo Belgicus</cite>. [S.l] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/97683562/.",
+  "chicago": "Hondius, Jodocus. <cite>Leo Belgicus</cite>. [S.l, 1611] Map. https://www.loc.gov/item/97683562/.",
+  "mla": "Hondius, Jodocus. <cite>Leo Belgicus</cite>. [S.l, 1611] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/97683562/&gt;."
+ },
+ "item": {
+  "_version_": 1863823101076176896,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/97683562",
+   "http://www.loc.gov/item/97683562/",
+   "https://search.catalog.loc.gov/instances/4e46bcd9-6c66-59e5-98d1-6178f141b737",
+   "https://hdl.loc.gov/loc.gmd/g5990.ct000073",
+   "http://www.loc.gov/resource/g5990.ct000073/"
+  ],
+  "call_number": [
+   "G5990 1611 .H6 TIL"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Hondius, Jodocus, 1563-1612"
+  ],
+  "contributors": [
+   {
+    "hondius, jodocus": "https://www.loc.gov/search/?fa=contributor:hondius,+jodocus&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[S.l.], 1611."
+  ],
+  "date": "1611",
+  "dates": [
+   {
+    "1611": "https://www.loc.gov/search/?dates=1611/1611&fo=json"
+   }
+  ],
+  "description": [
+   "\"In the 16th and 17th centuries, maps of the Low Countries frequently were drawn in the form of a lion, known by its Latin designation, Leo Belgicus. The \"Belgian\" lion usually included all of the 17 provinces variously referred to as the Netherlands or the Low Countries, even though the seven provinces of the north broke away in 1581 to form the Dutch Republic. Symbols of Dutch patriotism, these maps often appeared in 17th-century Dutch paintings, hanging on the walls of inns or private homes, as in Jan Vermeer's The Painter and His Studio. The maker of this particular map was Jodocus Hondius (1563-1612), a Flemish cartographer and engraver who settled in Amsterdam in about 1593 and established a business that produced globes and the first large maps of the world. The map is oriented with west at the top. North is on the right side, placing the city of Brussels on the lion's left shoulder and that of Amsterdam near the crest of his back, above his left foot.\" World Digital Library."
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g5990.ct000073"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:40:36.507Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/97683562#gmd.mar",
+   "http://lccn.loc.gov/97683562#catalog-split-14"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-14",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-14"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/97683562/",
+  "iiif_manifest_url": "https://www.loc.gov/item/97683562/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5990/g5990/ct000073.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5990/g5990/ct000073.gif#h=150&w=195",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/full/pct:12.5/0/default.jpg#h=640&w=832",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/full/pct:25/0/default.jpg#h=1280&w=1664"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G5990 1611 .H6 TIL"
+   ],
+   "contributors": [
+    "Hondius, Jodocus, 1563-1612"
+   ],
+   "created_published": [
+    "[S.l.], 1611."
+   ],
+   "date": "1611",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g5990.ct000073"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Maps"
+   ],
+   "language": [
+    "lat"
+   ],
+   "location": [
+    "Benelux countries"
+   ],
+   "medium": [
+    "1 map ; 43 x 56 cm."
+   ],
+   "notes": [
+    "Available also through the Library of Congress Web site as a raster image.",
+    "Map railroad exhibit, March 22 to April 15, 1965.",
+    "Vault"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+   ],
+   "subjects": [
+    "Benelux countries--Maps",
+    "Benelux countries"
+   ],
+   "summary": [
+    "\"In the 16th and 17th centuries, maps of the Low Countries frequently were drawn in the form of a lion, known by its Latin designation, Leo Belgicus. The \"Belgian\" lion usually included all of the 17 provinces variously referred to as the Netherlands or the Low Countries, even though the seven provinces of the north broke away in 1581 to form the Dutch Republic. Symbols of Dutch patriotism, these maps often appeared in 17th-century Dutch paintings, hanging on the walls of inns or private homes, as in Jan Vermeer's The Painter and His Studio. The maker of this particular map was Jodocus Hondius (1563-1612), a Flemish cartographer and engraver who settled in Amsterdam in about 1593 and established a business that produced globes and the first large maps of the world. The map is oriented with west at the top. North is on the right side, placing the city of Brussels on the lion's left shoulder and that of Amsterdam near the crest of his back, above his left foot.\" World Digital Library."
+   ],
+   "title": "Leo Belgicus"
+  },
+  "language": [
+   "latin"
+  ],
+  "languages": [
+   {
+    "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "97683562",
+  "location": [
+   "benelux countries"
+  ],
+  "location_country": [
+   "benelux countries"
+  ],
+  "locations": [
+   {
+    "benelux countries": "https://www.loc.gov/search/?fa=location:benelux+countries&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "benelux countries": "https://www.loc.gov/search/?fa=location_country:benelux+countries&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map ; 43 x 56 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Map railroad exhibit, March 22 to April 15, 1965.",
+   "Vault"
+  ],
+  "number": [
+   "97683562",
+   "sheet",
+   "2022-07-14t11:01:39",
+   "2025-06-07t18:44:12.300000"
+  ],
+  "number_carrier_type": [
+   "sheet"
+  ],
+  "number_lccn": [
+   "97683562"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:44:12.300000",
+   "2022-07-14t11:01:39"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/97683562/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/97683562/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/97683562/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 6946,
+    "title": "general maps",
+    "url": "https://www.loc.gov/collections/general-maps/?fo=json"
+   },
+   {
+    "count": 20945,
+    "title": "world digital library",
+    "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5990/g5990/ct000073.gif",
+    "url": "https://www.loc.gov/resource/g5990.ct000073/"
+   }
+  ],
+  "rights": [
+   "<p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>"
+  ],
+  "score": 17.157427,
+  "shard": "01",
+  "shelf_id": "G5990 1611 .H6 TIL",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "maps",
+   "benelux countries"
+  ],
+  "subject_headings": [
+   "Benelux countries--Maps",
+   "Benelux countries"
+  ],
+  "subjects": [
+   {
+    "benelux countries": "https://www.loc.gov/search/?fa=subject:benelux+countries&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   }
+  ],
+  "summary": [
+   "\"In the 16th and 17th centuries, maps of the Low Countries frequently were drawn in the form of a lion, known by its Latin designation, Leo Belgicus. The \"Belgian\" lion usually included all of the 17 provinces variously referred to as the Netherlands or the Low Countries, even though the seven provinces of the north broke away in 1581 to form the Dutch Republic. Symbols of Dutch patriotism, these maps often appeared in 17th-century Dutch paintings, hanging on the walls of inns or private homes, as in Jan Vermeer's The Painter and His Studio. The maker of this particular map was Jodocus Hondius (1563-1612), a Flemish cartographer and engraver who settled in Amsterdam in about 1593 and established a business that produced globes and the first large maps of the world. The map is oriented with west at the top. North is on the right side, placing the city of Brussels on the lion's left shoulder and that of Amsterdam near the crest of his back, above his left foot.\" World Digital Library."
+  ],
+  "timestamp": "2026-04-29T16:30:21.734Z",
+  "title": "Leo Belgicus",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/97683562/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2018588038",
+    "http://www.loc.gov/item/2018588038/",
+    "https://search.catalog.loc.gov/instances/66534bd1-917e-5f37-a11f-0de028577b9b",
+    "https://hdl.loc.gov/loc.gmd/g6031p.fi000153",
+    "http://www.loc.gov/resource/g6031p.fi000153/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "justus perthes (firm : gotha, germany)",
+    "fillmore, millard"
+   ],
+   "date": "1855",
+   "dates": [
+    "1855"
+   ],
+   "description": [
+    "Post-road/railroad map of Central Europe and adjacent regions. Covers Germany, Benelux, Switzerland, Austria, Poland, and Hungary. The component German states/principalities and adjacent countries are shown in distinctive coloration. When affixed to the cloth backing the map sheet was sectioned to 18 panels. Handwritten (cursive script) inked identification statement on right-hand cover panel: German post & r. roads--1855--Millard Fillmore 1856. LC sheet imperfect: Use-worn, foxed on cloth backing (verso), and edged in pink cloth hem. Includes notes and 5 bar scales. Available also through the Library of Congress Web site as a raster image. Vault"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:49.029Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2018588038/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6031/g6031p/fi000153.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6031/g6031p/fi000153.gif#h=150&w=180",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6031:g6031p:fi000153/full/pct:12.5/0/default.jpg#h=890&w=1067",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6031:g6031p:fi000153/full/pct:25/0/default.jpg#h=1781&w=2135"
+   ],
+   "index": 1,
+   "language": [
+    "german"
+   ],
+   "location": [
+    "benelux countries",
+    "switzerland",
+    "europe, central",
+    "germany",
+    "central europe"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2018588038",
+    "2025-06-07t08:58:52",
+    "2018-05-09t08:23:00"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 24.524736,
+   "shelf_id": "G6031.P2 1855 .J8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "road maps",
+    "19th century",
+    "benelux countries",
+    "europe, central",
+    "post roads",
+    "switzerland",
+    "administrative and political divisions",
+    "german states",
+    "railroads",
+    "germany",
+    "history",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:10:30.551Z",
+   "title": "Post- und Eisenbahn-Karte von Deutschland, den Niederlanden, Belgien und der Schweiz",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2018588038/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2009581687",
+    "http://www.loc.gov/item/2009581687/",
+    "https://search.catalog.loc.gov/instances/fb5758b0-57ea-5c40-9001-0f5744af77e7",
+    "https://hdl.loc.gov/loc.gmd/g6001km.gct00202",
+    "http://www.loc.gov/resource/g6001km.gct00202/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "montanus, petrus",
+    "keere, pieter van den"
+   ],
+   "date": "1622",
+   "dates": [
+    "1622"
+   ],
+   "description": [
+    "Relief shown pictorially. \"Montanus expanded the text, Pieter van den Keere's Germania inferior, 1617\"--Tooley's Dict. of mapmakers, Rev. ed. K-P, p. 272. LC copy imperfect: Stains on some pages. Includes index. List of geographical atlases in the Library of Congress, 4048 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:18.690Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2009581687/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd6m/g6001m/g6001km/gct00202/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd6m/g6001m/g6001km/gct00202/ca000001.gif#h=210&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6m:g6001m:g6001km:gct00202:ca000001/full/pct:12.5/0/default.jpg#h=813&w=580",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6m:g6001m:g6001km:gct00202:ca000001/full/pct:25/0/default.jpg#h=1626&w=1161"
+   ],
+   "index": 2,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "netherlands",
+    "benelux countries"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2024-02-21t15:05:53",
+    "2025-06-07t22:51:49.100000",
+    "2009581687"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Germanie inf\u00e9rieure de P. Keerius"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 24.524736,
+   "shelf_id": "G1851 .K42 1622",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "netherlands",
+    "benelux countries",
+    "early works to 1800",
+    "atlases",
+    "description and travel",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T15:59:14.440Z",
+   "title": "La Germanie inf\u00e9rieure de Petrus Keerius : c'est \u00e0 dire nouvelles et exactes cartes g\u00e9ographiques des XVII provinces dicelle",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2009581687/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2024592640",
+    "http://www.loc.gov/item/2024592640/",
+    "https://search.catalog.loc.gov/instances/a326220f-f53f-5f03-9324-ef08f319312d",
+    "https://hdl.loc.gov/loc.gmd/gmdatlases.2024592640",
+    "http://www.loc.gov/resource/gmdatlases.2024592640/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "montanus, petrus",
+    "keere, pieter van den"
+   ],
+   "date": "1622",
+   "dates": [
+    "1622"
+   ],
+   "description": [
+    "Relief shown pictorially. Includes both letterpress and engraved title pages. Publication statement from engraved title page, as is the author statement. Includes 24 double leaves of maps and 1 double leaf with a small map and 5 illustrations, all with text on verso. Most maps include illustrated cartouches and other illustrations. Some maps include insets of cities. Map of Leo Belgicus follows page 19. LC copy bound in contemporary vellum. LC copy imperfect: considerable water staining throughout. List of geographical atlases in the Library of Congress, 3075 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-24T13:56:30.557Z",
+   "group": [
+    "gmd/multimap",
+    "catalog-split-02",
+    "catalog",
+    "multimaps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2024592640/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:20:24:59:26:40:2024592640:ca000001/full/pct:12.5/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:20:24:59:26:40:2024592640:ca000001/full/pct:12.5/0/default.jpg#h=693&w=511",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:20:24:59:26:40:2024592640:ca000001/full/pct:25/0/default.jpg#h=1387&w=1023"
+   ],
+   "index": 3,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "benelux countries"
+   ],
+   "mime_type": [
+    "application/pdf",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-10-23t17:39:18.300000",
+    "2024592640"
+   ],
+   "online_format": [
+    "pdf",
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Germania inferior, id est, XVII provinciarvm eivs novae et exactae tabulae geographicae",
+    "Germania inferior, id est, XVII provinciarum eius novae et exactae tabulae geographicae",
+    "Germania inferior"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 24.524736,
+   "shelf_id": "G1851 .K4 1622",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "benelux countries",
+    "atlases",
+    "early works to 1800",
+    "early maps",
+    "description and travel",
+    "maps"
+   ],
+   "timestamp": "2026-10-24T13:57:15.515Z",
+   "title": "Petri Kaeri Germania inferior, id est, XVII provinciarvm eivs novae et exactae tabulae geographicae : cvm lvcvlentis singvlarvm descriptionibus singvlarvm descriptionibus additis",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2024592640/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2018588027",
+    "http://www.loc.gov/item/2018588027/",
+    "https://search.catalog.loc.gov/instances/c18d1e15-936a-5bfd-b7c5-8a8a378dbc3f",
+    "https://hdl.loc.gov/loc.gmd/g6031p.fi000185r",
+    "http://www.loc.gov/resource/g6031p.fi000185r/",
+    "https://hdl.loc.gov/loc.gmd/g6031p.fi000185v",
+    "http://www.loc.gov/resource/g6031p.fi000185v/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "serz & cie",
+    "fillmore, millard",
+    "hanser, g."
+   ],
+   "date": "1856",
+   "dates": [
+    "1856"
+   ],
+   "description": [
+    "Post-road/railroad map of Central Europe (Germany, Benelux, Switzerland, Austria, Poland, Hungary, and adjacent regions). The component German states/principalities and adjacent countries are shown in distinctive border coloration. Title from map-content area (recto). When affixed to the cloth backing the map sheet was sectioned to 24 panels. Handwritten (cursive script) inked identification statement on paper label affixed to cloth backing (verso): German post and rail in 1856, Millard Fillmore, May 16, 1856. LC sheet imperfect: Use-worn, LC accession rubber-stamp in map-content area (top recto), lead-pencil annotations on cloth backing (verso). Includes notes, indexed table titled \"Statistische Uebersicht der 38 deutschen Bundesstaaten\", railroad distance table, waterways distance table, and key to abbreviations. Five paper panels with statistical tables, panel with spa/health-resort locations, panel with 6 trans-Alpine road profiles, and cover panel affixed to cloth backing (verso). Available also through the Library of Congress Web site as a raster image. Vault"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:57.075Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2018588027/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6031/g6031p/fi000185r.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd6/g6031/g6031p/fi000185r.gif#h=150&w=128",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6031:g6031p:fi000185r/full/pct:12.5/0/default.jpg#h=1123&w=960",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6031:g6031p:fi000185r/full/pct:25/0/default.jpg#h=2247&w=1921"
+   ],
+   "index": 4,
+   "language": [
+    "german",
+    "french"
+   ],
+   "location": [
+    "benelux countries",
+    "switzerland",
+    "europe, central",
+    "germany",
+    "central europe"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2018-06-21t09:47:35",
+    "sheet",
+    "2018588027",
+    "2025-06-07t08:59:34.300000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "French cover title: Carte de voyage par voies de poste et chemins de fer en Allemagne, Hollande, Belgique, dans presque toute la France, en Suisse, plus d'Italie \u00e0 Naples, de l'Hongrie, de la Pologne, etc",
+    "Carte de voyage par voies de poste et chemins de fer en Allemagne, Hollande, Belgique, dans presque toute la France, en Suisse, plus d'Italie \u00e0 Naples, de l'Hongrie, de la Pologne, etc"
+   ],
+   "partof": [
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 20.552238,
+   "shelf_id": "G6031.P2 1856 .H3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "road maps",
+    "19th century",
+    "benelux countries",
+    "europe, central",
+    "post roads",
+    "switzerland",
+    "administrative and political divisions",
+    "german states",
+    "railroads",
+    "germany",
+    "history",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:10:30.551Z",
+   "title": "Post- und Eisenbahn-Reisekarte--Deutschland, Holland, die Schweiz, Italien bis Neapel, der gr\u00f6sste Theil von Frankreich, Ungarn, Polen etc. : mit besonderer R\u00fccksicht auf Eisenbahnen u. Seedampfschiffahrt",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2018588027/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2024597259",
+    "http://www.loc.gov/item/2024597259/",
+    "https://search.catalog.loc.gov/instances/701ea795-e691-582c-87ac-eb465efda5df",
+    "https://hdl.loc.gov/loc.gmd/g3880.ct006346",
+    "http://www.loc.gov/resource/g3880.ct006346/",
+    "https://hdl.loc.gov/loc.gmd/g3880.ct006347",
+    "http://www.loc.gov/resource/g3880.ct006347/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "gryp, dirck",
+    "hondius, jodocus"
+   ],
+   "date": "1618",
+   "dates": [
+    "1618"
+   ],
+   "description": [
+    "Relief shown pictorially. North oriented to the right. Includes non-Greenwich coordinates, illustrations, and coat of arms. LC copy center fold indicates map was previously bound in an atlas or other book. Available also through the Library of Congress Web site as a raster image. vcFY24"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:47.776Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-13"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2024597259/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3880:g3880:ct006346/full/pct:12.5/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3880:g3880:ct006346/full/pct:12.5/0/default.jpg#h=609&w=744",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3880:g3880:ct006346/full/pct:25/0/default.jpg#h=1218&w=1488"
+   ],
+   "index": 5,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "united states",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-08-08t13:24:06.200000",
+    "sheet",
+    "2024597259"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Nova Virginia tabula"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 17.86099,
+   "shelf_id": "G3880 1618 .H6 G3880 1618 .H6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "virginia",
+    "early works to 1800",
+    "united states",
+    "early maps",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:11:23.546Z",
+   "title": "Nova Virginiae tabvla",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2024597259/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/92680608",
+    "http://www.loc.gov/item/92680608/",
+    "https://search.catalog.loc.gov/instances/a605d9ba-2a2f-5218-a2f8-a405de9b2f44",
+    "https://hdl.loc.gov/loc.gmd/g3201s.ct000130",
+    "http://www.loc.gov/resource/g3201s.ct000130/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "power, robert h.",
+    "hondius, jodocus"
+   ],
+   "date": "1595",
+   "dates": [
+    "1595"
+   ],
+   "description": [
+    "Shows routes around the world of Sir Francis Drake between 1577 and 1580 and Thomas Cavendish between 1586 and 1588. Gift of the estate of Robert H. Power. Includes text, 2 ancillary maps showing landing at California and Java, 2 ancillary views showing Drake's welcome at Moluccas and Drake's ship cast up on the rocks near the Celebes, and ill. Available also through the Library of Congress Web site as a raster image. Vault"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:24.899Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-07",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-07"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/92680608/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3201/g3201s/ct000130.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3201/g3201s/ct000130.gif#h=150&w=211",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201s:ct000130/full/pct:12.5/0/default.jpg#h=582&w=819",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201s:ct000130/full/pct:25/0/default.jpg#h=1165&w=1638"
+   ],
+   "index": 6,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "earth"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-07t18:40:43.900000",
+    "2019-05-06t16:42:05",
+    "92680608"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 17.86099,
+   "shelf_id": "G3201.S12 1595 .H6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "drake, francis",
+    "early works to 1800",
+    "discoveries in geography",
+    "earth",
+    "cavendish, thomas",
+    "world maps",
+    "voyages around the world",
+    "travel",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:27:33.830Z",
+   "title": "Vera totius expeditionis nautic\u00e6 : descriptio D. Franc. Draci",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/92680608/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-14",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-14",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "gmd/multimap",
+   "catalog-split-02",
+   "multimaps",
+   "main-catalog-split-02",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "catalog-split-07",
+   "main-catalog-split-07",
+   "gdc/scd",
+   "catalog-split-05",
+   "general-collections-scan-on-demand-new",
+   "main-catalog-split-05",
+   "main-catalog",
+   "catalog-split-04",
+   "gdc/doab",
+   "main-catalog-split-04",
+   "directory-of-open-access-books",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-10",
+   "paprika-rbc",
+   "main-catalog-split-10"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 15.902490377426147,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "97683562/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/97683562/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/97683562/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654948.7007449,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2020022418",
+    "http://www.loc.gov/item/2020022418/",
+    "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2020022418",
+    "http://www.loc.gov/resource/gdcebookspublic.2020022418/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ritchey, sara margaret"
+   ],
+   "date": "2021-01-01",
+   "dates": [
+    "2021"
+   ],
+   "description": [
+    "\"Brings together the histories of European medicine, gender, and Christianity to re-embed women's participation in medieval healthcare. Using devotional manuscripts, hagiographical texts, liturgy, poetry, and medical treatises, it reveals the healthcare knowledge and caregiving practices of Cistercian nuns and beguines in the late medieval Lowlands\"-- Provided by publisher."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2022-03-07T19:50:37.649Z",
+   "group": [
+    "gdc/scd",
+    "catalog-split-05",
+    "catalog",
+    "general-collections-scan-on-demand-new",
+    "main-catalog-split-05",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2020022418/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/02/24/18/2020022418/2020022418.gif",
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/02/24/18/2020022418/2020022418.gif#h=1300&w=836"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "benelux countries"
+   ],
+   "mime_type": [
+    "image/gif",
+    "application/epub"
+   ],
+   "number": [
+    "online resource",
+    "2020022418",
+    "2022-03-02t11:32:54"
+   ],
+   "online_format": [
+    "image",
+    "epub"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "lc online resource",
+    "open access books",
+    "general collections",
+    "catalog"
+   ],
+   "score": 15.08513,
+   "shelf_id": "R141",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "women healers, medieval",
+    "benelux countries",
+    "christianity",
+    "to 1500",
+    "medical care",
+    "history",
+    "religious aspects"
+   ],
+   "timestamp": "2022-12-10T08:56:01.089Z",
+   "title": "Acts of care : recovering women in late Medieval health",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2020022418/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2019006200",
+    "http://www.loc.gov/item/2019006200/",
+    "https://search.catalog.loc.gov/instances/3377cb56-4fe4-510e-90e4-b4d3f957be31",
+    "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2019006200",
+    "http://www.loc.gov/resource/gdcebookspublic.2019006200/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "moran, sarah (sarah joan)",
+    "pipkin, amanda (amanda cathryn)"
+   ],
+   "date": "2019",
+   "dates": [
+    "2019"
+   ],
+   "description": [
+    "\"Women and Gender in the Early Modern Low Countries, 1500-1750 brings together research on women and gender across the Low Countries, a culturally contiguous region that was split by the Eighty Years War into the Protestant Dutch Republic in the north and the Spanish-controlled, Catholic Hapsburg Netherlands in the south. The authors of this interdisciplinary volume highlight women's experiences of social class, as family members, before the law, and as authors, artists, and patrons, as well as the workings of gender in art and literature. In studies ranging from microhistories to surveys, the book reveals the Low Countries as a remarkable historical laboratory for its topic and points to the opportunities the region holds for future scholarly investigations\"-- Provided by publisher."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-16T14:01:02.285Z",
+   "group": [
+    "gdc/scd",
+    "catalog-split-04",
+    "catalog",
+    "gdc/doab",
+    "general-collections-scan-on-demand-new",
+    "main-catalog-split-04",
+    "directory-of-open-access-books"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2019006200/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/00/62/00/2019006200/2019006200.gif",
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/00/62/00/2019006200/2019006200.gif#h=467&w=310"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "benelux countries"
+   ],
+   "mime_type": [
+    "image/gif",
+    "application/pdf"
+   ],
+   "number": [
+    "online resource",
+    "2026-05-04t12:04:57.500000",
+    "2022-09-02t13:34:39",
+    "2019006200"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "open access books",
+    "general collections",
+    "catalog"
+   ],
+   "score": 15.08513,
+   "shelf_id": "HQ1147.B46",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "renaissance",
+    "benelux countries",
+    "sex role",
+    "women",
+    "modern period",
+    "history"
+   ],
+   "timestamp": "2026-05-16T14:13:18.455Z",
+   "title": "Women and gender in the early modern Low countries 1500-1750",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2019006200/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2021302848",
+    "http://www.loc.gov/item/2021302848/",
+    "https://search.catalog.loc.gov/instances/04f8668f-ca12-53a5-8328-e5de89589b46",
+    "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2021302848",
+    "http://www.loc.gov/resource/gdcebookspublic.2021302848/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "gilbert, lesley",
+    "fenoulhet, jane"
+   ],
+   "date": "2016",
+   "dates": [
+    "2016"
+   ],
+   "description": [
+    "This edited collection explores the ways in which our understanding of the past in Dutch history and culture can be rethought to consider not only how it forms part of the present but how it can relate also to the future. Divided into three parts - The Uses of Myth and History, The Past as Illumination of Cultural Context, and Historiography in Focus - this book seeks to demonstrate the importance of the past by investigating the transmission of culture and its transformations. It reflects on the history of historiography and looks critically at the products of the historiographic process, such as Dutch and Afrikaans literary history. The chapters cover a range of disciplines and approaches: some authors offer a broad view of a particular period, such as Jonathan Israel's contribution on myth and history in the ideological politics of the Dutch Golden Age, while others zoom in on specific genres, texts or historical moments, such as Benjamin Schmidt's study of the doolhof, a word that today means 'labyrinth' but once described a 17th-century educational amusement park. This volume, enlightening and home to multiple paths of enquiry leading in different directions, is an excellent example of what a past-present doolhof might look like.-- Provided by Publisher."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-09-05T13:58:07.997Z",
+   "group": [
+    "gdc/scd",
+    "catalog-split-14",
+    "catalog",
+    "general-collections-scan-on-demand-new",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2021302848/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/30/28/48/2021302848/2021302848.gif",
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/30/28/48/2021302848/2021302848.gif#h=468&w=310"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "benelux countries"
+   ],
+   "mime_type": [
+    "image/gif",
+    "application/pdf"
+   ],
+   "number": [
+    "online resource",
+    "2021302848",
+    "2026-08-28t13:22:57.700000"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "lc online resource",
+    "open access books",
+    "general collections",
+    "catalog"
+   ],
+   "score": 15.08513,
+   "shelf_id": "DH71",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "historiography",
+    "civilization",
+    "benelux countries",
+    "languages"
+   ],
+   "timestamp": "2026-09-05T14:02:36.554Z",
+   "title": "Narratives of Low Countries history and culture : reframing the past",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2021302848/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2020715069",
+    "http://www.loc.gov/item/2020715069/",
+    "https://search.catalog.loc.gov/instances/f79f049a-fe17-5b40-a96b-cd9639497097",
+    "https://hdl.loc.gov/loc.gdc/gdcebookspublic.2020715069",
+    "http://www.loc.gov/resource/gdcebookspublic.2020715069/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "dixhoorn, arjan van",
+    "strietman, elsa",
+    "bloemendal, jan"
+   ],
+   "date": "2011",
+   "dates": [
+    "2011"
+   ],
+   "description": [
+    "Includes bibliographical references (pages[293]-311)and index. Description based on print version record; resource not viewed."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-17T13:51:25.719Z",
+   "group": [
+    "gdc/scd",
+    "catalog-split-00",
+    "catalog",
+    "general-collections-scan-on-demand-new",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2020715069/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/50/69/2020715069/2020715069.gif",
+    "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/50/69/2020715069/2020715069.gif#h=467&w=310"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "benelux countries"
+   ],
+   "mime_type": [
+    "image/gif",
+    "application/pdf"
+   ],
+   "number": [
+    "online resource",
+    "2026-10-05t17:13:22.500000",
+    "2020715069"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "open access books",
+    "general collections",
+    "catalog"
+   ],
+   "score": 15.08513,
+   "shelf_id": "PT5141",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "literature and society",
+    "influence (literary, artistic, etc.)",
+    "16th century",
+    "benelux countries",
+    "history and criticism",
+    "latin literature, medieval and modern",
+    "public opinion",
+    "intellectual life",
+    "dutch literature",
+    "public opinion in literature",
+    "history",
+    "17th century"
+   ],
+   "timestamp": "2026-10-17T13:59:01.557Z",
+   "title": "Literary cultures and public opinion in the Low Countries, 1450-1650",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2020715069/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/48041351",
+    "http://www.loc.gov/item/48041351/",
+    "https://search.catalog.loc.gov/instances/48bde0ad-6c1d-5b5b-9b40-624d4caecc22",
+    "https://hdl.loc.gov/loc.rbc/Rosenwald.0624",
+    "https://hdl.loc.gov/loc.gmd/g3200m.gct00262",
+    "http://www.loc.gov/resource/g3200m.gct00262/",
+    "https://hdl.loc.gov/loc.gmd/g3200.rb000012",
+    "http://www.loc.gov/resource/g3200.rb000012/",
+    "http://www.loc.gov/resource/rbc.2019rosen0624/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ringmann, matthias",
+    "schott, johann",
+    "john boyd thacher collection (library of congress)",
+    "d'angelo, jacopo",
+    "ptolemy",
+    "\u00fcbelin, georg",
+    "essler, jacob",
+    "waldseem\u00fcller, martin",
+    "lessing j. rosenwald collection (library of congress)"
+   ],
+   "date": "1513",
+   "dates": [
+    "1513"
+   ],
+   "description": [
+    "\"This edition was commenced by ... Martin Waltzem\u00fcller ... about the year 1505 ... Mathias Ringmann ... was also employed on the work. The modern maps were prepared by Waltzem\u00fcller, and most of them--perhaps all--engraved as early as 1507. The completion of the text, however, was delayed; and in 1508 all of the material passed into the hands of Jacobus Eszler and Georgius Ubelin ... who edited and finally published the work in 1513.\"--Sabin. Imprint from colophon (N6b); date precedes printer statement. Signatures: [A]\u00b2 B-L\u2076 M\u2074 N\u2076 a\u2076 b\u2074 c\u2076. Printed in double columns; 47 maps, 45 are double maps and 2 are single maps; the last map is printed in three colors. The first two of the modern maps have interest as Americana. \"The first ... includes an outline of the northeastern part of the South American continent ... the islands Isabella and Spagnola, and another fragmentary coast line ... The other ('Tabvla Terre Nove') is one of the earliest printed maps devoted entirely to the new world.\"--Sabin. Includes index. LC copy lacks final blank leaf; maps are hand colored and hand colored initials in red and blue, with one illuminated initial. Adams P2219 Library of Congress. Lessing J. Rosenwald collection, 624 Rosenwald Collection (1954 ed.) 446 Sabin 66478 List of geographical atlases in the Library of Congress, 359 Thacher, II, p. 38 (Americana) Available also through the Library of Congress Web site as a raster image. Jacopo d'Angelo's Latin translation from the Greek of Ptolemy's Geographia. LAC knj 2019-07-02 no edits (3 cards) LAC ecr 2019-06-21 no edits (3 cards)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-13T18:13:03.800Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "paprika-rbc",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/48041351/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00262/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00262/ca000001.gif#h=214&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00262:ca000001/full/pct:12.5/0/default.jpg#h=928&w=650",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00262:ca000001/full/pct:25/0/default.jpg#h=1856&w=1301"
+   ],
+   "index": 5,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "strasbourg",
+    "earth",
+    "france"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "application/pdf"
+   ],
+   "number": [
+    "2026-10-09t14:16:02.400000",
+    "http://www.loc.gov/resource/rbc0001.2019rosen0624",
+    "48041351"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Geographie opus nouissima traductione e Grecorum archtypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+    "Geographie opus novissima traductione e Grecorum archetypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+    "Geographi[a]e opus nouissima traductione e Gr[a]ecorum archtypis castigatissime pressum, c[a]eteris ante lucubratorum multo pr[a]estantius"
+   ],
+   "partof": [
+    "general maps",
+    "rare book selections",
+    "geography and map division",
+    "rare book and special collections division",
+    "lessing j. rosenwald collection",
+    "catalog"
+   ],
+   "score": 12.94848,
+   "shelf_id": "G113 .P7 1513 G1005 1513 Thacher A825 Copy 1",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "early works to 1800",
+    "strasbourg",
+    "earth",
+    "france",
+    "geography",
+    "early maps"
+   ],
+   "timestamp": "2026-10-13T18:14:10.984Z",
+   "title": "Claudii Ptolemei viri Alexandrini mathematice discipline philosophi doctissimi Geographie opus nouissima traductione e Grecorum archetypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/48041351/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/83024273",
+    "http://ark.cdlib.org/ark:/13030/ft7v19p1w6",
+    "http://www.loc.gov/item/83024273/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "wilson, adrian",
+    "wilson, joyce lancaster"
+   ],
+   "date": "1984",
+   "dates": [
+    "1984"
+   ],
+   "description": [
+    "Bibliography: p. 218-221. Includes index. A digital reproduction is available from E-Editions, a collaboration of the University of California Press and the California Digital Library's eScholarship program."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-06-02T21:59:56.957Z",
+   "group": [
+    "catalog-split-13",
+    "catalog",
+    "main-catalog-split-13",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://lccn.loc.gov/83024273",
+   "image_url": [],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "benelux countries"
+   ],
+   "number": [
+    "83024273",
+    "2004-02-05t19:02:17"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "catalog"
+   ],
+   "score": 12.84817,
+   "shelf_id": "Z8.B45 W54 1984",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "block books",
+    "middle ages, 600",
+    "theology, doctrinal",
+    "benelux countries",
+    "typology (theology) in art",
+    "scriptoria",
+    "15th and 16th centuries",
+    "speculum humanae salvationis",
+    "printing",
+    "history",
+    "typology (theology)",
+    "books",
+    "illustrated books",
+    "illumination of books and manuscripts, medieval",
+    "bibliography"
+   ],
+   "timestamp": "2023-07-11T05:19:26.759Z",
+   "title": "A medieval mirror : Speculum humanae salvationis, 1324-1500",
+   "type": [
+    "text"
+   ],
+   "url": "//lccn.loc.gov/83024273"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 640,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/full/pct:12.5/0/default.jpg",
+      "width": 832
+     },
+     {
+      "height": 1280,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/full/pct:25/0/default.jpg",
+      "width": 1664
+     },
+     {
+      "height": 5120,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 5456367,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5990/g5990/ct000073.jp2",
+      "width": 6656
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 12928,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5990/g5990/ct000073.gif",
+      "width": 195
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 102236348,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd5/g5990/g5990/ct000073.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd5/g5990/g5990/ct000073.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g5990.ct000073/"
+  }
+ ],
+ "timestamp": 1796654964603
+}

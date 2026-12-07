@@ -1,0 +1,1577 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Barth, H., Livingstone, D., Petermann, A. &amp; Justus Perthes. (1857) <cite>Kartenskizze von Africa zur vergleichenden \u00dcbersicht der Reisen Dr. Barth's und Dr. Livingstone's</cite>. [S.l] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/98687116/.",
+  "chicago": "Barth, Heinrich, David Livingstone, A Petermann, and  Justus Perthes. <cite>Kartenskizze von Africa zur vergleichenden \u00dcbersicht der Reisen Dr. Barth's und Dr. Livingstone's</cite>. [S.l, 1857] Map. https://www.loc.gov/item/98687116/.",
+  "mla": "Barth, Heinrich, et al. <cite>Kartenskizze von Africa zur vergleichenden \u00dcbersicht der Reisen Dr. Barth's und Dr. Livingstone's</cite>. [S.l, 1857] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/98687116/&gt;."
+ },
+ "item": {
+  "_version_": 1863823163852324864,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/98687116",
+   "http://www.loc.gov/item/98687116/",
+   "https://search.catalog.loc.gov/instances/0c16364f-fea8-57ce-86e5-819b10666241",
+   "https://hdl.loc.gov/loc.gmd/g8201s.ct000153",
+   "http://www.loc.gov/resource/g8201s.ct000153/"
+  ],
+  "call_number": [
+   "G8201.S12 1857 .K3 TIL"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Barth, Heinrich, 1821-1865",
+   "Livingstone, David, 1813-1873",
+   "Petermann, A. (August), 1822-1878",
+   "Justus Perthes (Firm : Gotha, Germany)"
+  ],
+  "contributors": [
+   {
+    "barth, heinrich": "https://www.loc.gov/search/?fa=contributor:barth,+heinrich&fo=json"
+   },
+   {
+    "justus perthes (firm : gotha, germany)": "https://www.loc.gov/search/?fa=contributor:justus+perthes+%28firm+:+gotha,+germany%29&fo=json"
+   },
+   {
+    "livingstone, david": "https://www.loc.gov/search/?fa=contributor:livingstone,+david&fo=json"
+   },
+   {
+    "petermann, a. (august)": "https://www.loc.gov/search/?fa=contributor:petermann,+a.+%28august%29&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[S.l., 1857]"
+  ],
+  "date": "1857",
+  "dates": [
+   {
+    "1857": "https://www.loc.gov/search/?dates=1857/1857&fo=json"
+   }
+  ],
+  "description": [
+   "\"This map compares the voyages of the British explorer David Livingstone (1813-73), who traveled down the Zambezi River in 1851-56, and the German Heinrich Barth (1821-65) who, between 1850 and 1855, explored much of western Africa and the Sahara. Barth traveled to western Sudan, Chad, and northern Nigeria, where he researched the decline of the Fulani Empire and the history of the Hausa people, and recorded local languages and histories. In 1855, he spent eight months in Timbuktu, where he studied the Islamic culture of West Africa. Barth later published, in English and German, his five-volume Travels and Discoveries in North and Central Africa (1857-58), regarded as a masterpiece of geographic research. This map is by the prominent German cartographer August Petermann (1822-78), and was published by the Gotha firm of Justus Perthes.\" World Digital Library."
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g8201s.ct000153"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:40:51.485Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/98687116#gmd.mar",
+   "http://lccn.loc.gov/98687116#catalog-split-14"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-14",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-14"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/98687116/",
+  "iiif_manifest_url": "https://www.loc.gov/item/98687116/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8201/g8201s/ct000153.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8201/g8201s/ct000153.gif#h=182&w=150",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201s:ct000153/full/pct:12.5/0/default.jpg#h=408&w=337",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201s:ct000153/full/pct:25/0/default.jpg#h=817&w=674"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G8201.S12 1857 .K3 TIL"
+   ],
+   "contributors": [
+    "Barth, Heinrich, 1821-1865",
+    "Livingstone, David, 1813-1873",
+    "Petermann, A. (August), 1822-1878",
+    "Justus Perthes (Firm : Gotha, Germany)"
+   ],
+   "created_published": [
+    "[S.l., 1857]"
+   ],
+   "date": "1857",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g8201s.ct000153"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Maps"
+   ],
+   "language": [
+    "ger"
+   ],
+   "location": [
+    "Africa"
+   ],
+   "medium": [
+    "1 map : col. ; 25 x 19 cm."
+   ],
+   "notes": [
+    "Available also through the Library of Congress Web site as a raster image."
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+   ],
+   "subjects": [
+    "Africa--Discovery and exploration--Maps",
+    "Africa"
+   ],
+   "summary": [
+    "\"This map compares the voyages of the British explorer David Livingstone (1813-73), who traveled down the Zambezi River in 1851-56, and the German Heinrich Barth (1821-65) who, between 1850 and 1855, explored much of western Africa and the Sahara. Barth traveled to western Sudan, Chad, and northern Nigeria, where he researched the decline of the Fulani Empire and the history of the Hausa people, and recorded local languages and histories. In 1855, he spent eight months in Timbuktu, where he studied the Islamic culture of West Africa. Barth later published, in English and German, his five-volume Travels and Discoveries in North and Central Africa (1857-58), regarded as a masterpiece of geographic research. This map is by the prominent German cartographer August Petermann (1822-78), and was published by the Gotha firm of Justus Perthes.\" World Digital Library."
+   ],
+   "title": "Kartenskizze von Africa zur vergleichenden \u00dcbersicht der Reisen Dr. Barth's und Dr. Livingstone's"
+  },
+  "language": [
+   "german"
+  ],
+  "languages": [
+   {
+    "german": "https://www.loc.gov/search/?fa=language:german&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "98687116",
+  "location": [
+   "africa"
+  ],
+  "location_country": [
+   "africa"
+  ],
+  "locations": [
+   {
+    "africa": "https://www.loc.gov/search/?fa=location:africa&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "africa": "https://www.loc.gov/search/?fa=location_country:africa&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map : col. ; 25 x 19 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "number": [
+   "98687116",
+   "2025-06-07t18:45:16.400000",
+   "2022-07-14t11:20:51",
+   "sheet"
+  ],
+  "number_carrier_type": [
+   "sheet"
+  ],
+  "number_lccn": [
+   "98687116"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:45:16.400000",
+   "2022-07-14t11:20:51"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/98687116/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/98687116/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/98687116/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 6946,
+    "title": "general maps",
+    "url": "https://www.loc.gov/collections/general-maps/?fo=json"
+   },
+   {
+    "count": 20945,
+    "title": "world digital library",
+    "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8201/g8201s/ct000153.gif",
+    "url": "https://www.loc.gov/resource/g8201s.ct000153/"
+   }
+  ],
+  "rights": [
+   "<p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>"
+  ],
+  "score": 17.157442,
+  "shard": "01",
+  "shelf_id": "G8201.S12 1857 .K3 TIL",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "discovery and exploration",
+   "maps",
+   "africa"
+  ],
+  "subject_headings": [
+   "Africa--Discovery and exploration--Maps",
+   "Africa"
+  ],
+  "subjects": [
+   {
+    "africa": "https://www.loc.gov/search/?fa=subject:africa&fo=json"
+   },
+   {
+    "discovery and exploration": "https://www.loc.gov/search/?fa=subject:discovery+and+exploration&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   }
+  ],
+  "summary": [
+   "\"This map compares the voyages of the British explorer David Livingstone (1813-73), who traveled down the Zambezi River in 1851-56, and the German Heinrich Barth (1821-65) who, between 1850 and 1855, explored much of western Africa and the Sahara. Barth traveled to western Sudan, Chad, and northern Nigeria, where he researched the decline of the Fulani Empire and the history of the Hausa people, and recorded local languages and histories. In 1855, he spent eight months in Timbuktu, where he studied the Islamic culture of West Africa. Barth later published, in English and German, his five-volume Travels and Discoveries in North and Central Africa (1857-58), regarded as a masterpiece of geographic research. This map is by the prominent German cartographer August Petermann (1822-78), and was published by the Gotha firm of Justus Perthes.\" World Digital Library."
+  ],
+  "timestamp": "2026-04-29T16:31:21.687Z",
+  "title": "Kartenskizze von Africa zur vergleichenden \u00dcbersicht der Reisen Dr. Barth's und Dr. Livingstone's",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/98687116/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98687117",
+    "http://www.loc.gov/item/98687117/",
+    "https://search.catalog.loc.gov/instances/fc005f49-c468-5599-9941-cc9d62a15742",
+    "https://hdl.loc.gov/loc.gmd/g8631s.ct000154",
+    "http://www.loc.gov/resource/g8631s.ct000154/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "chavanne, josef",
+    "a. hartleben's verlag"
+   ],
+   "description": [
+    "\"Dr. Joseph Chavanne's map of central Africa, most likely created in the early 1880s, is a product of the European imperial \"scramble for Africa.\" Although the Dutch and Portuguese established trading posts along the coasts of Africa as early as the late 15th century, the European race to claim significant tracts of territory in sub-Saharan Africa began in earnest only in the late 19th century. Belgium, Britain, France, and Germany all carved out competing claims, based on the discoveries of inland explorers whose expeditions Chavanne documents. Originally from Vienna, Chavanne was both a geographer and a traveler in his own right. His work was admired in Europe not only for his geographic knowledge and cartographic skill but for the ethnographic insights he drew from his own travels. Chavanne continued his work on central Africa with more extensive mapping of the entire Congo region.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:17.997Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-15",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-15"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98687117/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8631/g8631s/ct000154.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8631/g8631s/ct000154.gif#h=150&w=217",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8631:g8631s:ct000154/full/pct:12.5/0/default.jpg#h=802&w=1161",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8631:g8631s:ct000154/full/pct:25/0/default.jpg#h=1604&w=2322"
+   ],
+   "index": 1,
+   "language": [
+    "german"
+   ],
+   "location": [
+    "africa, central",
+    "africa",
+    "central africa"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-07t18:45:16.500000",
+    "2008-10-08t17:05:41",
+    "98687117"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 23.110043,
+   "shelf_id": "G8631.S12 1881 .C4 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "africa, central",
+    "maps",
+    "africa"
+   ],
+   "timestamp": "2026-04-29T16:31:21.687Z",
+   "title": "Central-Afrika nach den neuesten Forschungen bearbeitet von Dr. Joseph Chavanne",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98687117/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2009578555",
+    "http://www.loc.gov/item/2009578555/",
+    "https://search.catalog.loc.gov/instances/db8bab7d-7ec0-575d-a668-c95f35ef1a24",
+    "https://hdl.loc.gov/loc.gmd/g8321sm.g2009578555",
+    "http://www.loc.gov/resource/g8321sm.g2009578555/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "sprigade, paul",
+    "moisel, max",
+    "verlag e.s. mittler & sohn"
+   ],
+   "date": "1911",
+   "dates": [
+    "1911"
+   ],
+   "description": [
+    "Relief shown by form lines and spot heights. Published as a supplement to Mitteilungen aus den deutschen Schutzgebieten, Erg\u00e4nzungsheft no. 6, 1913. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:50.401Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2009578555/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8m/g8321m/g8321sm/g2009578555/CS000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8m/g8321m/g8321sm/g2009578555/CS000001.gif#h=150&w=114",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8m:g8321m:g8321sm:g2009578555:CS000001/full/pct:12.5/0/default.jpg#h=1078&w=821",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8m:g8321m:g8321sm:g2009578555:CS000001/full/pct:25/0/default.jpg#h=2157&w=1643"
+   ],
+   "index": 2,
+   "language": [
+    "german"
+   ],
+   "location": [
+    "africa",
+    "germany",
+    "german east africa",
+    "africa, eastern",
+    "eastern"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-02-17t16:53:54",
+    "sheet",
+    "2025-06-07t03:09:01.400000",
+    "2009578555"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 20.96336,
+   "shelf_id": "G8321.S12 svar .H3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "africa",
+    "colonies",
+    "meyer, hans",
+    "germany",
+    "maps",
+    "german east africa",
+    "africa, eastern"
+   ],
+   "timestamp": "2026-04-29T15:58:04.272Z",
+   "title": "Hans Meyer's Ostafrika-Expedition 1911",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2009578555/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2006626074",
+    "http://www.loc.gov/item/2006626074/",
+    "https://search.catalog.loc.gov/instances/bf89ed38-f5d9-5df8-90f4-aa2ac0791bc3",
+    "https://hdl.loc.gov/loc.gmd/g7620.ct001143",
+    "http://www.loc.gov/resource/g7620.ct001143/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "justus perthes (firm : gotha, germany)",
+    "berghaus, heinrich karl wilhelm"
+   ],
+   "date": "1835",
+   "dates": [
+    "1835"
+   ],
+   "description": [
+    "\"This map of Central Asia appeared in the 1839 edition of Stieler's Hand-Atlas \u00fcber alle Theile der Erde (Stieler's portable atlas of all parts of the Earth), edited by Adolf Stieler and published by the firm of Justus Perthes in Gotha, Germany. The map was compiled and drawn in 1829 by Heinrich Karl Wilhelm Berghaus (1797-1884) and updated by him in 1834. The numbered key in the lower right-hand corner of the map indicates the states of the region as they existed in 1834. They included the Persian Empire, Afghanistan (composed of six separate entities), a federation of states in Baluchistan under the rule of the sirdar (tribal head) of Kelat, and a number of khanates and emirates in Central Asia, including Khiva and Bukhara (both in present-day Uzbekistan). Berghaus divides the vast region shown on the map into two subregions, defined as \"Iran\" and \"Turan,\" the latter being a geographic designation derived from the Persian for the region of Central Asia north of Afghanistan. Scale is given in German, French, and geographical miles. Berghaus was a German geographer, cartographer, and scholar. Trained as a surveyor, he worked for a time as a geographical engineer for the general staff of the Prussian army. In 1836 he founded a geographical school in Potsdam. A friend and collaborator of the great naturalist and explorer Alexander von Humboldt (1769-1859), Berghaus was a pioneer in incorporating into maps and atlases data from meteorology and climatology, hydrography, geology, ethnography, and other scientific fields.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:36.507Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2006626074/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd7/g7620/g7620/ct001143.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd7/g7620/g7620/ct001143.gif#h=150&w=186",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001143/full/pct:12.5/0/default.jpg#h=521&w=647",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001143/full/pct:25/0/default.jpg#h=1043&w=1294"
+   ],
+   "index": 3,
+   "language": [
+    "german"
+   ],
+   "location": [
+    "afghanistan",
+    "pakistan",
+    "balochist\u0101n",
+    "balochist\u0101n (pakistan)",
+    "iran"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2006626074",
+    "2025-06-07t01:25:30.500000",
+    "2022-07-14t11:11:16"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 20.592674,
+   "shelf_id": "G7620 1835 .J8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps",
+    "afghanistan",
+    "balochist\u0101n (pakistan)",
+    "iran"
+   ],
+   "timestamp": "2026-04-29T15:51:22.453Z",
+   "title": "Iran und Turan : Persien, Afghanistan, Biludschistan, Turkestan : eine geographische Skizze",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2006626074/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2005625330",
+    "http://www.loc.gov/item/2005625330/",
+    "https://search.catalog.loc.gov/instances/a6e5dc92-1213-5cd4-a45b-98d3396c9e23",
+    "https://hdl.loc.gov/loc.gmd/g8200.ct001445",
+    "http://www.loc.gov/resource/g8200.ct001445/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "senex, john"
+   ],
+   "date": "1725",
+   "dates": [
+    "1725"
+   ],
+   "description": [
+    "\"John Senex (circa 1678-1740) was an English surveyor, engraver, bookseller, and publisher of maps and atlases. He served as geographer to Queen Anne (1665-1714), the first sovereign (from 1707 to 1714) of the United Kingdom, formed by the 1707 union of England and Scotland. Senex was elected to the Royal Society in 1728. He borrowed liberally from other mapmakers, notably the great French cartographer Guillaume de L'Isle. This early-18th century map of Africa shows how little European geographers knew at the time about the interior of the continent. The notes on the map provide information about the African kingdoms that was derived from Arab sources, slave traders, early travelers, and conversations with native peoples. Some of it is accurate, but much was speculative or incorrect. Senex's map is dedicated, in the lower right corner, to \"Sr. Isaac Newton Kt. President of the Royal Society and Master of Her Majesties Mints.\"\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:12.872Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2005625330/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8200/g8200/ct001445.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8200/g8200/ct001445.gif#h=150&w=202",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct001445/full/pct:12.5/0/default.jpg#h=1088&w=1466",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct001445/full/pct:25/0/default.jpg#h=2176&w=2933"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "africa"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2005625330",
+    "2025-06-06t22:01:58.800000",
+    "2022-07-14t11:20:55"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 18.891382,
+   "shelf_id": "G8200 1725 .S4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps",
+    "africa",
+    "early works to 1800"
+   ],
+   "timestamp": "2026-04-29T15:49:24.919Z",
+   "title": "Africa : corrected from the observations of the Royal Society at London and Paris",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2005625330/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2005625320",
+    "http://www.loc.gov/item/2005625320/",
+    "https://search.catalog.loc.gov/instances/48ac14a4-a99d-5045-87ec-c84ab0b9fe88",
+    "https://hdl.loc.gov/loc.gmd/g8200.ct001194",
+    "http://www.loc.gov/resource/g8200.ct001194/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bru\u00e9, adrien hubert"
+   ],
+   "date": "1820",
+   "dates": [
+    "1820"
+   ],
+   "description": [
+    "\"This 1820 map of Africa by Adrien Hubert Bru\u00e9 (1786-1832), one of the leading French cartographers of the day, shows the state of European geographic knowledge of Africa in the early 19th century. Unlike many sedentary mapmakers, the Parisian Bru\u00e9 had traveled widely from a young age, on long sailing voyages to Mauritius in the Indian Ocean and as a midshipman on a French naval expedition along the Australian coast. These voyages damaged Bru\u00e9's health, however, so that he returned to Paris where he began to draft maps under the guidance of one of his former commanding officers in the naval cartography bureau. This map was made shortly after the 1818-19 Senegambian expedition of French explorer Gaspard-Th\u00e9odore Mollien. It includes physical and geographical details that were learned from Mollien's travels as well as those of predecessors and contemporaries such as Mungo Park, Henry Salt, John Lewis Burckhardt, and George Francis Lyon. A decade before the French conquest of Algeria and more than a half century prior to the European \"scramble for Africa,\" Bru\u00e9's map shows how much of Saharan and sub-Saharan central Africa remained terra incognita for Europeans.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:36.507Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2005625320/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8200/g8200/ct001194.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8200/g8200/ct001194.gif#h=150&w=206",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct001194/full/pct:12.5/0/default.jpg#h=603&w=827",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct001194/full/pct:25/0/default.jpg#h=1206&w=1655"
+   ],
+   "index": 5,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "africa"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-07-14t11:20:53",
+    "sheet",
+    "2005625320",
+    "2025-06-06t21:53:13"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 18.891382,
+   "shelf_id": "G8200 1820 .B7",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps",
+    "africa"
+   ],
+   "timestamp": "2026-04-29T15:49:08.597Z",
+   "title": "Carte de l'Afrique",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2005625320/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2008629057",
+    "http://www.loc.gov/item/2008629057/",
+    "https://search.catalog.loc.gov/instances/3d1056a2-c6d6-5b7c-b81a-30151a251805",
+    "https://hdl.loc.gov/loc.gmd/g8340m.gct00141",
+    "http://www.loc.gov/resource/g8340m.gct00141/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "istituto geografico militare (italy)"
+   ],
+   "date": "1896",
+   "dates": [
+    "1896"
+   ],
+   "description": [
+    "\"Italy, a relative latecomer to the scramble by the European powers for African colonies, took control of coastal areas of present-day Eritrea in 1885. The Treaty of Wichale (Uccialli) of 1889, concluded with Emperor Menelik of Ethiopia, gave Italy sovereignty over the territory that the Italians called Eritrea, a name derived from Mare Erythraeum, the Roman designation for the Red Sea. The Italian government tasked the Florence-based Institute for Military Geography to produce detailed and precise topographical maps of the new colony. The institute published this map in 1896. The map consists of 16 sheets and covers all of present-day Eritrea, as well as part of eastern Sudan and part of northern Ethiopia. The Italian cartographic exploration of Eritrea reached its peak in 1909, by which time most of the on-the-ground topographic and geodetic activities were concluded. Various Italian government entities, including the Ministry of the Colonies and the Ministry of Foreign Affairs, continued to publish more detailed maps of Eritrea and adjacent countries throughout the early decades of the century.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:24.364Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-07",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-07"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2008629057/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8m/g8340m/g8340m/gct00141/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8m/g8340m/g8340m/gct00141/ca000001.gif#h=187&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8m:g8340m:g8340m:gct00141:ca000001/full/pct:12.5/0/default.jpg#h=1290&w=1035",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8m:g8340m:g8340m:gct00141:ca000001/full/pct:25/0/default.jpg#h=2580&w=2071"
+   ],
+   "index": 6,
+   "language": [
+    "italian"
+   ],
+   "location": [
+    "africa",
+    "ethiopia",
+    "eritrea",
+    "sudan",
+    "italy"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2008629057",
+    "2025-06-07t22:52:12.300000",
+    "2022-11-04t14:40:08"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 18.891382,
+   "shelf_id": "G8340 s250 .I8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "africa",
+    "colonies",
+    "ethiopia",
+    "eritrea",
+    "sudan",
+    "italy",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T15:57:36.471Z",
+   "title": "Carta dimostrativa della Colonia Eritrea e delle regioni adiacenti alla scala di 1:250,000",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2008629057/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-14",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-14",
+   "catalog-split-15",
+   "main-catalog-split-15",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "catalog-split-07",
+   "main-catalog-split-07",
+   "catalog-split-03",
+   "main-catalog-split-03",
+   "amed/amedsaid1831",
+   "omar-ibn-said",
+   "paprika-rbc",
+   "catalog-split-04",
+   "main-catalog-split-04",
+   "catalog-split-12",
+   "main-catalog-split-12"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 19.10811758041382,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "98687116/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/98687116/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/98687116/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796655379.2203686,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/09021043",
+    "http://www.loc.gov/item/09021043/",
+    "https://search.catalog.loc.gov/instances/2dc777d2-0384-54d6-a7c3-8ccfb985c71f",
+    "https://hdl.loc.gov/loc.gmd/g8330.ct003452",
+    "http://www.loc.gov/resource/g8330.ct003452/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thomas leiper kane collection (library of congress. hebraic section)",
+    "munzinger, werner",
+    "thomas leiper kane collection (library of congress)"
+   ],
+   "date": "1864",
+   "dates": [
+    "1864"
+   ],
+   "description": [
+    "\"Die untersuchungen ... in diesem buche ... betreffen haupts\u00e4chlich die nordgrenzen Abyssiniens.\"--p. [3] Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-27T13:53:14.362Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/09021043/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8330/g8330/ct003452.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8330/g8330/ct003452.gif#h=150&w=177",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8330:g8330:ct003452/full/pct:12.5/0/default.jpg#h=664&w=783",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8330:g8330:ct003452/full/pct:25/0/default.jpg#h=1328&w=1566"
+   ],
+   "index": 1,
+   "language": [
+    "german"
+   ],
+   "location": [
+    "africa, east",
+    "africa",
+    "ethiopia",
+    "east africa"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "09021043",
+    "6849550",
+    "2017-01-12t09:38:03",
+    "2026-06-18t01:42:10.500000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 18.130157,
+   "shelf_id": "DT374 .M8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "africa",
+    "ethiopia",
+    "description and travel",
+    "ethnology",
+    "beja language",
+    "africa, east",
+    "social life and customs"
+   ],
+   "timestamp": "2026-06-27T13:53:52.414Z",
+   "title": "Ostafrikanische studien,",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/09021043/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2018662628",
+    "http://www.loc.gov/item/2018662628/",
+    "https://hdl.loc.gov/loc.amed/amedsaid1831.dw017",
+    "http://www.loc.gov/resource/amedsaid1831.dw017/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "barth, heinrich",
+    "omar ibn said collection (library of congress)",
+    "lander, john",
+    "dwight, theodore",
+    "park, mungo",
+    "lander, richard"
+   ],
+   "date": "1860",
+   "dates": [
+    "1860"
+   ],
+   "description": [
+    "Unsigned clipping of galley proof for portion of text describing different customs, history, tribes and languages in Africa and the travel and language difficulties faced by outside travelers. Text includes bibliographical citations referencing works by Mungo Park, Heinrich Barth, and Richard and John Lander describing Africa. Text attributed to Theodore Dwight?"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2024-04-10T19:52:10.577Z",
+   "group": [
+    "amed/amedsaid1831",
+    "omar-ibn-said"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2018662628/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:amed:amedsaid1831:dw017:0001/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:amed:amedsaid1831:dw017:0001/full/pct:6.25/0/default.jpg#h=401&w=139",
+    "https://tile.loc.gov/image-services/iiif/service:amed:amedsaid1831:dw017:0001/full/pct:12.5/0/default.jpg#h=803&w=278",
+    "https://tile.loc.gov/image-services/iiif/service:amed:amedsaid1831:dw017:0001/full/pct:25/0/default.jpg#h=1607&w=557",
+    "https://tile.loc.gov/image-services/iiif/service:amed:amedsaid1831:dw017:0001/full/pct:50/0/default.jpg#h=3215&w=1114",
+    "https://tile.loc.gov/image-services/iiif/service:amed:amedsaid1831:dw017:0001/full/pct:100/0/default.jpg#h=6430&w=2229"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "africa"
+   ],
+   "mime_type": [
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2018662628",
+    "2018-11-07t10:12:34"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "manuscript/mixed material"
+   ],
+   "partof": [
+    "omar ibn said collection",
+    "african and middle eastern division",
+    "catalog"
+   ],
+   "score": 16.826311,
+   "shelf_id": "E445.N8 O43, no. 17",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "19th century",
+    "proofs (printing)",
+    "africa",
+    "united states",
+    "specimens",
+    "description and travel",
+    "history"
+   ],
+   "timestamp": "2024-04-10T19:52:55.406Z",
+   "title": "Park (p. 52) says, that Fattatenda was the capital of Bondou, when he was there",
+   "type": [
+    "manuscript"
+   ],
+   "url": "https://www.loc.gov/item/2018662628/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/07009857",
+    "http://www.loc.gov/item/07009857/",
+    "https://search.catalog.loc.gov/instances/5f1fa3e6-f4ff-5df4-9e23-8799a2fe515c",
+    "http://www.loc.gov/resource/rbc.2019gen09857/",
+    "https://hdl.loc.gov/loc.rbc/rbfr.0015"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thevet, andr\u00e9",
+    "maurice de la porte h\u00e9ritiers"
+   ],
+   "date": "1557",
+   "dates": [
+    "1557"
+   ],
+   "description": [
+    "Andr\u00e9 Thevet (1516/17-92) was a Franciscan friar who traveled widely and, through his writings, helped to establish cosmographie--as geography was called at the time--as a science in 16th-century France. After making trips to Africa and the Middle East in the 1540s, he was appointed chaplain to the expedition of Nicolas Durand de Villegagnon, which set out from Le Havre in May 1555 to establish a colony in Brazil. The expedition landed near present-day Rio de Janeiro in November of the same year. In January 1556, Thevet fell ill and left Brazil for France. The following year, he published this account of his voyage. The work was highly popular and led to his appointment as royal cosmographer. Thevet's account includes descriptions of the coast of Africa, the Canary Islands, and Madagascar, all of which he visited on the way to Brazil, as well as of Florida and Canada, which he may have visited on his return trip. His descriptions of the native peoples he encountered and their customs and beliefs, as well as of the plants and animals he saw, are written in a plain, factual style. The work is illustrated with woodcuts, many of which are highly inaccurate, but which nonetheless influenced works by later travelers such as Theodore de Bry. World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-19T09:09:55.125Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-04",
+    "catalog",
+    "main-catalog-split-04"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/07009857/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen09857:00050000/full/pct:12.5/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen09857:00050000/full/pct:12.5/0/default.jpg#h=329&w=248",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen09857:00050000/full/pct:25.0/0/default.jpg#h=659&w=497",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen09857:00050000/full/pct:50.0/0/default.jpg#h=1318&w=995",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2019gen09857:00050000/full/pct:100.0/0/default.jpg#h=2636&w=1991"
+   ],
+   "index": 3,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "africa",
+    "brazil",
+    "france",
+    "paris",
+    "america"
+   ],
+   "mime_type": [
+    "image/jpeg",
+    "application/pdf",
+    "image/jp2"
+   ],
+   "number": [
+    "07009857",
+    "2026-08-17t15:04:22.100000",
+    "http://www.loc.gov/resource/rbc0001.2019gen09857"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "rare book selections",
+    "france in america",
+    "rare book and special collections division",
+    "world digital library",
+    "catalog"
+   ],
+   "score": 14.566751,
+   "shelf_id": "E141 .T39",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "africa",
+    "french",
+    "early works to 1800",
+    "french colony",
+    "brazil",
+    "france",
+    "description and travel",
+    "early accounts to 1600",
+    "indians",
+    "paris",
+    "history",
+    "america"
+   ],
+   "timestamp": "2026-08-19T09:40:12.332Z",
+   "title": "Les singularitez de la France antarctique, autrement nomm\u00e9e Amerique : & de plusieurs terres & isles decouuertes de nostre temps",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/07009857/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02",
+    "http://www.loc.gov/resource/rbc.2025kislak81458648v01-02/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:6.25/0/default.jpg#h=301&w=220",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:12.5/0/default.jpg#h=602&w=440",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:25.0/0/default.jpg#h=1204&w=881",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:50.0/0/default.jpg#h=2408&w=1762",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:100.0/0/default.jpg#h=4817&w=3525"
+   ],
+   "index": 4,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "latin america",
+    "western hemisphere",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "81458648",
+    "2026-10-05t18:13:30.500000",
+    "http://www.loc.gov/resource/rbc0001.2025kislak81458648v01-02"
+   ],
+   "numeric_shelf_id": 1,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "discovery and exploration",
+    "southeast asian digital collection",
+    "rare book selections",
+    "geography and map division",
+    "catalog",
+    "jay i. kislak collection",
+    "rare book and special collections division"
+   ],
+   "score": 13.175827,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..1",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "spanish",
+    "western hemisphere",
+    "early works to 1800",
+    "america",
+    "early accounts to 1600",
+    "history",
+    "to 1600",
+    "maps",
+    "latin america"
+   ],
+   "timestamp": "2026-12-02T12:11:01.631Z",
+   "title": "[Kislak Collection, copy 2; volume 1-2] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04",
+    "http://www.loc.gov/resource/rbc.2025kislak81458648v03-04/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:6.25/0/default.jpg#h=301&w=225",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:12.5/0/default.jpg#h=602&w=451",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:25.0/0/default.jpg#h=1204&w=902",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:50.0/0/default.jpg#h=2408&w=1804",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:100.0/0/default.jpg#h=4817&w=3609"
+   ],
+   "index": 5,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "latin america",
+    "western hemisphere",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "http://www.loc.gov/resource/rbc0001.2025kislak81458648v03-04",
+    "2026-10-05t18:13:30.500000",
+    "81458648"
+   ],
+   "numeric_shelf_id": 2,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "discovery and exploration",
+    "southeast asian digital collection",
+    "rare book selections",
+    "geography and map division",
+    "catalog",
+    "jay i. kislak collection",
+    "rare book and special collections division"
+   ],
+   "score": 13.175827,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..2",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "spanish",
+    "western hemisphere",
+    "early works to 1800",
+    "america",
+    "early accounts to 1600",
+    "history",
+    "to 1600",
+    "maps",
+    "latin america"
+   ],
+   "timestamp": "2026-12-02T12:11:11.394Z",
+   "title": "[Kislak Collection, copy 2; volume 3-4] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08",
+    "http://www.loc.gov/resource/rbc.2026kislak81458648v07-v08/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:6.25/0/default.jpg#h=294&w=211",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:12.5/0/default.jpg#h=589&w=423",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:25.0/0/default.jpg#h=1178&w=846",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:50.0/0/default.jpg#h=2356&w=1693",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:100.0/0/default.jpg#h=4713&w=3387"
+   ],
+   "index": 6,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "latin america",
+    "western hemisphere",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "http://www.loc.gov/resource/rbc0001.2026kislak81458648v07-v08",
+    "2026-10-05t18:13:30.500000",
+    "81458648"
+   ],
+   "numeric_shelf_id": 4,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "discovery and exploration",
+    "southeast asian digital collection",
+    "rare book selections",
+    "geography and map division",
+    "catalog",
+    "jay i. kislak collection",
+    "rare book and special collections division"
+   ],
+   "score": 13.175827,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "spanish",
+    "western hemisphere",
+    "early works to 1800",
+    "america",
+    "early accounts to 1600",
+    "history",
+    "to 1600",
+    "maps",
+    "latin america"
+   ],
+   "timestamp": "2026-12-02T12:11:26.025Z",
+   "title": "[Kislak Collection, copy 2; volume 7-8] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 408,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201s:ct000153/full/pct:12.5/0/default.jpg",
+      "width": 337
+     },
+     {
+      "height": 817,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201s:ct000153/full/pct:25/0/default.jpg",
+      "width": 674
+     },
+     {
+      "height": 3268,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201s:ct000153/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 1143792,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8201/g8201s/ct000153.jp2",
+      "width": 2696
+     },
+     {
+      "height": 182,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 11175,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8201/g8201s/ct000153.gif",
+      "width": 150
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 26431772,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd8/g8201/g8201s/ct000153.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd8/g8201/g8201s/ct000153.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g8201s.ct000153/"
+  }
+ ],
+ "timestamp": 1796655398328
+}

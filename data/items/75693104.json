@@ -1,0 +1,1687 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.501797,
+   "title": "Today in History - April 18",
+   "url": "https://www.loc.gov/item/today-in-history/april-18/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Parsons, C. R. &amp; Currier & Ives. (1878) <cite>The city of San Francisco. Birds eye view from the bay looking south-west</cite>. New York, Currier & Ives; B. McQuillan, agent for the Pacific Coast, San Francisco. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/75693104/.",
+  "chicago": "Parsons, Charles R. , ?, and  Currier & Ives. <cite>The city of San Francisco. Birds eye view from the bay looking south-west</cite>. New York, Currier & Ives; B. McQuillan, agent for the Pacific Coast, San Francisco, 1878. Map. https://www.loc.gov/item/75693104/.",
+  "mla": "Parsons, Charles R. , ?, and  Currier & Ives. <cite>The city of San Francisco. Birds eye view from the bay looking south-west</cite>. New York, Currier & Ives; B. McQuillan, agent for the Pacific Coast, San Francisco, 1878. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/75693104/&gt;."
+ },
+ "item": {
+  "_version_": 1863822179066445824,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/75693104",
+   "http://www.loc.gov/item/75693104/",
+   "https://search.catalog.loc.gov/instances/13cd385e-55a2-5eb9-8d25-d1771e818903",
+   "https://hdl.loc.gov/loc.gmd/g4364s.pm000371",
+   "http://www.loc.gov/resource/g4364s.pm000371/"
+  ],
+  "call_number": [
+   "G4364.S5A3 1878 .P3"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Parsons, Charles R. (Charles Richard), 1844-1918?",
+   "Currier & Ives"
+  ],
+  "contributors": [
+   {
+    "currier & ives": "https://www.loc.gov/search/?fa=contributor:currier+%26+ives&fo=json"
+   },
+   {
+    "parsons, charles r. (charles richard)": "https://www.loc.gov/search/?fa=contributor:parsons,+charles+r.+%28charles+richard%29&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "New York, Currier & Ives; B. McQuillan, agent for the Pacific Coast, San Francisco, c1878."
+  ],
+  "date": "1878",
+  "dates": [
+   {
+    "1878": "https://www.loc.gov/search/?dates=1878/1878&fo=json"
+   }
+  ],
+  "description": [
+   "Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 37.1 Available also through the Library of Congress Web site as a raster image. AACR2"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g4364s.pm000371"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:39:33.066Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/75693104#gmd.mar",
+   "http://lccn.loc.gov/75693104#catalog-split-03"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Aerial views"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-03",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-03"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/75693104/",
+  "iiif_manifest_url": "https://www.loc.gov/item/75693104/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000371.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000371.gif#h=150&w=206",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000371/full/pct:12.5/0/default.jpg#h=1034&w=1422",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000371/full/pct:25/0/default.jpg#h=2068&w=2844"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G4364.S5A3 1878 .P3"
+   ],
+   "contributors": [
+    "Parsons, Charles R. (Charles Richard), 1844-1918?",
+    "Currier & Ives"
+   ],
+   "created_published": [
+    "New York, Currier & Ives; B. McQuillan, agent for the Pacific Coast, San Francisco, c1878."
+   ],
+   "date": "1878",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g4364s.pm000371"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Aerial views"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "San Francisco (Calif.)"
+   ],
+   "medium": [
+    "col. map 53 x 84 cm."
+   ],
+   "notes": [
+    "Indexed for points of interest.",
+    "Perspective map not drawn to scale.",
+    "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 37.1",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "AACR2"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "San Francisco (Calif.)--Maps",
+    "United States--California--San Francisco"
+   ],
+   "title": "The city of San Francisco. Birds eye view from the bay looking south-west"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "75693104",
+  "location": [
+   "united states",
+   "san francisco",
+   "california"
+  ],
+  "location_city": [
+   "san francisco"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "california"
+  ],
+  "locations": [
+   {
+    "california": "https://www.loc.gov/search/?fa=location:california&fo=json"
+   },
+   {
+    "san francisco": "https://www.loc.gov/search/?fa=location:san+francisco&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "san francisco": "https://www.loc.gov/search/?fa=location_city:san+francisco&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "california": "https://www.loc.gov/search/?fa=location_state:california&fo=json"
+   }
+  ],
+  "medium": [
+   "col. map 53 x 84 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Indexed for points of interest.",
+   "Perspective map not drawn to scale.",
+   "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 37.1",
+   "AACR2"
+  ],
+  "number": [
+   "75693104",
+   "2026-02-27t19:32:09.400000"
+  ],
+  "number_lccn": [
+   "75693104"
+  ],
+  "number_source_modified": [
+   "2026-02-27t19:32:09.400000"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/75693104/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/75693104/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/75693104/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000371.gif",
+    "url": "https://www.loc.gov/resource/g4364s.pm000371/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 16.654627,
+  "shard": "01",
+  "shelf_id": "G4364.S5A3 1878 .P3",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "california",
+   "united states",
+   "san francisco (calif.)",
+   "aerial views",
+   "maps",
+   "san francisco"
+  ],
+  "subject_headings": [
+   "San Francisco (Calif.)--Maps",
+   "United States--California--San Francisco"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "california": "https://www.loc.gov/search/?fa=subject:california&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "san francisco": "https://www.loc.gov/search/?fa=subject:san+francisco&fo=json"
+   },
+   {
+    "san francisco (calif.)": "https://www.loc.gov/search/?fa=subject:san+francisco+%28calif.%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:15:42.364Z",
+  "title": "The city of San Francisco. Birds eye view from the bay looking south-west",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/75693104/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75693103",
+    "http://www.loc.gov/item/75693103/",
+    "https://search.catalog.loc.gov/instances/fc3f51cc-46c1-5a07-a262-04430e50c827",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000370",
+    "http://www.loc.gov/resource/g4364s.pm000370/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "britton, rey & co",
+    "goddard, g. h."
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "AACR2: 100; 651/1; 710/1 Accompanied by: Key to Snow & May's view of San Francisco and surrounding country. 1 l. LC copy includes the statement \"Entered according to act of Congress 1876\", with the \"6\" apparently added by hand. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 37 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:37.178Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75693103/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000370.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000370.gif#h=150&w=223",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000370/full/pct:12.5/0/default.jpg#h=1244&w=1848",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000370/full/pct:25/0/default.jpg#h=2488&w=3696"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-02-23t19:56:44.700000",
+    "75693103"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 45.476524,
+   "shelf_id": "G4364.S5A3 1876 .G6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "san francisco (calif.)",
+    "aerial views",
+    "maps",
+    "san francisco"
+   ],
+   "timestamp": "2026-04-29T16:15:42.364Z",
+   "title": "Birdseye view of San Francisco and surrounding country",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75693103/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75693101",
+    "http://www.loc.gov/item/75693101/",
+    "https://search.catalog.loc.gov/instances/96b25c76-bcd5-5d3d-b131-5804673d0515",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000350",
+    "http://www.loc.gov/resource/g4364s.pm000350/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "snow & may",
+    "goddard, g. h.",
+    "britton & rey"
+   ],
+   "date": "1868",
+   "dates": [
+    "1868"
+   ],
+   "description": [
+    "Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 35 Available also through the Library of Congress Web site as a raster image. AACR2: 100; 651/1; 710/1"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-07-25T14:51:59.690Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75693101/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000350.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000350.gif#h=150&w=237",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000350/full/pct:12.5/0/default.jpg#h=1022&w=1614",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000350/full/pct:25/0/default.jpg#h=2044&w=3228"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-07-21t18:59:18.200000",
+    "75693101"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 42.643322,
+   "shelf_id": "G4364.S5A3 1868 .G6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "san francisco (calif.)",
+    "aerial views",
+    "san francisco"
+   ],
+   "timestamp": "2026-07-25T14:53:42.168Z",
+   "title": "[Bird's eye view of San Francisco]",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75693101/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75693102",
+    "http://www.loc.gov/item/75693102/",
+    "https://search.catalog.loc.gov/instances/eb1bdeb5-8a84-520e-b511-31e90247cbc3",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000360",
+    "http://www.loc.gov/resource/g4364s.pm000360/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "wyneken, leopold ernest",
+    "mendenhall, j.",
+    "marriott, frederick",
+    "britton, rey & co",
+    "townsend, louis r."
+   ],
+   "date": "1875",
+   "dates": [
+    "1875"
+   ],
+   "description": [
+    "At head of title: San Francisco newsletter, California Advertiser. Bird's-eye-view. Oriented with north toward the lower right. Includes index to points of interest and insets \"Town of Burlingame\" and \"Bay of San Francisco.\" Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 36 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1; 710/4"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-07-25T14:52:09.813Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75693102/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000360.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000360.gif#h=150&w=223",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000360/full/pct:12.5/0/default.jpg#h=810&w=1206",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000360/full/pct:25/0/default.jpg#h=1620&w=2412"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75693102",
+    "2026-07-23t12:52:12.400000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 42.643322,
+   "shelf_id": "G4364.S5A3 1875 .M3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "san francisco (calif.)",
+    "aerial views",
+    "san francisco"
+   ],
+   "timestamp": "2026-07-25T14:53:42.168Z",
+   "title": "Graphic chart of the city and county of San Francisco",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75693102/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/74693207",
+    "http://www.loc.gov/item/74693207/",
+    "https://search.catalog.loc.gov/instances/c6cc02a9-6f18-54eb-88a4-3267b0bb20d8",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000332",
+    "http://www.loc.gov/resource/g4364s.pm000332/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bosqui eng. & print. co"
+   ],
+   "description": [
+    "\"Designed & copied from views taken at the time.\" Indexed for points of interest. Includes signatures of J. D. Stevenson, Genl. M. G. Vallejo, George Hyde, and Capt. W. F. Swasey. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 33.2 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-09-12T14:02:02.363Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/74693207/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000332.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000332.gif#h=150&w=201",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000332/full/pct:12.5/0/default.jpg#h=788&w=1058",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000332/full/pct:25/0/default.jpg#h=1576&w=2116"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-09-01t15:42:49.700000",
+    "74693207"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 42.643322,
+   "shelf_id": "G4364.S5A35 1847 .B6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "san francisco (calif.)",
+    "aerial views",
+    "san francisco"
+   ],
+   "timestamp": "2026-09-12T14:03:19.596Z",
+   "title": "View of San Francisco, formerly Yerba Buena, in 1846-7 before the discovery of gold",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/74693207/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75694750",
+    "http://www.loc.gov/item/75694750/",
+    "https://search.catalog.loc.gov/instances/7088531b-62e1-5a46-b007-449285dfe7cc",
+    "https://hdl.loc.gov/loc.gmd/g3804n.pm005410",
+    "http://www.loc.gov/resource/g3804n.pm005410/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons, charles r. (charles richard)"
+   ],
+   "date": "1879",
+   "dates": [
+    "1879"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 541 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-09-12T14:00:51.693Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75694750/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005410.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd380/g3804/g3804n/pm005410.gif#h=150&w=208",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005410/full/pct:12.5/0/default.jpg#h=1049&w=1456",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005410/full/pct:25/0/default.jpg#h=2099&w=2912"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "new york (state)",
+    "united states",
+    "brooklyn",
+    "new york",
+    "brooklyn (new york)"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-08-31t18:08:36.300000",
+    "75694750"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "transportation and communication",
+    "cities and towns",
+    "geography and map division",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 38.56605,
+   "shelf_id": "G3804.N4:3B8A3 1879 .P3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "new york (state)",
+    "united states",
+    "brooklyn (new york, n.y.)",
+    "aerial views",
+    "brooklyn (new york)"
+   ],
+   "timestamp": "2026-09-12T14:03:32.593Z",
+   "title": "The city of Brooklyn",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75694750/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/76695582",
+    "http://www.loc.gov/item/76695582/",
+    "https://search.catalog.loc.gov/instances/4aa28eb5-5afd-59ba-ac65-c8f5d9ab2fb9",
+    "https://hdl.loc.gov/loc.gmd/g4364s.ct000187",
+    "http://www.loc.gov/resource/g4364s.ct000187/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "michelin, francis",
+    "eddy, william m.",
+    "zakreski, alexander"
+   ],
+   "date": "1849",
+   "dates": [
+    "1849"
+   ],
+   "description": [
+    "Hand colored. Relief shown by hachures. Cadastral map. \"Entered according to Act of Congress in the year 1849 by Henry Reed.\" Scale 1:6,600; 550 English ft. to the in. Available also through the Library of Congress Web site as a raster image. LC copy annotated in black ink: 337. Deposited in the clerk's office So. Dist. N.Y., Feby 12. l850. Vault AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:40.720Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/76695582/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/ct000187.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/ct000187.gif#h=189&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:ct000187/full/pct:12.5/0/default.jpg#h=948&w=751",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:ct000187/full/pct:25/0/default.jpg#h=1896&w=1502"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2013-05-01t10:46:54",
+    "2025-06-07t18:31:43.300000",
+    "76695582"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 32.945076,
+   "shelf_id": "G4364.S5 1849 .E3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "san francisco (calif.)",
+    "maps",
+    "san francisco"
+   ],
+   "timestamp": "2026-04-29T16:17:55.318Z",
+   "title": "Official map of San Francisco",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/76695582/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-03",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-03",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "pga",
+   "popular-graphic-arts",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-15",
+   "main-catalog-split-15",
+   "catalog-split-09",
+   "main-catalog-split-09"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 24.32543635368347,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "75693104/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/75693104/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/75693104/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796655009.8671584,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/93500718",
+    "http://www.loc.gov/item/93500718/",
+    "https://search.catalog.loc.gov/instances/9c1d488d-1016-5c11-8c87-9569f015b6a7",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.08305",
+    "http://www.loc.gov/resource/ppmsca.08305/",
+    "https://hdl.loc.gov/loc.pnp/cph.3g02101",
+    "http://www.loc.gov/resource/cph.3g02101/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a36022",
+    "http://www.loc.gov/resource/cph.3a36022/",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000343",
+    "http://www.loc.gov/resource/g4364s.pm000343/",
+    "https://www.loc.gov/pictures/item/93500718/",
+    "http://www.loc.gov/pictures/item/93500718/",
+    "https://www.loc.gov/pictures/collection/pga/item/93500718/",
+    "http://www.loc.gov/pictures/collection/pga/item/93500718/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "gifford, charles b."
+   ],
+   "date": "1864",
+   "dates": [
+    "1864"
+   ],
+   "description": [
+    "Bird's-eye view of San Francisco, California from above the bay looking west."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:06.313Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-01",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/93500718/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000343.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000343.gif#h=150&w=214",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000343/full/pct:12.5/0/default.jpg#h=1107&w=1581",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000343/full/pct:25/0/default.jpg#h=2214&w=3163"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "http://www.loc.gov/item/11613159",
+    "2025-06-06t17:46:04",
+    "93500718",
+    "online resource",
+    "http://www.loc.gov/item/93500718",
+    "2013-06-15t11:22:46"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "geography and map division",
+    "prints and photographs division",
+    "popular graphic arts",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 36.17373,
+   "shelf_id": "PGA - Gifford--San Francisco bird's-eye view",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "color",
+    "waterfronts",
+    "california",
+    "san francisco",
+    "united states",
+    "lithographs",
+    "bird's-eye view prints",
+    "cityscape prints",
+    "san francisco (calif.)"
+   ],
+   "timestamp": "2026-04-29T16:28:04.386Z",
+   "title": "San Francisco. Bird's-eye view",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/93500718/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/96505328",
+    "http://www.loc.gov/item/96505328/",
+    "https://search.catalog.loc.gov/instances/e31b9ed6-0a58-5e8f-bb42-633f0611e44e",
+    "https://hdl.loc.gov/loc.pnp/pga.01018",
+    "http://www.loc.gov/resource/pga.01018/",
+    "https://hdl.loc.gov/loc.pnp/cph.3g04948",
+    "http://www.loc.gov/resource/cph.3g04948/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b36886",
+    "http://www.loc.gov/resource/cph.3b36886/",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000331",
+    "http://www.loc.gov/resource/g4364s.pm000331/",
+    "https://www.loc.gov/pictures/item/96505328/",
+    "http://www.loc.gov/pictures/item/96505328/",
+    "https://www.loc.gov/pictures/collection/pga/item/96505328/",
+    "http://www.loc.gov/pictures/collection/pga/item/96505328/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "deroy, isador laurent"
+   ],
+   "date": "1860",
+   "dates": [
+    "1860"
+   ],
+   "description": [
+    "View of San Francisco, with people on hill in foreground."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:42.645Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-06",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/96505328/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000331.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000331.gif#h=150&w=173",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000331/full/pct:12.5/0/default.jpg#h=656&w=755",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000331/full/pct:25/0/default.jpg#h=1313&w=1511"
+   ],
+   "index": 2,
+   "language": [
+    "french",
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "http://www.loc.gov/item/96505328",
+    "2025-06-06t17:51:33.300000",
+    "online resource",
+    "http://www.loc.gov/item/11670684",
+    "96505328",
+    "2009-10-23t12:02:21"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "geography and map division",
+    "prints and photographs division",
+    "popular graphic arts",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 36.17373,
+   "shelf_id": "PGA - Deroy--Ports de mer d'Amerique",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "lithographs",
+    "san francisco (calif.)",
+    "cityscape prints",
+    "hand-colored",
+    "san francisco"
+   ],
+   "timestamp": "2026-04-29T16:29:28.248Z",
+   "title": "Vue de San-Francisco Vista de San-Francisco",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/96505328/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/96505333",
+    "http://www.loc.gov/item/96505333/",
+    "https://search.catalog.loc.gov/instances/8f77fb8e-9a0b-551a-a955-533075d9ed16",
+    "https://hdl.loc.gov/loc.pnp/cph.3b36887",
+    "http://www.loc.gov/resource/cph.3b36887/",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000342",
+    "http://www.loc.gov/resource/g4364s.pm000342/",
+    "https://www.loc.gov/pictures/item/96505333/",
+    "http://www.loc.gov/pictures/item/96505333/",
+    "https://www.loc.gov/pictures/collection/pga/item/96505333/",
+    "http://www.loc.gov/pictures/collection/pga/item/96505333/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "gifford, charles b."
+   ],
+   "date": "1862",
+   "dates": [
+    "1862"
+   ],
+   "description": [
+    "Panoramic view, in five sections, of San Francisco, California looking from Russian Hill; prominent features numbered with key below image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:51.841Z",
+   "group": [
+    "gmd.mar",
+    "pga",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "popular-graphic-arts",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/96505333/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000342.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000342.gif#h=150&w=1053",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000342/full/pct:12.5/0/default.jpg#h=575&w=4039",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000342/full/pct:25/0/default.jpg#h=1151&w=8079"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "96505333",
+    "sheet",
+    "http://www.loc.gov/item/96505333",
+    "2013-06-15t11:14:42",
+    "2025-06-06t17:51:33.500000",
+    "http://www.loc.gov/item/11670688"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "geography and map division",
+    "prints and photographs division",
+    "popular graphic arts",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 36.17373,
+   "shelf_id": "PGA - Gifford--San Francisco, 1862...",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "lithographs",
+    "san francisco (calif.)",
+    "cityscape prints",
+    "panoramic views",
+    "san francisco"
+   ],
+   "timestamp": "2026-04-29T16:29:28.248Z",
+   "title": "San Francisco, 1862, from Russian Hill",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/96505333/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98508581",
+    "http://www.loc.gov/item/98508581/",
+    "https://search.catalog.loc.gov/instances/b0971432-df3f-55de-9b2b-d28bb684f43a",
+    "https://hdl.loc.gov/loc.pnp/pga.03255",
+    "http://www.loc.gov/resource/pga.03255/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b49616",
+    "http://www.loc.gov/resource/cph.3b49616/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a45791",
+    "http://www.loc.gov/resource/cph.3a45791/",
+    "https://hdl.loc.gov/loc.gmd/g4364s.pm000341",
+    "http://www.loc.gov/resource/g4364s.pm000341/",
+    "https://www.loc.gov/pictures/item/98508581/",
+    "http://www.loc.gov/pictures/item/98508581/",
+    "https://www.loc.gov/pictures/collection/pga/item/98508581/",
+    "http://www.loc.gov/pictures/collection/pga/item/98508581/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "sarony & major",
+    "casilear, george w.",
+    "bainbridge, henry"
+   ],
+   "date": "1851",
+   "dates": [
+    "1851"
+   ],
+   "description": [
+    "Bird's-eye view of San Francisco, California, looking southeast across the Bay, with Yerba Buena Island on the far left; also showing camps and travelers in the foreground. Includes key to numbered locations."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:05.022Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-12",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98508581/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000341.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000341.gif#h=150&w=208",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000341/full/pct:12.5/0/default.jpg#h=980&w=1360",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000341/full/pct:25/0/default.jpg#h=1961&w=2720"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-06t17:55:54.600000",
+    "http://www.loc.gov/item/98508581",
+    "2015-06-15t09:03:32",
+    "online resource",
+    "http://www.loc.gov/item/11715682",
+    "98508581"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "geography and map division",
+    "prints and photographs division",
+    "popular graphic arts",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 36.17373,
+   "shelf_id": "PGA - Sarony & Major--View of San Francisco ...",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "color",
+    "camping",
+    "california",
+    "united states",
+    "lithographs",
+    "san francisco (calif.)",
+    "bird's-eye view prints",
+    "cityscape prints",
+    "san francisco"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "View of San Francisco, Taken from the Western Hill at the foot of Telegraph Hill, looking toward Ringon Point and Mission Valley",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98508581/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/90715988/",
+    "http://www.loc.gov/item/90715988/",
+    "http://www.loc.gov/pictures/item/90715988/",
+    "https://www.loc.gov/pictures/collection/pga/item/90715988/",
+    "http://www.loc.gov/pictures/collection/pga/item/90715988/",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.08933",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.08933",
+    "https://hdl.loc.gov/loc.pnp/cph.3g07086",
+    "https://hdl.loc.gov/loc.pnp/cph.3g07086",
+    "https://hdl.loc.gov/loc.pnp/cph.3b52707",
+    "https://hdl.loc.gov/loc.pnp/cph.3b52707",
+    "https://hdl.loc.gov/loc.pnp/cph.3a24730",
+    "https://hdl.loc.gov/loc.pnp/cph.3a24730",
+    "http://www.loc.gov/resource/ppmsca.08933/",
+    "http://www.loc.gov/resource/cph.3g07086/",
+    "http://www.loc.gov/resource/cph.3b52707/",
+    "http://www.loc.gov/resource/cph.3a24730/",
+    "http://lccn.loc.gov/90715988"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons, charles r. (charles richard)"
+   ],
+   "date": "1878",
+   "dates": [
+    "1878"
+   ],
+   "description": [
+    "1 print : lithograph, color ; 53 x 84 cm. (sheet) | Panoramic view of San Francisco, California, with the San Francisco Bay in the foreground and the Pacific Ocean in the background."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-07-05T12:36:21.098Z",
+   "group": [
+    "pga",
+    "catalog-split-15",
+    "catalog",
+    "popular-graphic-arts",
+    "main-catalog-split-15"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90715988/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08900/08933_150px.jpg#h=108&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08900/08933t.gif#h=108&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08900/08933r.jpg#h=460&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/ppmsca/08900/08933v.jpg#h=736&w=1024"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "san francisco",
+    "california"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/90715988",
+    "http://www.loc.gov/item/11540402",
+    "90715988",
+    "2025-06-12t14:41:56"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog"
+   ],
+   "score": 35.942608,
+   "shelf_id": "PGA - Currier & Ives--City of San Francisco ... (E size) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "color",
+    "waterfronts",
+    "california",
+    "san francisco",
+    "united states",
+    "lithographs",
+    "bird's-eye view prints",
+    "cityscape prints",
+    "san francisco (calif.)"
+   ],
+   "timestamp": "2025-12-16T01:17:27.722Z",
+   "title": "The City of San Francisco. Birds eye view from the bay looking south-west /",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90715988/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/90716011",
+    "http://www.loc.gov/item/90716011/",
+    "https://search.catalog.loc.gov/instances/a74d336d-d3dc-563b-b4d1-c0c2d7a0fd77",
+    "https://hdl.loc.gov/loc.pnp/pga.00668",
+    "http://www.loc.gov/resource/pga.00668/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b52982",
+    "http://www.loc.gov/resource/cph.3b52982/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a07918",
+    "http://www.loc.gov/resource/cph.3a07918/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b51240",
+    "http://www.loc.gov/resource/cph.3b51240/",
+    "https://hdl.loc.gov/loc.gmd/g3851a.pm001071",
+    "http://www.loc.gov/resource/g3851a.pm001071/",
+    "https://www.loc.gov/pictures/item/90716011/",
+    "http://www.loc.gov/pictures/item/90716011/",
+    "https://www.loc.gov/pictures/collection/pga/item/90716011/",
+    "http://www.loc.gov/pictures/collection/pga/item/90716011/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons, charles r. (charles richard)"
+   ],
+   "date": "1880",
+   "dates": [
+    "1880"
+   ],
+   "description": [
+    "Bird's-eye view of Washington, D.C. from above the Potomac River, looking north; prominent features listed below image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:36.285Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-09",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90716011/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001071.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001071.gif#h=150&w=213",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001071/full/pct:12.5/0/default.jpg#h=1020&w=1449",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001071/full/pct:25/0/default.jpg#h=2041&w=2898"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington",
+    "united states",
+    "washington d.c.",
+    "district of columbia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "2014-06-16t06:57:36",
+    "2025-06-06t17:39:07.300000",
+    "http://www.loc.gov/item/11540425",
+    "90716011",
+    "online resource",
+    "http://www.loc.gov/item/90716011"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "geography and map division",
+    "prints and photographs division",
+    "popular graphic arts",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 32.09646,
+   "shelf_id": "PGA - Currier & Ives--City of Washington ...",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "color",
+    "washington",
+    "united states",
+    "washington (d.c.)",
+    "lithographs",
+    "district of columbia",
+    "bird's-eye view prints",
+    "cityscape prints",
+    "united states capitol (washington, d.c.)"
+   ],
+   "timestamp": "2026-04-29T16:26:41.052Z",
+   "title": "The City of Washington birds-eye view from the Potomac-looking north",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90716011/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1034,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000371/full/pct:12.5/0/default.jpg",
+      "width": 1422
+     },
+     {
+      "height": 2068,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000371/full/pct:25/0/default.jpg",
+      "width": 2844
+     },
+     {
+      "height": 8272,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000371/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 23592051,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000371.jp2",
+      "width": 11376
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 8390,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000371.gif",
+      "width": 206
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 282307004,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd436/g4364/g4364s/pm000371.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4364/g4364s/pm000371.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g4364s.pm000371/"
+  }
+ ],
+ "timestamp": 1796655034193
+}

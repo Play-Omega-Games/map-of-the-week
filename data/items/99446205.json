@@ -1,0 +1,1639 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 7.036277,
+   "title": "African Americans and the Gold Rush",
+   "url": "https://blogs.loc.gov/inside_adams/2021/02/african-americans-gold-rush/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Wyld, J. (1849) <cite>Map of the gold regions of California</cite>. [S.l] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/99446205/.",
+  "chicago": "Wyld, James. <cite>Map of the gold regions of California</cite>. [S.l, 1849] Map. https://www.loc.gov/item/99446205/.",
+  "mla": "Wyld, James. <cite>Map of the gold regions of California</cite>. [S.l, 1849] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/99446205/&gt;."
+ },
+ "item": {
+  "_version_": 1863823293252894720,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/99446205",
+   "http://www.loc.gov/item/99446205/",
+   "https://search.catalog.loc.gov/instances/0b399705-402d-5812-8d96-3cdac3b6984f",
+   "https://hdl.loc.gov/loc.gmd/g4361h.mf000059",
+   "http://www.loc.gov/resource/g4361h.mf000059/"
+  ],
+  "call_number": [
+   "G4361.H2 1849 .W9 TIL"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Wyld, James, 1812-1887"
+  ],
+  "contributors": [
+   {
+    "wyld, james": "https://www.loc.gov/search/?fa=contributor:wyld,+james&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[S.l.], 1849."
+  ],
+  "date": "1849",
+  "dates": [
+   {
+    "1849": "https://www.loc.gov/search/?dates=1849/1849&fo=json"
+   }
+  ],
+  "description": [
+   "\"The California Gold Rush of 1849 was a major event that sparked interest around the world and spurred the long-term rise and development of San Francisco and the surrounding region. Previously a Spanish and Mexican outpost, California witnessed a huge influx of prospectors and settlers after the gold strikes at Sutter's Mill in early 1848. This map shows the entire area of California, including the Baja (present-day Mexico), and highlights in bright yellow the gold-producing regions along several rivers. The map also lists the names of various mountains, bays, peninsulas, rivers, and communities across the region. Even after the Gold Rush of 1849 had ended, California proved to be an enduring magnet for new immigrants to the American West, as Europeans and other migrants came to seek their fortune in the state. The map was produced by the famous British mapmaker James Wyld the younger (1812-87). After studying at the Royal Military Academy at Woolwich, Wyld joined his father's mapmaking and publishing firm, which he eventually inherited. Wyld published numerous maps, many of which were intended to satisfy public interest in current events, such as the First Anglo-Afghan War, the California Gold Rush, and the Crimean War. Wyld's maps were of high quality, and he was appointed geographer to Queen Victoria and Prince Albert. He was also a fellow of the Royal Geographical Society.\" World Digital Library."
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g4361h.mf000059"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:39:16.585Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/99446205#gmd.mar",
+   "http://lccn.loc.gov/99446205#catalog-split-07"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-07",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-07"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/99446205/",
+  "iiif_manifest_url": "https://www.loc.gov/item/99446205/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000059.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000059.gif#h=184&w=150",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000059/full/pct:12.5/0/default.jpg#h=785&w=640",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000059/full/pct:25/0/default.jpg#h=1570&w=1281"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G4361.H2 1849 .W9 TIL"
+   ],
+   "contributors": [
+    "Wyld, James, 1812-1887"
+   ],
+   "created_published": [
+    "[S.l.], 1849."
+   ],
+   "date": "1849",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g4361h.mf000059"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Maps"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "California"
+   ],
+   "medium": [
+    "1 map : hand col. ; 49 x 42 cm."
+   ],
+   "notes": [
+    "Pamphlet titled \"Notes, to accompany Mr. Wyld's map...\"",
+    "Available also through the Library of Congress web site as a raster image.",
+    "2 copies, second copy is a negative photostat, film negative in negatives file."
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+   ],
+   "subjects": [
+    "Gold mines and mining--California--Maps",
+    "United States--California"
+   ],
+   "summary": [
+    "\"The California Gold Rush of 1849 was a major event that sparked interest around the world and spurred the long-term rise and development of San Francisco and the surrounding region. Previously a Spanish and Mexican outpost, California witnessed a huge influx of prospectors and settlers after the gold strikes at Sutter's Mill in early 1848. This map shows the entire area of California, including the Baja (present-day Mexico), and highlights in bright yellow the gold-producing regions along several rivers. The map also lists the names of various mountains, bays, peninsulas, rivers, and communities across the region. Even after the Gold Rush of 1849 had ended, California proved to be an enduring magnet for new immigrants to the American West, as Europeans and other migrants came to seek their fortune in the state. The map was produced by the famous British mapmaker James Wyld the younger (1812-87). After studying at the Royal Military Academy at Woolwich, Wyld joined his father's mapmaking and publishing firm, which he eventually inherited. Wyld published numerous maps, many of which were intended to satisfy public interest in current events, such as the First Anglo-Afghan War, the California Gold Rush, and the Crimean War. Wyld's maps were of high quality, and he was appointed geographer to Queen Victoria and Prince Albert. He was also a fellow of the Royal Geographical Society.\" World Digital Library."
+   ],
+   "title": "Map of the gold regions of California"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "99446205",
+  "location": [
+   "california",
+   "united states"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "california"
+  ],
+  "locations": [
+   {
+    "california": "https://www.loc.gov/search/?fa=location:california&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "california": "https://www.loc.gov/search/?fa=location_state:california&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map : hand col. ; 49 x 42 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Pamphlet titled \"Notes, to accompany Mr. Wyld's map...\"",
+   "2 copies, second copy is a negative photostat, film negative in negatives file."
+  ],
+  "number": [
+   "2022-07-14t10:59:01",
+   "99446205",
+   "2025-06-07t18:45:51.900000",
+   "sheet"
+  ],
+  "number_carrier_type": [
+   "sheet"
+  ],
+  "number_lccn": [
+   "99446205"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:45:51.900000",
+   "2022-07-14t10:59:01"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/99446205/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/99446205/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/99446205/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 2936,
+    "title": "cultural landscapes",
+    "url": "https://www.loc.gov/search/?fa=partof:cultural+landscapes&fo=json"
+   },
+   {
+    "count": 19671,
+    "title": "meeting of frontiers",
+    "url": "https://www.loc.gov/collections/meeting-of-frontiers/?fo=json"
+   },
+   {
+    "count": 20945,
+    "title": "world digital library",
+    "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000059.gif",
+    "url": "https://www.loc.gov/resource/g4361h.mf000059/"
+   }
+  ],
+  "rights": [
+   "<p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>"
+  ],
+  "score": 17.157413,
+  "shard": "01",
+  "shelf_id": "G4361.H2 1849 .W9 TIL",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "california",
+   "gold mines and mining",
+   "united states",
+   "maps"
+  ],
+  "subject_headings": [
+   "Gold mines and mining--California--Maps",
+   "United States--California"
+  ],
+  "subjects": [
+   {
+    "california": "https://www.loc.gov/search/?fa=subject:california&fo=json"
+   },
+   {
+    "gold mines and mining": "https://www.loc.gov/search/?fa=subject:gold+mines+and+mining&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "summary": [
+   "\"The California Gold Rush of 1849 was a major event that sparked interest around the world and spurred the long-term rise and development of San Francisco and the surrounding region. Previously a Spanish and Mexican outpost, California witnessed a huge influx of prospectors and settlers after the gold strikes at Sutter's Mill in early 1848. This map shows the entire area of California, including the Baja (present-day Mexico), and highlights in bright yellow the gold-producing regions along several rivers. The map also lists the names of various mountains, bays, peninsulas, rivers, and communities across the region. Even after the Gold Rush of 1849 had ended, California proved to be an enduring magnet for new immigrants to the American West, as Europeans and other migrants came to seek their fortune in the state. The map was produced by the famous British mapmaker James Wyld the younger (1812-87). After studying at the Royal Military Academy at Woolwich, Wyld joined his father's mapmaking and publishing firm, which he eventually inherited. Wyld published numerous maps, many of which were intended to satisfy public interest in current events, such as the First Anglo-Afghan War, the California Gold Rush, and the Crimean War. Wyld's maps were of high quality, and he was appointed geographer to Queen Victoria and Prince Albert. He was also a fellow of the Royal Geographical Society.\" World Digital Library."
+  ],
+  "timestamp": "2026-04-29T16:33:24.970Z",
+  "title": "Map of the gold regions of California",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/99446205/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99446189",
+    "http://www.loc.gov/item/99446189/",
+    "https://search.catalog.loc.gov/instances/f0b13d56-4865-5381-ae2d-f72e06e42c26",
+    "https://hdl.loc.gov/loc.gmd/g4361h.mf000060",
+    "http://www.loc.gov/resource/g4361h.mf000060/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "jackson, wm. a. (william a.)",
+    "lambert & lane's lith"
+   ],
+   "date": "1850",
+   "dates": [
+    "1850"
+   ],
+   "description": [
+    "\"The California gold rush of 1849 began with the strikes at Sutter's Mill on the American River near Sacramento. This map produced in 1850 shows the location of the main gold workings in the mining district. The map indicates towns, ranches, Indian villages, old Spanish missions, as well as rivers, roads, the topography of the mountains, geological formations (particularly as they relate to gold), and inlets and bays along the Pacific coast. It focuses on the parts of California east of San Francisco Bay, especially along the rivers in the foothills of the Sierra Nevada Mountains where most of the gold was found. The two main rivers of the region, the Sacramento and the San Joaquin, are shown, along with their main tributaries, which include the American, Calaveras, Tuolumne (marked Touleme on the map), Mariposa, and Mercedes Rivers and many lesser streams. The map is by William A. Jackson, an engineer who was active in mining in the earliest period of the gold rush and who was familiar with the many claims being worked by \"49ers.\" Jackson produced other mining maps of the region, including some in brilliant color schemes. He is considered to have been among the best cartographic recorders of the earliest mining activities in the California gold rush. No scale is shown on this map.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:32.029Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/99446189/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000060.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000060.gif#h=176&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000060/full/pct:12.5/0/default.jpg#h=757&w=645",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000060/full/pct:25/0/default.jpg#h=1515&w=1290"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "california",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-07-14t10:58:59",
+    "99446189",
+    "2025-06-07t18:45:51.800000",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "world digital library",
+    "cultural landscapes",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 27.737339,
+   "shelf_id": "G4361.H2 1850 .J3 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "gold mines and mining",
+    "united states",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:33:24.970Z",
+   "title": "Map of the mining district of California",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99446189/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99446206",
+    "http://www.loc.gov/item/99446206/",
+    "https://search.catalog.loc.gov/instances/54536aa6-066f-591f-8883-fb2bec557117",
+    "https://hdl.loc.gov/loc.gmd/g4361h.mf000057",
+    "http://www.loc.gov/resource/g4361h.mf000057/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ord, edward otho cresap"
+   ],
+   "date": "1848",
+   "dates": [
+    "1848"
+   ],
+   "description": [
+    "\"Published in July 1848 after the first gold strikes at Sutter's Mill on the American River in northern California, this map shows the location of key gold and quicksilver (mercury, in the form of cinnabar) deposits in the territory of California. Soon after the find, prospectors began streaming into California in enormous numbers, and demand was high for geographic knowledge of the region, especially as it related to previous strikes. The map displays the basic topography of California by showing mountains, rivers, bays, and mountain passes, but its main purpose is to highlight the latest information on mineral deposits and the exact locations where gold and quicksilver had been discovered. As was often the case with mineral discoveries in the United States and elsewhere, most of the riches went to the earliest arrivals, and such maps proved of limited value to later prospectors, who in most cases were unable to secure the best mining claims. Selling mining equipment and supplies, including local guidebooks and maps, to prospectors was often more profitable than prospecting and mining itself in this period. The cartographer was Edward Otho Cresap Ord (1818-83), a Union general in the American Civil War, and the map was printed by Peter S. Duval (circa 1805-86), a leading Philadelphia lithographer.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:22.369Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-08",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-08"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/99446206/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000057.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000057.gif#h=208&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000057/full/pct:12.5/0/default.jpg#h=817&w=588",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000057/full/pct:25/0/default.jpg#h=1634&w=1177"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "california",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "99446206",
+    "2022-07-14t10:59:05",
+    "2025-06-07t18:45:52",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "world digital library",
+    "cultural landscapes",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 22.645573,
+   "shelf_id": "G4361.H1 1848 .O7 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "mines and mineral resources",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:33:24.970Z",
+   "title": "Topographical sketch of the gold & quicksilver district of California",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99446206/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99446213",
+    "http://www.loc.gov/item/99446213/",
+    "https://search.catalog.loc.gov/instances/71cf653b-a3ba-5af8-bf2f-0a13c04fe530",
+    "https://hdl.loc.gov/loc.gmd/g4362c.mf000073",
+    "http://www.loc.gov/resource/g4362c.mf000073/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "mu\u00f1oz, bernabe"
+   ],
+   "date": "1787",
+   "dates": [
+    "1787"
+   ],
+   "description": [
+    "\"This pen-and-ink and watercolor Spanish map of 1787 rather sketchily covers the coast of what are now Oregon, Washington, British Columbia, and southeastern Alaska from the 44th to the 61st parallels. It includes coastline, coastal features, islands, navigational hazards, and pictorial representation of selected coastal mountains. The map was prepared by Bernab\u00e9 Mu\u00f1oz under the direction of Pedro Rivelles of the Real Escuela de Navegaci\u00f3n, Cadiz, Spain. The Real Escuela de Navegaci\u00f3n was a mapping agency that operated within and performed services for the Spanish Royal Navy. Exactly when the agency was established and the tasks it performed are not fully understood by historians. It is probable that it was established in the mid-18th century to ensure the accuracy and consistency of maps produced for naval and commercial shipping and to house the growing body of maps and charts related to Spain's empire.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:51.217Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/99446213/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4362/g4362c/mf000073.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4362/g4362c/mf000073.gif#h=150&w=151",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4362:g4362c:mf000073/full/pct:12.5/0/default.jpg#h=677&w=681",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4362:g4362c:mf000073/full/pct:25/0/default.jpg#h=1354&w=1363"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "california",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2022-07-14t10:58:56",
+    "2025-06-07t18:45:51.900000",
+    "99446213"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "general maps",
+    "world digital library",
+    "parallel histories: spain, the united states, and the american frontier",
+    "cultural landscapes",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 22.645573,
+   "shelf_id": "G4362.C6 1787 .M8 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "early works to 1800",
+    "coasts",
+    "california",
+    "maps",
+    "united states"
+   ],
+   "timestamp": "2026-04-29T16:33:24.970Z",
+   "title": "Carta que contiene parte de la costa de la California",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99446213/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99446216",
+    "http://www.loc.gov/item/99446216/",
+    "https://search.catalog.loc.gov/instances/a0e9927f-973f-5162-a34b-0f4d17834349",
+    "https://hdl.loc.gov/loc.gmd/g4360.mf000063",
+    "http://www.loc.gov/resource/g4360.mf000063/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "dickman-jones co.lith",
+    "johnstone, e. mcd"
+   ],
+   "date": "1888",
+   "dates": [
+    "1888"
+   ],
+   "description": [
+    "\"The Unique Map of California was issued in 1888 by the Southern Pacific Railroad Company and the California State Board of Trade as part of a campaign to promote the economic, cultural, and natural advantages of California as a place in which to live and invest. The map covers the entire state, with insets showing temperature, soil, land area, and scenic images. Annual rainfall in inches is indicated by circled numbers across the map. An inset at the top shows a cross-section of the Sierra Nevada Mountains and the elevation in feet of some of the famous peaks (the heights differ from more accurate present-day measurements). The map charts the main existing rail lines (prominently including Southern Pacific Company's routes), and emphasizes key products from various regions of California. An inset highlights the size of California, showing that its land mass is larger than that of ten other states combined. Vignettes highlight iconic scenes from the state, including both natural wonders and urban landmarks. Among the natural vistas shown are the Yosemite Valley, Lassen Peak, Mount Whitney, Lake Tahoe, the redwoods, and the Golden Gate. The images of famous California buildings presented include the Hotel del Coronado in San Diego, the Hotel del Monte in Monterey, and the State Capitol in Sacramento. Prominent railroad scenes are also included. The cartographer, E. Johnstone, produced other maps of California at this time, including on climate and other specialized subjects.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:19.315Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/99446216/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4360/g4360/mf000063.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4360/g4360/mf000063.gif#h=198&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4360:g4360:mf000063/full/pct:12.5/0/default.jpg#h=962&w=730",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4360:g4360:mf000063/full/pct:25/0/default.jpg#h=1924&w=1460"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "california",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-07-14t10:59:06",
+    "99446216",
+    "2025-06-07t18:45:51.900000",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "world digital library",
+    "cultural landscapes",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 22.645573,
+   "shelf_id": "G4360 1888 .J6 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:33:24.970Z",
+   "title": "The unique map of California",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99446216/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99446207",
+    "http://www.loc.gov/item/99446207/",
+    "https://search.catalog.loc.gov/instances/0ca7ffd5-e210-541c-a4b1-a1e5cbae841c",
+    "https://hdl.loc.gov/loc.gmd/g4361h.mf000061",
+    "http://www.loc.gov/resource/g4361h.mf000061/",
+    "https://hdl.loc.gov/loc.gmd/g4361hm.gmf00002",
+    "http://www.loc.gov/resource/g4361hm.gmf00002/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "jackson, wm. a. (william a.)",
+    "lambert & lane"
+   ],
+   "date": "1851",
+   "dates": [
+    "1851"
+   ],
+   "description": [
+    "\"This map, produced in two parts in the early years after the California Gold Rush of 1849, shows the regions where gold was discovered in the territory. Accompanying the map was a 16-page appendix that gave further information on the location and significance of the gold strikes. The discovery of gold at Sutter's Mill on the American River in January 1848 attracted migrants from the east coast of the United States, as well as from Europe, Central and South America, Australia, and Asia. The Treaty of Guadalupe Hidalgo ending the Mexican-American War, signed within two weeks of the discovery at Sutter's Mill, made California a U.S. territory after centuries of control by Spain and Mexico. The influx of some 300,000 people accelerated the pace of political change in the territory. Elections, the drafting of a constitution, and the rapid achievement of statehood followed within a few years. The admission of California to the Union as a free state was a part of the Compromise of 1850, which was aimed at heading off a split between North and South over the issue of expanding slavery into the western territories. San Francisco, only a small village before the Gold Rush of 1849, became a boom town and then a significant metropolis. Captain William A. Jackson, the cartographer, was an engineer who had personal experience of the mines. The map and appendix shown here were published in 1851 and are revised from the first edition produced in 1850.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-13T14:00:11.619Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/99446207/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000061.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000061.gif#h=183&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000061/full/pct:12.5/0/default.jpg#h=912&w=746",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000061/full/pct:25/0/default.jpg#h=1824&w=1493"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "california",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-06-05t14:14:57.100000",
+    "99446207",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "world digital library",
+    "cultural landscapes",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 22.645573,
+   "shelf_id": "G4361.H1 1851 .J3 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "mines and mineral resources",
+    "maps"
+   ],
+   "timestamp": "2026-06-13T14:00:57.672Z",
+   "title": "Map of the mining district of California",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99446207/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/99446200",
+    "http://www.loc.gov/item/99446200/",
+    "https://search.catalog.loc.gov/instances/993f8152-8464-5700-9dcd-29e6180ea8aa",
+    "https://hdl.loc.gov/loc.gmd/g4361r.mf000072",
+    "http://www.loc.gov/resource/g4361r.mf000072/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bruff, joseph goldsborough"
+   ],
+   "date": "1847",
+   "dates": [
+    "1847"
+   ],
+   "description": [
+    "\"During the Mexican-American War of 1846-48, U.S. troops occupied parts of the Mexican territory of Alta (Upper) California in an arc from present-day Sacramento to San Diego. This hand-drawn map of 1847 shows the locations in Alta California where U.S. forces were stationed. The notation on the lower left-hand side gives the distances between sites and the numbers of men deployed. Longitude and latitude are marked but there is no exact scale. The map shows the extent of U.S. control, later to be formalized in the Treaty of Guadalupe Hidalgo of 1848, which transferred to the United States a vast swath of land that included not only California but the future states of Nevada, Utah, Arizona, and parts of Colorado and Wyoming. California, with its long Pacific coastline and obvious economic potential, was the Mexican territory most coveted by many Americans. The map is by Joseph Goldsborough Bruff (1804-89), a topographical and architectural draftsman who had studied at West Point and worked in the 1840s as a member of the staff of the U.S. Bureau of Topographical Engineers in the Department of War. It shows the coastline of California, mountains, towns and missions, and El Camino Real (The Royal Road), the Spanish-built road that ran from San Diego in the south to Sonoma, just north of San Francisco Bay, connecting the 21 Spanish-built missions. Marked on the map south of Sacramento is \"Suter's,\" a reference to Sutter's Mill, where the discovery that set off the California Gold Rush was made in early 1848.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:47.988Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/99446200/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361r/mf000072.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361r/mf000072.gif#h=167&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361r:mf000072/full/pct:12.5/0/default.jpg#h=562&w=504",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361r:mf000072/full/pct:25/0/default.jpg#h=1124&w=1009"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "california",
+    "united states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-07-14t10:58:58",
+    "99446200",
+    "2025-06-07t18:45:51.900000",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "world digital library",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 18.033794,
+   "shelf_id": "G4361.R2 1847 .B7 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "california",
+    "united states",
+    "maps",
+    "military bases"
+   ],
+   "timestamp": "2026-04-29T16:33:24.970Z",
+   "title": "Map of Upper & Lower California showing the military stations and distribution of troops",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/99446200/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-07",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-07",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-08",
+   "main-catalog-split-08",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "paprika-gdc",
+   "catalog-split-14",
+   "main-catalog-split-14",
+   "catalog-split-12",
+   "paprika-iabooks",
+   "main-catalog-split-12",
+   "catalog-split-04",
+   "main-catalog-split-04",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-05",
+   "main-catalog-split-05",
+   "main-catalog"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 6.528941869735718,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "99446205/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/99446205/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/99446205/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654765.3396647,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2018694170",
+    "http://www.loc.gov/item/2018694170/",
+    "https://search.catalog.loc.gov/instances/1d382f38-7118-5b58-b572-41c76b2538eb",
+    "http://www.loc.gov/resource/gdc.2018694170v2/",
+    "http://www.loc.gov/resource/gdc.2018694170v1/",
+    "https://hdl.loc.gov/loc.ndlpcoop/mtfxtx.s00030a",
+    "https://hdl.loc.gov/loc.ndlpcoop/mtfxtx.s00030b"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "davydov, g. i. (gavriil ivanovich)",
+    "khvostov, nikola\u012d aleksandrovich",
+    "shishkov, a. s. (aleksandr semenovich)"
+   ],
+   "date": "1810",
+   "dates": [
+    "1810"
+   ],
+   "description": [
+    "This two-part work is an account of the travels across Siberia and Russian America (present-day Alaska) in the early 19th century by Gavrill Davydov and Nikolai Khvostov, two officers of the Imperial Russian Navy who were working for the Russian-American Company. The two men were friends who made two voyages to Russian America just after finishing the naval cadet corps. They took the first trip in 1802-03 and the second in 1805-6. Dvukratnoe puteshestvie v Ameriku morskikh ofitserov Khvostova i Davydova (An account of two voyages to America by the naval officers Khvostov and Davydov) is an account of both voyages, written by Davydov. Part One covers the first voyage, which took the men across Siberia, from Tomsk to Tyumen', Irkutsk, Yakutsk, Kamchatka, the Kurile Islands and Kodiak Island, which is today part of Alaska. They then sailed back to Okhotsk, and again traveled overland across Siberia to Saint Petersburg, where they arrived in February 1804. Part Two of the work documents the second voyage. After again traveling by land across Siberia, the men reached Petropavlovsk-Kamchatskiy on the Kamchatka Peninsula, where Davydov met the famous tsarist official Nikolai Rezanov. Davydov then traveled by ship with Rezanov to Alaska and California. It was on this famous diplomatic mission to California that Rezanov sought to extend the Russian colonial presence south. He ultimately agreed with the Spanish commandant at the Presidio in San Francisco on the establishment of a Russian outpost at Fort Ross. In addition to an account of the trip to California, Part Two includes descriptions of the Aleutian Islands, the Pribilof Islands, Kodiak, the Kenai Peninsula, and New Archangel (Sitka). Davydov was a careful observer of both natural and cultural life who took ethnographic notations about the native peoples, made records of flora, fauna, and climatic conditions and commented on the activities of the Russian-American Company. He also compiled a Russian-Tlingit dictionary from Sitka, as well as a Russian-Kenaitsy dictionary (from natives in the Kenai region of Alaska), both of which are included at the end of Part Two of this account. World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-06T06:46:53.604Z",
+   "group": [
+    "paprika-gdc",
+    "catalog-split-06",
+    "catalog",
+    "main-catalog-split-06"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2018694170/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:gdc:2018694170v1:0010000/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:2018694170v1:0010000/full/pct:6.25/0/default.jpg#h=320&w=199",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:2018694170v1:0010000/full/pct:12.5/0/default.jpg#h=640&w=398",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:2018694170v1:0010000/full/pct:25.0/0/default.jpg#h=1280&w=797",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:2018694170v1:0010000/full/pct:50.0/0/default.jpg#h=2560&w=1595",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:2018694170v1:0010000/full/pct:100.0/0/default.jpg#h=5121&w=3190"
+   ],
+   "index": 1,
+   "language": [
+    "russian"
+   ],
+   "location": [
+    "kuril islands",
+    "anchorage",
+    "okhotsk",
+    "sakhalin oblast",
+    "russian federation",
+    "kamchatka krai",
+    "khabarovsk krai",
+    "california",
+    "pribilof islands",
+    "aleutian islands",
+    "tyumen oblast",
+    "sakha",
+    "sitka",
+    "republic",
+    "yakutiya",
+    "kodiak",
+    "irkutsk oblast",
+    "alaska",
+    "united states",
+    "tomsk oblast"
+   ],
+   "mime_type": [
+    "image/jpeg",
+    "application/pdf",
+    "image/jp2"
+   ],
+   "number": [
+    "2018694170",
+    "2026-05-01t17:49:48.900000",
+    "http://www.loc.gov/resource/gdclccn.2018694170v2",
+    "http://www.loc.gov/resource/gdclccn.2018694170v1"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "\u0414\u0432\u0443\u043a\u0440\u0430\u0442\u043d\u043e\u0435 \u043f\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432i\u0435 \u0432\u044a \u0410\u043c\u0435\u0440\u0438\u043a\u0443 \u043c\u043e\u0440\u0441\u043a\u0438\u0445\u044a \u043e\u0444\u0438\u0446\u0435\u0440\u043e\u0432\u044a \u0425\u0432\u043e\u0441\u0442\u043e\u0432\u0430 \u0438 \u0414\u0430\u0432\u044b\u0434\u043e\u0432\u0430. \u041f\u0438\u0441\u0430\u043d\u043d\u043e\u0435 \u0441\u0438\u043c\u044a \u043f\u043e\u0441\u043b\u0463\u0434\u043d\u0438\u043c\u044a"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "general collections",
+    "world digital library",
+    "russian state library",
+    "catalog"
+   ],
+   "score": 14.943027,
+   "shelf_id": "http://lccn.loc.gov/2018694170#catalog-split-06",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "kuril islands",
+    "sakhalin oblast",
+    "okhotsk",
+    "anchorage",
+    "russian federation",
+    "description and travel",
+    "kamchatka krai",
+    "voyages and travels",
+    "khabarovsk krai",
+    "california",
+    "pribilof islands",
+    "maps",
+    "aleutian islands",
+    "united states of america",
+    "tyumen oblast",
+    "sitka",
+    "sakha (yakutiya) republic",
+    "colonization",
+    "expeditions",
+    "russia",
+    "kodiak",
+    "colonies",
+    "irkutsk oblast",
+    "alaska",
+    "tomsk oblast"
+   ],
+   "timestamp": "2026-05-06T08:23:16.085Z",
+   "title": "Dvukratnoe puteshestvie v\" Ameriku morskikh\" ofit\ufe20s\ufe21erov\" Khvostova i Davydova. Pisannoe sim\" posli\ufe20e\ufe21dnim\"",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2018694170/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/rc01000888",
+    "http://www.loc.gov/item/rc01000888/",
+    "https://search.catalog.loc.gov/instances/fb5c92d7-bb3a-527d-8cb0-22d5e842d6be",
+    "http://www.loc.gov/resource/gdc.rc01000888/",
+    "https://hdl.loc.gov/loc.gdc/mtfgc.2142"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "taylor, burrell b."
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Also available in digital form on the Library of Congress Web site. images not viewed; td12 2010-10-19"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-09T07:53:23.710Z",
+   "group": [
+    "paprika-gdc",
+    "catalog-split-14",
+    "catalog",
+    "main-catalog-split-14"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/rc01000888/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:gdc:rc01000888:0005/full/pct:12.5/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:rc01000888:0005/full/pct:12.5/0/default.jpg#h=471&w=306",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:rc01000888:0005/full/pct:25.0/0/default.jpg#h=942&w=612",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:rc01000888:0005/full/pct:50.0/0/default.jpg#h=1885&w=1225",
+    "https://tile.loc.gov/image-services/iiif/public:gdc:rc01000888:0005/full/pct:100.0/0/default.jpg#h=3770&w=2451"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "california"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "application/pdf",
+    "application/json",
+    "text/plain"
+   ],
+   "number": [
+    "rc01000888",
+    "http://www.loc.gov/resource/gdclccn.rc01000888",
+    "2026-05-07t19:46:51.100000"
+   ],
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "selected digitized books",
+    "meeting of frontiers",
+    "catalog",
+    "general collections"
+   ],
+   "score": 14.445191,
+   "shelf_id": "HC107.C2 T3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "gold mines and mining",
+    "california",
+    "description and travel",
+    "silver mines and mining",
+    "economic conditions"
+   ],
+   "timestamp": "2026-05-09T09:31:01.147Z",
+   "title": "How to get rich in California. A history of the progress and present condition of the gold and silver mining and other industrial interests of the great Pacific state ... containing ... some brief notices of some of California's most successful business men",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/rc01000888/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/84172033",
+    "http://www.loc.gov/item/84172033/",
+    "https://search.catalog.loc.gov/instances/299df35d-5a7b-5a2b-acfe-c8c642100555",
+    "https://hdl.loc.gov/loc.gdc/scd0001.00059081858",
+    "http://www.loc.gov/resource/gdcmassbookdig.klondikechicagor00phil/"
+   ],
+   "campaigns": [],
+   "date": "1897",
+   "dates": [
+    "1897"
+   ],
+   "description": [
+    "The Klondike Gold Rush of 1898 began in earnest within 18 months of a major gold strike on Bonanza Creek, a tributary of the Klondike River near Dawson City, Canada. Tens of thousands of prospectors from around the world streamed north to Alaska and the Yukon in a feverish search for fortune. Klondike: The Chicago Record's Book for Gold Seekers was rushed into print by the Chicago Record, an important daily newspaper, in 1897, to assist those heading for the gold fields. The preface states that in the book \"every known practical and contemplated route to all the gold fields in the north is fully, comprehensively, and minutely described, with maps and tables of distances which are absolutely reliable. Everything which a gold seeker should know that can be placed in type is contained in this book.\" The 555-page volume is organized in 37 chapters, which cover everything from where gold is found, routes to the Klondike, the international supply of gold, and life in Dawson City, to the history of Alaska, the policy of the Canadian government in the Yukon, women in the Klondike country, and many other topics. As advertised in the preface, \"The gold seeker may take this book with him as a guide. It also can be placed in the home library, for its pages have a distinct educational value.\" Klondike: The Chicago Record's Book for Gold Seekers contains an index and numerous maps and illustrations. World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-12-27T19:55:32.144Z",
+   "group": [
+    "catalog-split-12",
+    "catalog",
+    "paprika-iabooks",
+    "main-catalog-split-12"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/84172033/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:klondikechicagor00phil:klondikechicagor00phil_0007/full/pct:12.5/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:klondikechicagor00phil:klondikechicagor00phil_0007/full/pct:12.5/0/default.jpg#h=379&w=245",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:klondikechicagor00phil:klondikechicagor00phil_0007/full/pct:25.0/0/default.jpg#h=758&w=491",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:klondikechicagor00phil:klondikechicagor00phil_0007/full/pct:50.0/0/default.jpg#h=1516&w=983",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:klondikechicagor00phil:klondikechicagor00phil_0007/full/pct:100.0/0/default.jpg#h=3033&w=1966"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "yukon",
+    "alaska",
+    "klondike river valley"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf"
+   ],
+   "number": [
+    "2025-12-22t13:20:21",
+    "84172033"
+   ],
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "meeting of frontiers",
+    "general collections",
+    "world digital library",
+    "catalog",
+    "selected digitized books"
+   ],
+   "score": 14.075753,
+   "shelf_id": "F1095.K5 K56 1897",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "gold discoveries",
+    "gold mines and mining",
+    "klondike river valley (yukon)",
+    "yukon",
+    "alaska",
+    "klondike river valley",
+    "description and travel"
+   ],
+   "timestamp": "2025-12-27T20:36:00.784Z",
+   "title": "Klondike : the Chicago record's book for gold seekers",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/84172033/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/mm77035121",
+    "http://www.loc.gov/item/mm77035121/",
+    "https://hdl.loc.gov/loc.mss/collmss.ms000067"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "olmsted, john",
+    "olmsted, gideon",
+    "olmsted, frederick law"
+   ],
+   "description": [
+    "Correspondence, letterbooks, journals, drafts of articles and books, speeches and lectures, biographical and genealogical data, business papers, legal and financial papers, scrapbooks, printed material, maps, drawings, and other papers encompassing Olmsted's career and private life. The papers focus on Olmsted's career as a landscape architect, specifically as a designer of parks and the grounds of private estates and public buildings and as a city and regional planner.  Includes material pertaining to his designs chiefly of Central Park in New York, N.Y., of the area surrounding Niagara Falls, N.Y., of the U.S. Capitol grounds, Washington, D.C., and of the grounds of the World's Columbian Exposition, Chicago, Ill., 1893.  Material pertains, in part, to work undertaken by Olmsted and the firms of Olmsted and Vaux (1858), Frederick Law Olmsted (1858-1884), F.L. and J.C. Olmsted (1884-1889), F.L. Olmsted and Company (1889-1893), Olmsted, Olmsted, and Eliot (1893-1897), F.L. and J.C. Olmsted (1897-1898), and Olmsted Brothers (1898-1961).  Also documents Olmsted's writings, his investigation of slavery in the South (1850s), his role as general secretary of the U.S. Sanitary Commission during the Civil War, and his work as superintendent of John C. Fre\u0301mont's gold mining estates in Mariposa, Calif. Olmsted family papers include a journal and other papers of Gideon Olmsted documenting his adventures as a privateer during the Revolutionary war; journals kept by Frederick Law Olmsted's father, John, recording activities of the Olmsted family as well as local and national events; and correspondence of John Olmsted (father), John Hull Olmsted (brother), Frederick Law Olmsted, Jr. (son), and John Charles Olmsted (nephew). Correspondents include Henry W. Bellows, Samuel Bowles, Charles Loring Brace, Daniel Hudson Burnham, H.W.S. Cleveland, George William Curtis, Charles A. Dana, Edwin Lawrence Godkin, A.H. Green, Edward Everett Hale, William James, Clarence King, Frederick John Kingsbury, Frederick Newman Knapp, Charles Follen McKim, Charles Eliot Norton, Whitelaw Reid, H.H. Richardson, Charles N. Riotte, Carl Schurz, George Templeton Strong, George Washington Vanderbilt, Calvert Vaux, Henry Villard, George E. Waring, Jr., and Katherine Prescott Wormeley."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-05-25T06:00:47.553Z",
+   "group": [
+    "catalog-split-04",
+    "catalog",
+    "main-catalog-split-04"
+   ],
+   "hassegments": false,
+   "id": "http://lccn.loc.gov/mm77035121",
+   "image_url": [],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "mariposa",
+    "chicago",
+    "washington d.c.",
+    "ontario",
+    "illinois",
+    "central park",
+    "california",
+    "southern states",
+    "united states",
+    "niagara falls",
+    "new york"
+   ],
+   "number": [
+    "2025-05-23t09:59:54",
+    "mm77035121"
+   ],
+   "original_format": [
+    "manuscript/mixed material",
+    "collection"
+   ],
+   "partof": [
+    "catalog",
+    "manuscript division"
+   ],
+   "score": 13.444405,
+   "shelf_id": "http://lccn.loc.gov/mm77035121",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states capitol (washington, d.c.)",
+    "dana, charles a.",
+    "exhibitions",
+    "history",
+    "chicago, ill.)",
+    "waring, george e.",
+    "henry hobson)",
+    "illinois",
+    "olmsted, john hull",
+    "riotte, carl nicolaus",
+    "burnham, daniel hudson",
+    "parks",
+    "wormeley, katherine prescott",
+    "slavery",
+    "olmsted and vaux (firm)",
+    "henry whitney)",
+    "18th century",
+    "mckim, charles follen",
+    "olmsted brothers",
+    "privateering",
+    "godkin, edwin lawrence",
+    "kingsbury, frederick john",
+    "hale, edward everett",
+    "bowles, samuel",
+    "bellows, henry w.",
+    "landscape architecture",
+    "civil war",
+    "charles anderson)",
+    "fr\u00e9mont, john charles",
+    "olmsted family",
+    "california",
+    "naval operations",
+    "horace william shaler)",
+    "richardson, h. h.",
+    "vanderbilt, george washington",
+    "knapp, frederick newman",
+    "united states sanitary commission",
+    "revolution",
+    "king, clarence",
+    "mariposa (calif.)",
+    "f.l. and j.c. olmsted (firm)",
+    "mariposa",
+    "chicago",
+    "correspondence",
+    "city planning",
+    "olmsted, john charles",
+    "niagara falls (n.y. and ont.)",
+    "green, a. h.",
+    "new york (state)",
+    "southern states",
+    "olmsted, olmsted, and eliot",
+    "central park (new york, n.y.)",
+    "james, william",
+    "washington (d.c.)",
+    "design and construction",
+    "new york",
+    "reid, whitelaw",
+    "f.l. olmsted and company",
+    "world's columbian exposition",
+    "gold discoveries",
+    "norton, charles eliot",
+    "strong, george templeton",
+    "george edwin)",
+    "gold mines and mining",
+    "andrew haswell)",
+    "frederick law olmsted (firm)",
+    "cleveland, h. w. s.",
+    "olmsted, frederick law",
+    "schurz, carl",
+    "villard, henry",
+    "regional planning",
+    "curtis, george william",
+    "health aspects",
+    "united states",
+    "brace, charles loring",
+    "vaux, calvert"
+   ],
+   "timestamp": "2025-05-25T06:04:13.927Z",
+   "title": "Frederick Law Olmsted papers, 1777-1952",
+   "type": [
+    "manuscript"
+   ],
+   "url": "//lccn.loc.gov/mm77035121"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/04001236",
+    "http://www.loc.gov/item/04001236/",
+    "https://search.catalog.loc.gov/instances/3fb0aa15-f044-5412-8df8-e6e16d50e409",
+    "https://hdl.loc.gov/loc.gmd/g7823g.ct000750",
+    "http://www.loc.gov/resource/g7823g.ct000750/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "anville, jean baptiste bourguignon d"
+   ],
+   "date": "1737",
+   "dates": [
+    "1737"
+   ],
+   "description": [
+    "\"Jean Baptiste Bourguignon d'Anville (1697-1782) was one of the most important French geographers of the 18th century. This map of Guangdong Province in southern China is one of 42 maps in his Nouvel atlas de la Chine, de la Tartarie Chinoise et du Thibet (New atlas of China, Chinese Tartary, and Tibet), published in Holland in 1737 as a companion work to Father J.B. Du Halde's Description g\u00e9ographique, historique, chronologique, politique, et physique de l'empire de la Chine (Geographic, historical, chronological, political, and physical description of the Chinese Empire), published the previous year. D'Anville's maps of China were based on a survey of the Chinese empire that was ordered by the emperor in 1708 and carried out by the Chinese, but under the supervision of Jesuit priests resident in China. The detail about the interior of China was far superior to any previous Western map or atlas. D'Anville's work remained a standard Western source for the geography of China and adjacent regions until well into the 19th century, when it finally was superseded by more accurate maps.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/04001236/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd7/g7823/g7823g/ct000750.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd7/g7823/g7823g/ct000750.gif#h=150&w=184",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7823:g7823g:ct000750/full/pct:12.5/0/default.jpg#h=349&w=427",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7823:g7823g:ct000750/full/pct:25/0/default.jpg#h=698&w=855"
+   ],
+   "index": 5,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "guangdong sheng",
+    "china",
+    "tibet autonomous region",
+    "korea"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2024-04-12t17:13:26",
+    "1354668",
+    "04001236",
+    "2025-06-08t03:15:29.600000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "general maps",
+    "world digital library",
+    "cultural landscapes",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 12.225557,
+   "shelf_id": "DS708 .D85 G2305 .A5 1737",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "tibet autonomous region (china)",
+    "china",
+    "early works to 1800",
+    "guangdong sheng",
+    "korea",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T15:42:50.105Z",
+   "title": "Nouvel atlas de la Chine, de la Tartarie chinoise et du Thibet: contenant les cartes g\u00e9n\u00e9rales & particulieres de ces pays, ainsi que la carte du royaume de Cor\u00e9e; la plupart lev\u00e9es sur les lieux par ordre de l'empereur Cang-Hi avec toute l'exactitude imaginable, soit par les PP. J\u00e9suites missionaires \u00e0 la Chine, soit par des Tartares du tribunal des math\u00e9matiques, & toutes rev\u00fb\u00ebs par les m\u00eames peres:",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/04001236/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://catalog.hathitrust.org/Record/011561473",
+    "http://www.loc.gov/item/04014741/",
+    "http://lccn.loc.gov/04014741"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "r\u00fchl, karl"
+   ],
+   "date": "1867",
+   "dates": [
+    "1867"
+   ],
+   "description": [
+    "\"Mit einer Karte von Californien, Nevada u. und einem Plane von San Francisco, nebst Karte der Umgebung.\"--Title page. German In Fraktur."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2023-06-02T19:23:48.616Z",
+   "group": [
+    "catalog-split-05",
+    "catalog",
+    "main-catalog-split-05",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://lccn.loc.gov/04014741",
+   "image_url": [],
+   "index": 6,
+   "language": [
+    "german"
+   ],
+   "location": [
+    "california"
+   ],
+   "number": [
+    "04014741",
+    "2017-03-28t12:21:35"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Californien, \u00fcber dessen Bev\u00f6lkerung und gesellschaftliche Zust\u00e4nde, politische, religi\u00f6se und Schul-verh\u00e4ltnisse, Handel, Industrie, Minen, Ackerbau, u.s.w.",
+    "Kalifornien, \u00fcber dessen Bev\u00f6lkerung und gesellschaftliche Zust\u00e4nde, politische, religi\u00f6se und Schul-verh\u00e4ltnisse, Handel, Industrie, Minen, Ackerbau, u.s.w."
+   ],
+   "partof": [
+    "catalog"
+   ],
+   "score": 12.140368,
+   "shelf_id": "F861 .R91",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "gold mines and mining",
+    "social conditions",
+    "california, northern",
+    "guidebooks",
+    "california",
+    "frontier and pioneer life",
+    "19th century",
+    "description and travel",
+    "social life and customs",
+    "economic conditions"
+   ],
+   "timestamp": "2023-07-07T10:34:13.987Z",
+   "title": "Californien : Ueber dessen Bevo\u0308lkerung und gesellschaftliche Zusta\u0308nde, politische, religio\u0308se und Schul-verha\u0308ltnisse, Handel, Industrie, Minen, Ackerbau, u.s.w. : mit Beru\u0308cksichtigung der Minen-regionen der benachbarten Staaten und Territorien",
+   "type": [
+    "text"
+   ],
+   "url": "//lccn.loc.gov/04014741"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 785,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000059/full/pct:12.5/0/default.jpg",
+      "width": 640
+     },
+     {
+      "height": 1570,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000059/full/pct:25/0/default.jpg",
+      "width": 1281
+     },
+     {
+      "height": 6281,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000059/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 4873906,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000059.jp2",
+      "width": 5124
+     },
+     {
+      "height": 184,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 8663,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000059.gif",
+      "width": 150
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 96567856,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd436/g4361/g4361h/mf000059.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4361/g4361h/mf000059.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g4361h.mf000059/"
+  }
+ ],
+ "timestamp": 1796654771869
+}

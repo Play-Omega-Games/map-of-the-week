@@ -1,0 +1,1606 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Koch, A. &amp; Hughes Litho. Co. (1891) <cite>Birds-eye-view of Seattle and environs King County, Wash</cite>. Chicago. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/75696663/.",
+  "chicago": "Koch, Augustus, and  Hughes Litho. Co. <cite>Birds-eye-view of Seattle and environs King County, Wash</cite>. Chicago, 1891. Map. https://www.loc.gov/item/75696663/.",
+  "mla": "Koch, Augustus, and  Hughes Litho. Co. <cite>Birds-eye-view of Seattle and environs King County, Wash</cite>. Chicago, 1891. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/75696663/&gt;."
+ },
+ "item": {
+  "_version_": 1874234354081726464,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/75696663",
+   "http://www.loc.gov/item/75696663/",
+   "https://search.catalog.loc.gov/instances/083d8592-fcf7-5b83-84f8-968817527690",
+   "https://hdl.loc.gov/loc.gmd/g4284s.pm009750",
+   "http://www.loc.gov/resource/g4284s.pm009750/"
+  ],
+  "call_number": [
+   "G4284.S4A3 1891 .K6"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Koch, Augustus, 1840-",
+   "Hughes Litho. Co"
+  ],
+  "contributors": [
+   {
+    "hughes litho. co": "https://www.loc.gov/search/?fa=contributor:hughes+litho.+co&fo=json"
+   },
+   {
+    "koch, augustus": "https://www.loc.gov/search/?fa=contributor:koch,+augustus&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "Chicago, 1891."
+  ],
+  "date": "1891",
+  "dates": [
+   {
+    "1891": "https://www.loc.gov/search/?dates=1891/1891&fo=json"
+   }
+  ],
+  "description": [
+   "Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 975 Available also through the Library of Congress Web site as a raster image. Vault AACR2: 100; 651/1"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g4284s.pm009750"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-08-22T14:30:37.380Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/75696663#gmd.mar",
+   "http://lccn.loc.gov/75696663#catalog-split-00"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Aerial views"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-00",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-00"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/75696663/",
+  "iiif_manifest_url": "https://www.loc.gov/item/75696663/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009750.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009750.gif#h=150&w=222",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009750/full/pct:12.5/0/default.jpg#h=1302&w=1923",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009750/full/pct:25/0/default.jpg#h=2604&w=3847"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G4284.S4A3 1891 .K6"
+   ],
+   "contributors": [
+    "Koch, Augustus, 1840-",
+    "Hughes Litho. Co"
+   ],
+   "created_published": [
+    "Chicago, 1891."
+   ],
+   "date": "1891",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g4284s.pm009750"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Aerial views"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Seattle (Wash.)"
+   ],
+   "medium": [
+    "col. map 81 x 128 cm."
+   ],
+   "notes": [
+    "Indexed for points of interest.",
+    "Perspective map not drawn to scale.",
+    "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 975",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "Vault",
+    "AACR2: 100; 651/1"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Seattle (Wash.)",
+    "United States--Washington (State)--Seattle"
+   ],
+   "title": "Birds-eye-view of Seattle and environs King County, Wash., 1891"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "75696663",
+  "location": [
+   "washington (state)",
+   "seattle",
+   "united states",
+   "washington"
+  ],
+  "location_city": [
+   "seattle"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "washington (state)"
+  ],
+  "locations": [
+   {
+    "seattle": "https://www.loc.gov/search/?fa=location:seattle&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   },
+   {
+    "washington": "https://www.loc.gov/search/?fa=location:washington&fo=json"
+   },
+   {
+    "washington (state)": "https://www.loc.gov/search/?fa=location:washington+%28state%29&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "seattle": "https://www.loc.gov/search/?fa=location_city:seattle&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "washington (state)": "https://www.loc.gov/search/?fa=location_state:washington+%28state%29&fo=json"
+   }
+  ],
+  "medium": [
+   "col. map 81 x 128 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Indexed for points of interest.",
+   "Perspective map not drawn to scale.",
+   "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 975",
+   "Vault",
+   "AACR2: 100; 651/1"
+  ],
+  "number": [
+   "75696663",
+   "2026-08-13t18:11:41.400000"
+  ],
+  "number_lccn": [
+   "75696663"
+  ],
+  "number_source_modified": [
+   "2026-08-13t18:11:41.400000"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/75696663/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/75696663/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/75696663/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009750.gif",
+    "url": "https://www.loc.gov/resource/g4284s.pm009750/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 16.323418,
+  "shard": "01",
+  "shelf_id": "G4284.S4A3 1891 .K6",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "seattle (wash.)",
+   "washington (state)",
+   "united states",
+   "aerial views",
+   "seattle"
+  ],
+  "subject_headings": [
+   "Seattle (Wash.)",
+   "United States--Washington (State)--Seattle"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "seattle": "https://www.loc.gov/search/?fa=subject:seattle&fo=json"
+   },
+   {
+    "seattle (wash.)": "https://www.loc.gov/search/?fa=subject:seattle+%28wash.%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   },
+   {
+    "washington (state)": "https://www.loc.gov/search/?fa=subject:washington+%28state%29&fo=json"
+   }
+  ],
+  "timestamp": "2026-08-22T14:32:46.354Z",
+  "title": "Birds-eye-view of Seattle and environs King County, Wash., 1891",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/75696663/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75696660",
+    "http://www.loc.gov/item/75696660/",
+    "https://search.catalog.loc.gov/instances/b7708523-cf91-58f8-b9b2-5e62539645da",
+    "https://hdl.loc.gov/loc.gmd/g4284s.pm009730",
+    "http://www.loc.gov/resource/g4284s.pm009730/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "a.l. bancroft & company",
+    "glover, e. s. (eli sheldon)"
+   ],
+   "date": "1878",
+   "dates": [
+    "1878"
+   ],
+   "description": [
+    "Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 973 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:37.700Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-13"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75696660/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009730.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009730.gif#h=150&w=241",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009730/full/pct:12.5/0/default.jpg#h=742&w=1192",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009730/full/pct:25/0/default.jpg#h=1484&w=2384"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "seattle",
+    "united states",
+    "washington"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-03-12t20:40:26.100000",
+    "75696660"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "panoramic maps",
+    "catalog",
+    "geography and map division",
+    "cities and towns"
+   ],
+   "score": 52.716984,
+   "shelf_id": "G4284.S4A3 1878 .G6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "seattle (wash.)",
+    "washington (state)",
+    "united states",
+    "aerial views",
+    "maps",
+    "seattle"
+   ],
+   "timestamp": "2026-04-29T16:17:25.775Z",
+   "title": "Bird's eye view of the city of Seattle, Puget Sound, Washington Territory, 1878",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75696660/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75696665",
+    "http://www.loc.gov/item/75696665/",
+    "https://search.catalog.loc.gov/instances/833b9803-48b2-5294-a63b-36cea4d20a14",
+    "https://hdl.loc.gov/loc.gmd/g4284s.pm009760",
+    "http://www.loc.gov/resource/g4284s.pm009760/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "tulloch, ross m."
+   ],
+   "date": "1903",
+   "dates": [
+    "1903"
+   ],
+   "description": [
+    "AACR2: 651/1; 650/2 Bird's-eye-view. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 976 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:09.708Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75696665/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009760.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009760.gif#h=150&w=170",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009760/full/pct:12.5/0/default.jpg#h=761&w=863",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009760/full/pct:25/0/default.jpg#h=1522&w=1726"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "seattle",
+    "united states",
+    "washington"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-02-23t18:55:59.600000",
+    "75696665"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "panoramic maps",
+    "catalog",
+    "geography and map division",
+    "cities and towns"
+   ],
+   "score": 52.716984,
+   "shelf_id": "G4284.S4A3 1903 .T8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "washington (state)",
+    "seattle (wash.)",
+    "united states",
+    "aerial views",
+    "central business districts",
+    "maps",
+    "seattle"
+   ],
+   "timestamp": "2026-04-29T16:17:25.775Z",
+   "title": "Main business district periscopic Seattle",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75696665/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75696661",
+    "http://www.loc.gov/item/75696661/",
+    "https://search.catalog.loc.gov/instances/cbd204ba-12d5-5a63-bac6-73d78850a7ba",
+    "https://hdl.loc.gov/loc.gmd/g4284s.pm009740",
+    "http://www.loc.gov/resource/g4284s.pm009740/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "stoner, j. j.",
+    "beck & pauli",
+    "wellge, h. (henry)"
+   ],
+   "date": "1884",
+   "dates": [
+    "1884"
+   ],
+   "description": [
+    "Includes index to points of interest and 2 views. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 974 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-07-25T14:51:59.690Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75696661/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009740.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009740.gif#h=150&w=270",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009740/full/pct:12.5/0/default.jpg#h=696&w=1254",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009740/full/pct:25/0/default.jpg#h=1392&w=2508"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "seattle",
+    "united states",
+    "washington"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-07-20t18:57:05.900000",
+    "75696661"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "panoramic maps",
+    "catalog",
+    "geography and map division",
+    "cities and towns"
+   ],
+   "score": 52.716984,
+   "shelf_id": "G4284.S4A3 1884 .W4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "seattle (wash.)",
+    "washington (state)",
+    "united states",
+    "aerial views",
+    "seattle"
+   ],
+   "timestamp": "2026-07-25T14:53:58.074Z",
+   "title": "Bird's eye view of the city of Seattle, W.T., Puget Sound, county seat of King County 1884",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75696661/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75696666",
+    "http://www.loc.gov/item/75696666/",
+    "https://search.catalog.loc.gov/instances/c25cc3ae-daee-5af2-b103-13e13476318b",
+    "https://hdl.loc.gov/loc.gmd/g4284s.pm009770",
+    "http://www.loc.gov/resource/g4284s.pm009770/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "kroll map company, inc",
+    "poland, edwin c."
+   ],
+   "date": "1925",
+   "dates": [
+    "1925"
+   ],
+   "description": [
+    "CLF49715 U.S. Copyright Office Photocopy; blue line print. Oriented with north toward the upper left. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 977 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1; 710/1 Copyright not renewed, 6-16-1998."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-09-12T14:02:10.077Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75696666/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009770.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009770.gif#h=150&w=259",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009770/full/pct:12.5/0/default.jpg#h=1231&w=2124",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009770/full/pct:25/0/default.jpg#h=2463&w=4249"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "seattle",
+    "united states",
+    "washington"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75696666",
+    "2026-09-02t11:02:27.800000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "panoramic maps",
+    "catalog",
+    "geography and map division",
+    "cities and towns"
+   ],
+   "score": 52.716984,
+   "shelf_id": "G4284.S4A3 1925 .P6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "seattle (wash.)",
+    "washington (state)",
+    "united states",
+    "aerial views",
+    "seattle"
+   ],
+   "timestamp": "2026-09-12T14:03:32.593Z",
+   "title": "Seattle birdseye view of portion of city and vicinity",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75696666/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2022585217",
+    "http://www.loc.gov/item/2022585217/",
+    "https://search.catalog.loc.gov/instances/d1e8960d-47e1-5237-922b-61de3625ff4c",
+    "https://hdl.loc.gov/loc.gmd/g4284s.ct011997",
+    "http://www.loc.gov/resource/g4284s.ct011997/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "caughney, rollin"
+   ],
+   "date": "1909",
+   "dates": [
+    "1909"
+   ],
+   "description": [
+    "Looking southeast toward Mt. Rainier. Denny Hall and Parrington Hall visible in the right foreground. Identified points of interest. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:58.800Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2022585217/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:ct011997/full/pct:12.5/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:ct011997/full/pct:12.5/0/default.jpg#h=1070&w=1531",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:ct011997/full/pct:25/0/default.jpg#h=2140&w=3062"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "seattle (wash.)",
+    "seattle",
+    "united states",
+    "washington"
+   ],
+   "mime_type": [
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-07t11:33:26.400000",
+    "2022585217",
+    "2022-12-01t12:06:04"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 43.18243,
+   "shelf_id": "G4284.S4:2A42A3 1909 .C3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "washington (state)",
+    "seattle (wash.)",
+    "united states",
+    "aerial views",
+    "seattle, wash.)",
+    "maps",
+    "alaska-yukon-pacific exposition",
+    "exhibitions",
+    "washington",
+    "seattle"
+   ],
+   "timestamp": "2026-04-29T16:11:08.560Z",
+   "title": "Authorized birds eye view of the Alaska-Yukon-Pacific Exposition. Seattle, U.S.A. 1909",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2022585217/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98687155",
+    "http://www.loc.gov/item/98687155/",
+    "https://search.catalog.loc.gov/instances/cd40325c-ae42-5759-9306-92bda939ea26",
+    "https://hdl.loc.gov/loc.gmd/g4284s.ct000269",
+    "http://www.loc.gov/resource/g4284s.ct000269/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "kroll map company, inc"
+   ],
+   "date": "1922",
+   "dates": [
+    "1922"
+   ],
+   "description": [
+    "Available also through the Library of Congress web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:00.765Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98687155/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/ct000269.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/ct000269.gif#h=150&w=278",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:ct000269/full/pct:12.5/0/default.jpg#h=439&w=814",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:ct000269/full/pct:25/0/default.jpg#h=879&w=1629"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "seattle",
+    "united states",
+    "washington"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "98687155",
+    "sheet",
+    "2005-10-13t07:37:01",
+    "2025-06-07t18:45:16.600000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 40.185535,
+   "shelf_id": "G4284.S4 1922 .K5 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "seattle (wash.)",
+    "washington (state)",
+    "united states",
+    "maps",
+    "seattle"
+   ],
+   "timestamp": "2026-04-29T16:31:21.687Z",
+   "title": "Foot traffic in Seattle, Washington, Wednesday, April 26th, 1922",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98687155/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-00",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-00",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-14",
+   "main-catalog-split-14",
+   "catalog-split-03",
+   "main-catalog-split-03",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "ndnp/dlc-2020_now",
+   "library-of-congress-washington-dc-awardee-8",
+   "highsm",
+   "catalog-split-10",
+   "carol-m-highsmith",
+   "main-catalog-split-10",
+   "main-catalog",
+   "catalog-split-06",
+   "main-catalog-split-06"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 15.786251306533813,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "75696663/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/75696663/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/75696663/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796655014.8001125,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84025811/1900-01-19/ed-1/",
+    "http://www.loc.gov/resource/sn84025811/1900-01-19/ed-1/"
+   ],
+   "batch": [
+    "dlc_bigstone_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1900-01-19",
+   "dates": [
+    "1900-01-19"
+   ],
+   "description": [
+    "Seattle, Wash."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-21T17:45:41.532Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84025811/1900-01-19/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025811:00220720457:1900011901:0001/full/pct:3.125/0/default.jpg#h=276&w=193",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025811:00220720457:1900011901:0001/full/pct:6.25/0/default.jpg#h=552&w=386",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025811:00220720457:1900011901:0001/full/pct:12.5/0/default.jpg#h=1105&w=773"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "king county",
+    "washington",
+    "king",
+    "seattle"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "1",
+    "00220720457",
+    "sn84025811"
+   ],
+   "numeric_shelf_id": 190001191,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "serial and government publications division",
+    "chronicling america",
+    "the seattle republican (seattle, wash.) 1???-1915"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 33.41431,
+   "shelf_id": "sn84025811, 1900-01-19, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "washington (state)",
+    "seattle (wash.)",
+    "united states",
+    "king county (wash.)",
+    "newspapers",
+    "african american",
+    "king county",
+    "washington",
+    "king",
+    "seattle",
+    "african americans"
+   ],
+   "timestamp": "2026-06-21T17:46:37.232Z",
+   "title": "The Seattle Republican (Seattle, Wash.), January 19, 1900",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84025811/1900-01-19/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn84025812/1899-01-04/ed-1/",
+    "http://www.loc.gov/resource/sn84025812/1899-01-04/ed-1/"
+   ],
+   "batch": [
+    "dlc_bigstone_ver02"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "library of congress, washington, dc"
+   ],
+   "date": "1899-01-04",
+   "dates": [
+    "1899-01-04"
+   ],
+   "description": [
+    "Seattle, Wash."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-06-21T17:45:41.532Z",
+   "group": [
+    "ndnp/dlc-2020_now",
+    "library-of-congress-washington-dc-awardee-8"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn84025812/1899-01-04/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025812:00220720457:1899010401:0001/full/pct:3.125/0/default.jpg#h=275&w=192",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025812:00220720457:1899010401:0001/full/pct:6.25/0/default.jpg#h=551&w=385",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bigstone_ver02:data:sn84025812:00220720457:1899010401:0001/full/pct:12.5/0/default.jpg#h=1103&w=771"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "king county",
+    "washington",
+    "king",
+    "seattle"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "1",
+    "00220720457",
+    "sn84025812"
+   ],
+   "numeric_shelf_id": 189901041,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "partof": [
+    "the world (seattle, wash.) 1898-19??",
+    "serial and government publications division",
+    "chronicling america"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 33.41431,
+   "shelf_id": "sn84025812, 1899-01-04, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "washington (state)",
+    "seattle (wash.)",
+    "united states",
+    "king county (wash.)",
+    "african american newspapers",
+    "newspapers",
+    "king county",
+    "washington",
+    "african american",
+    "king",
+    "seattle",
+    "african americans"
+   ],
+   "timestamp": "2026-06-21T17:46:37.232Z",
+   "title": "The world (Seattle, Wash.), January 4, 1899",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn84025812/1899-01-04/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2010630482/",
+    "http://www.loc.gov/item/2010630482/",
+    "http://www.loc.gov/pictures/item/2010630482/",
+    "https://www.loc.gov/pictures/collection/highsm/item/2010630482/",
+    "http://www.loc.gov/pictures/collection/highsm/item/2010630482/",
+    "http://www.loc.gov/resource/highsm.04497/",
+    "http://lccn.loc.gov/2010630482",
+    "https://hdl.loc.gov/loc.pnp/highsm.04497"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "highsmith, carol m."
+   ],
+   "date": "2009-01-01",
+   "dates": [
+    "2009"
+   ],
+   "description": [
+    "1 photograph : digital, TIFF file, color."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-30T23:16:50.252Z",
+   "group": [
+    "highsm",
+    "catalog-split-10",
+    "catalog",
+    "carol-m-highsmith",
+    "main-catalog-split-10",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2010630482/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:04400:04497/full/pct:6.25/0/default.jpg#h=234&w=351",
+    "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:04400:04497/full/pct:12.5/0/default.jpg#h=468&w=702",
+    "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:04400:04497/full/pct:25/0/default.jpg#h=936&w=1404",
+    "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:04400:04497/full/pct:50/0/default.jpg#h=1872&w=2808"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "seattle",
+    "united states",
+    "washington"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2018-01-11t14:53:50",
+    "2010630482",
+    "http://www.loc.gov/item/hig2010000498",
+    "http://www.loc.gov/item/16077654",
+    "http://www.loc.gov/item/2010630482"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "catalog",
+    "highsmith (carol m.) archive",
+    "prints and photographs division",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 30.731632,
+   "shelf_id": "LC-DIG-highsm- 04497 (ONLINE) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "washington (state)",
+    "lake union",
+    "digital photographs",
+    "united states",
+    "aerial views",
+    "america",
+    "color",
+    "lakes",
+    "seattle"
+   ],
+   "timestamp": "2022-04-23T11:06:47.459Z",
+   "title": "View of Lake Union, Seattle, Washington",
+   "url": "https://www.loc.gov/item/2010630482/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2018698905/",
+    "http://www.loc.gov/item/2018698905/",
+    "http://www.loc.gov/pictures/item/2018698905/",
+    "https://www.loc.gov/pictures/collection/highsm/item/2018698905/",
+    "http://www.loc.gov/pictures/collection/highsm/item/2018698905/",
+    "https://hdl.loc.gov/loc.pnp/highsm.50703",
+    "https://hdl.loc.gov/loc.pnp/highsm.50703",
+    "http://www.loc.gov/resource/highsm.50703/",
+    "http://lccn.loc.gov/2018698905"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "highsmith, carol m."
+   ],
+   "date": "2018-01-01",
+   "dates": [
+    "2018"
+   ],
+   "description": [
+    "1 photograph : digital, tiff file, color."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-30T20:30:47.607Z",
+   "group": [
+    "highsm",
+    "catalog-split-00",
+    "catalog",
+    "carol-m-highsmith",
+    "main-catalog-split-00",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2018698905/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50700/50703_150px.jpg#h=100&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50700/50703r.jpg#h=427&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50700/50703v.jpg#h=683&w=1024"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "united states",
+    "king county",
+    "washington",
+    "seattle"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2018698905",
+    "2019-06-26t09:51:42",
+    "http://www.loc.gov/item/21036488",
+    "online resource"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "catalog",
+    "highsmith (carol m.) archive",
+    "prints and photographs division",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 30.731632,
+   "shelf_id": "LC-DIG-highsm- 50703 (ONLINE) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "washington (state)",
+    "digital photographs",
+    "united states",
+    "america",
+    "sea-tac airport",
+    "aerial views",
+    "color",
+    "king county",
+    "seattle",
+    "seattle-tacoma international airport"
+   ],
+   "timestamp": "2022-04-23T15:15:58.703Z",
+   "title": "A portion of the general aviation area of Seattle-Tacoma (or Sea-Tac) International Airport in Seattle, Washington",
+   "url": "https://www.loc.gov/item/2018698905/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2018698956/",
+    "http://www.loc.gov/item/2018698956/",
+    "http://www.loc.gov/pictures/item/2018698956/",
+    "https://www.loc.gov/pictures/collection/highsm/item/2018698956/",
+    "http://www.loc.gov/pictures/collection/highsm/item/2018698956/",
+    "https://hdl.loc.gov/loc.pnp/highsm.50754",
+    "https://hdl.loc.gov/loc.pnp/highsm.50754",
+    "http://www.loc.gov/resource/highsm.50754/",
+    "http://lccn.loc.gov/2018698956"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "highsmith, carol m."
+   ],
+   "date": "2018-01-01",
+   "dates": [
+    "2018"
+   ],
+   "description": [
+    "1 photograph : digital, tiff file, color."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-30T20:37:40.103Z",
+   "group": [
+    "highsm",
+    "catalog-split-06",
+    "catalog",
+    "carol-m-highsmith",
+    "main-catalog-split-06",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2018698956/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50700/50754_150px.jpg#h=100&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50700/50754r.jpg#h=427&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50700/50754v.jpg#h=683&w=1024"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "united states",
+    "king county",
+    "washington",
+    "seattle"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/21036539",
+    "2019-06-26t09:52:00",
+    "online resource",
+    "2018698956"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "catalog",
+    "highsmith (carol m.) archive",
+    "prints and photographs division",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 30.731632,
+   "shelf_id": "LC-DIG-highsm- 50754 (ONLINE) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "washington (state)",
+    "digital photographs",
+    "united states",
+    "west seattle bridge",
+    "america",
+    "aerial views",
+    "duwamish waterway",
+    "color",
+    "king county",
+    "seattle",
+    "green river"
+   ],
+   "timestamp": "2022-04-23T15:15:58.703Z",
+   "title": "Aerial view of Seattle, Washington, with a focus on the extremely long and low West Seattle Bridge as it crosses the industrialized Duwamish Waterway, the name for the final 12 miles of the Green River in Washington State",
+   "url": "https://www.loc.gov/item/2018698956/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2018698494/",
+    "http://www.loc.gov/item/2018698494/",
+    "http://www.loc.gov/pictures/item/2018698494/",
+    "https://www.loc.gov/pictures/collection/highsm/item/2018698494/",
+    "http://www.loc.gov/pictures/collection/highsm/item/2018698494/",
+    "https://hdl.loc.gov/loc.pnp/highsm.50292",
+    "https://hdl.loc.gov/loc.pnp/highsm.50292",
+    "http://www.loc.gov/resource/highsm.50292/",
+    "http://lccn.loc.gov/2018698494"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "highsmith, carol m."
+   ],
+   "date": "2018-01-01",
+   "dates": [
+    "2018"
+   ],
+   "description": [
+    "1 photograph : digital, tiff file, color."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-30T20:27:16.297Z",
+   "group": [
+    "highsm",
+    "catalog-split-03",
+    "catalog",
+    "carol-m-highsmith",
+    "main-catalog-split-03",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2018698494/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50200/50292_150px.jpg#h=100&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50200/50292r.jpg#h=427&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/highsm/50200/50292v.jpg#h=683&w=1024"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "washington (state)",
+    "united states",
+    "king county",
+    "washington",
+    "seattle"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2018698494",
+    "2019-06-26t09:49:24",
+    "online resource",
+    "http://www.loc.gov/item/21036075"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "catalog",
+    "highsmith (carol m.) archive",
+    "prints and photographs division",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 30.731632,
+   "shelf_id": "LC-DIG-highsm- 50292 (ONLINE) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "washington (state)",
+    "marine terminals",
+    "united states",
+    "digital photographs",
+    "america",
+    "aerial views",
+    "color",
+    "industrial facilities",
+    "king county",
+    "seattle"
+   ],
+   "timestamp": "2022-04-23T15:14:48.782Z",
+   "title": "Aerial view of an industrial area of Seattle, Washington, one of many places in this Pacific Northwest city that is bisected or surrounded by straits, inlets, or shipping channels",
+   "url": "https://www.loc.gov/item/2018698494/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1302,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009750/full/pct:12.5/0/default.jpg",
+      "width": 1923
+     },
+     {
+      "height": 2604,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009750/full/pct:25/0/default.jpg",
+      "width": 3847
+     },
+     {
+      "height": 10416,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009750/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 31428339,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009750.jp2",
+      "width": 15389
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 12120,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009750.gif",
+      "width": 222
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 480904628,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd428/g4284/g4284s/pm009750.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd428/g4284/g4284s/pm009750.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g4284s.pm009750/"
+  }
+ ],
+ "timestamp": 1796655030586
+}

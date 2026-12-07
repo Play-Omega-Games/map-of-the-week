@@ -1,0 +1,1735 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.4312477,
+   "title": "Today in History - September 3",
+   "url": "https://www.loc.gov/item/today-in-history/september-03/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Davis, T. R. &amp; Harper & Brothers. (1872) <cite>Bird's eye view of Philadelphia</cite>. [New York Harper & Brothers] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/75694509/.",
+  "chicago": "Davis, Theodore R, and  Harper & Brothers. <cite>Bird's eye view of Philadelphia</cite>. [New York Harper & Brothers, 1872] Map. https://www.loc.gov/item/75694509/.",
+  "mla": "Davis, Theodore R, and  Harper & Brothers. <cite>Bird's eye view of Philadelphia</cite>. [New York Harper & Brothers, 1872] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/75694509/&gt;."
+ },
+ "item": {
+  "_version_": 1876135037877878784,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/75694509",
+   "http://www.loc.gov/item/75694509/",
+   "https://search.catalog.loc.gov/instances/43f3c3c0-0159-532e-8754-4f3ed0af00c0",
+   "https://hdl.loc.gov/loc.gmd/g3824p.pm008280",
+   "http://www.loc.gov/resource/g3824p.pm008280/"
+  ],
+  "call_number": [
+   "G3824.P5A3 1872 .D3"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Davis, Theodore R.",
+   "Harper & Brothers"
+  ],
+  "contributors": [
+   {
+    "davis, theodore r.": "https://www.loc.gov/search/?fa=contributor:davis,+theodore+r.&fo=json"
+   },
+   {
+    "harper & brothers": "https://www.loc.gov/search/?fa=contributor:harper+%26+brothers&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[New York] Harper & Brothers, 1872."
+  ],
+  "date": "1872",
+  "dates": [
+   {
+    "1872": "https://www.loc.gov/search/?dates=1872/1872&fo=json"
+   }
+  ],
+  "description": [
+   "\"Supplement to Harper's weekly, June 15, 1872.\" Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 828 Available also through the Library of Congress Web site as a raster image. AACR2"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3824p.pm008280"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-09-12T14:00:51.693Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/75694509#gmd.mar",
+   "http://lccn.loc.gov/75694509#catalog-split-13"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Aerial views"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-13",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-13"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/75694509/",
+  "iiif_manifest_url": "https://www.loc.gov/item/75694509/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008280.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008280.gif#h=150&w=214",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008280/full/pct:12.5/0/default.jpg#h=852&w=1218",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008280/full/pct:25/0/default.jpg#h=1704&w=2436"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3824.P5A3 1872 .D3"
+   ],
+   "contributors": [
+    "Davis, Theodore R.",
+    "Harper & Brothers"
+   ],
+   "created_published": [
+    "[New York] Harper & Brothers, 1872."
+   ],
+   "date": "1872",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3824p.pm008280"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Aerial views"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Philadelphia (Pa.)"
+   ],
+   "medium": [
+    "map 50 x 76 cm."
+   ],
+   "notes": [
+    "\"Supplement to Harper's weekly, June 15, 1872.\"",
+    "Perspective map not drawn to scale.",
+    "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 828",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "AACR2"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Philadelphia (Pa.)",
+    "United States--Pennsylvania--Philadelphia"
+   ],
+   "title": "Bird's eye view of Philadelphia"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "75694509",
+  "location": [
+   "philadelphia",
+   "united states",
+   "pennsylvania"
+  ],
+  "location_city": [
+   "philadelphia"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "pennsylvania"
+  ],
+  "locations": [
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=location:pennsylvania&fo=json"
+   },
+   {
+    "philadelphia": "https://www.loc.gov/search/?fa=location:philadelphia&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "philadelphia": "https://www.loc.gov/search/?fa=location_city:philadelphia&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=location_state:pennsylvania&fo=json"
+   }
+  ],
+  "medium": [
+   "map 50 x 76 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "\"Supplement to Harper's weekly, June 15, 1872.\"",
+   "Perspective map not drawn to scale.",
+   "Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 828",
+   "AACR2"
+  ],
+  "number": [
+   "75694509",
+   "2026-08-27t17:49:35"
+  ],
+  "number_lccn": [
+   "75694509"
+  ],
+  "number_source_modified": [
+   "2026-08-27t17:49:35"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/75694509/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/75694509/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/75694509/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1523,
+    "title": "panoramic maps",
+    "url": "https://www.loc.gov/collections/panoramic-maps/?fo=json"
+   },
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008280.gif",
+    "url": "https://www.loc.gov/resource/g3824p.pm008280/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 16.654627,
+  "shard": "01",
+  "shelf_id": "G3824.P5A3 1872 .D3",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "philadelphia (pa.)",
+   "pennsylvania",
+   "united states",
+   "philadelphia",
+   "aerial views"
+  ],
+  "subject_headings": [
+   "Philadelphia (Pa.)",
+   "United States--Pennsylvania--Philadelphia"
+  ],
+  "subjects": [
+   {
+    "aerial views": "https://www.loc.gov/search/?fa=subject:aerial+views&fo=json"
+   },
+   {
+    "pennsylvania": "https://www.loc.gov/search/?fa=subject:pennsylvania&fo=json"
+   },
+   {
+    "philadelphia": "https://www.loc.gov/search/?fa=subject:philadelphia&fo=json"
+   },
+   {
+    "philadelphia (pa.)": "https://www.loc.gov/search/?fa=subject:philadelphia+%28pa.%29&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-09-12T14:03:19.596Z",
+  "title": "Bird's eye view of Philadelphia",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/75694509/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/96686300",
+    "http://www.loc.gov/item/96686300/",
+    "https://search.catalog.loc.gov/instances/e1a01791-8d97-5d24-b4d1-5967cfb1482f",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008294",
+    "http://www.loc.gov/resource/g3824p.pm008294/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "r. newell & son",
+    "harper & brothers",
+    "davis, theodore r."
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Bird's-eye view of fairgrounds. Oriented with north toward the lower left. In upper margin: Supplement to Harper's weekly, September 30, 1876. Originally catalogued in book collection under LC classification: T825.A2G8. Title panel on verso of cloth backing. Available also through the Library of Congress Web site as a raster image. LC copy somewhat soiled esp. in margins, worn along fold lines, missing 2nd part (?) of title panel."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:07.840Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/96686300/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008294.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008294.gif#h=150&w=223",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008294/full/pct:12.5/0/default.jpg#h=819&w=1219",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008294/full/pct:25/0/default.jpg#h=1639&w=2439"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "centennial exhibition (1876 : philadelphia)",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2016-03-01t11:21:33",
+    "96686300",
+    "2025-06-07t18:43:37.700000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Panel title: Guide to the Centennial",
+    "Bird's-eye view of the Centennial grounds",
+    "Guide to the Centennial"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 43.966724,
+   "shelf_id": "G3824.P5:2P35A3 1876 .H3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "pennsylvania",
+    "united states",
+    "centennial exhibition (1876 : philadelphia, pa.)",
+    "aerial views",
+    "centennial exhibition (1876 : philadelphia)"
+   ],
+   "timestamp": "2026-04-29T16:29:55.589Z",
+   "title": "The Centennial--balloon view of the grounds : [Centennial Exhibition at Philadelphia, 1876]",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/96686300/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75696517",
+    "http://www.loc.gov/item/75696517/",
+    "https://search.catalog.loc.gov/instances/3a0988ef-ea1b-5acf-9c95-8064871fcdc0",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008270",
+    "http://www.loc.gov/resource/g3824p.pm008270/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachmann, john",
+    "p.s. duval & son",
+    "weik, john"
+   ],
+   "date": "1857",
+   "dates": [
+    "1857"
+   ],
+   "description": [
+    "Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 827 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1; 710/2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:35.101Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75696517/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008270.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008270.gif#h=150&w=188",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008270/full/pct:12.5/0/default.jpg#h=1142&w=1434",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008270/full/pct:25/0/default.jpg#h=2284&w=2868"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "philadelphia",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75696517",
+    "2026-03-03t20:51:04.800000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 40.895042,
+   "shelf_id": "G3824.P5A3 1857 .B3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "philadelphia (pa.)",
+    "pennsylvania",
+    "united states",
+    "philadelphia",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:17:13.631Z",
+   "title": "Bird's eye view of Philadelphia",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75696517/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75696519",
+    "http://www.loc.gov/item/75696519/",
+    "https://search.catalog.loc.gov/instances/7f9d9b6f-a985-576e-b3cc-5757b5f0ce8e",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008300",
+    "http://www.loc.gov/resource/g3824p.pm008300/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "burk & mcfetridge"
+   ],
+   "date": "1887",
+   "dates": [
+    "1887"
+   ],
+   "description": [
+    "Bird's-eye-view. Includes \"Penna R.R. directory of terminals in Philadelphia.\" Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 830 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:42.206Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75696519/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008300.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008300.gif#h=150&w=260",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008300/full/pct:12.5/0/default.jpg#h=766&w=1328",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008300/full/pct:25/0/default.jpg#h=1532&w=2656"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "philadelphia",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-03-19t19:34:09.600000",
+    "75696519"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 40.895042,
+   "shelf_id": "G3824.P5A3 1887 .B8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "philadelphia (pa.)",
+    "pennsylvania",
+    "united states",
+    "philadelphia",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:17:13.631Z",
+   "title": "Philadelphia of to-day",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75696519/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/75696520",
+    "http://www.loc.gov/item/75696520/",
+    "https://search.catalog.loc.gov/instances/5dff8335-7a62-5b87-90a1-9a604caaac69",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008310",
+    "http://www.loc.gov/resource/g3824p.pm008310/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "burk & mcfetridge"
+   ],
+   "date": "1888",
+   "dates": [
+    "1888"
+   ],
+   "description": [
+    "Bird's-eye-view. Shows terminals and routes for \"Penna R.R.,\" \"Phila. & Reading R.R.,\" and \"B&O. R.R.\" Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 831 Available also through the Library of Congress Web site as a raster image. AACR2: 651/1"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:38.180Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-08",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-08"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/75696520/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008310.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008310.gif#h=150&w=257",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008310/full/pct:12.5/0/default.jpg#h=782&w=1342",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008310/full/pct:25/0/default.jpg#h=1564&w=2684"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "philadelphia",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "75696520",
+    "2026-03-16t19:48:36.800000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 40.895042,
+   "shelf_id": "G3824.P5A3 1888 .B8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "philadelphia (pa.)",
+    "pennsylvania",
+    "united states",
+    "philadelphia",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:17:13.631Z",
+   "title": "Philadelphia in 1888",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/75696520/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/76695313",
+    "http://www.loc.gov/item/76695313/",
+    "https://search.catalog.loc.gov/instances/caed85c2-5220-5b72-a006-c36441608c73",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008272",
+    "http://www.loc.gov/resource/g3824p.pm008272/"
+   ],
+   "campaigns": [],
+   "date": "1870",
+   "dates": [
+    "1870"
+   ],
+   "description": [
+    "AACR2 Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 827.2 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:46.596Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-08",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-08"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/76695313/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008272.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008272.gif#h=205&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008272/full/pct:12.5/0/default.jpg#h=880&w=644",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008272/full/pct:25/0/default.jpg#h=1760&w=1288"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "philadelphia",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "76695313",
+    "2026-02-20t22:48:06.100000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 40.895042,
+   "shelf_id": "G3824.P5P3 1870 .B5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "philadelphia & reading railroad co",
+    "philadelphia (pa.)",
+    "pennsylvania",
+    "united states",
+    "philadelphia",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:17:55.318Z",
+   "title": "Birds eye view of Philadelphia and vicinity showing location of the Philadelphia & Reading Railroad",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/76695313/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/76695314",
+    "http://www.loc.gov/item/76695314/",
+    "https://search.catalog.loc.gov/instances/f6ac7359-16b1-56b0-8b5b-f686552e577b",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008290",
+    "http://www.loc.gov/resource/g3824p.pm008290/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "leslie, frank"
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "\"Supplement to Frank Leslie's Illustrated newspaper, no. 1059.\" Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 829 Available also through the Library of Congress Web site as a raster image. AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:34.100Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/76695314/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008290.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008290.gif#h=150&w=214",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008290/full/pct:12.5/0/default.jpg#h=850&w=1212",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008290/full/pct:25/0/default.jpg#h=1700&w=2424"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "philadelphia",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-02-27t21:14:49.900000",
+    "76695314"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "panoramic maps",
+    "cities and towns",
+    "geography and map division"
+   ],
+   "score": 40.895042,
+   "shelf_id": "G3824.P5A3 1876 .L4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "philadelphia (pa.)",
+    "pennsylvania",
+    "united states",
+    "philadelphia",
+    "aerial views",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:17:55.318Z",
+   "title": "Bird's-eye view of the city of Philadelphia --its streets, avenues, and public buildings--and of the Centennial buildings in Fairmount Park",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/76695314/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-13",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-13",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-14",
+   "main-catalog-split-14",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-08",
+   "main-catalog-split-08",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "pga",
+   "popular-graphic-arts",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "ndnp/iune",
+   "university-of-illinois-at-urbana-champaign-library-urbana-il-awardee"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 3.2450640201568604,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "75694509/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/75694509/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/75694509/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654971.6714919,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/92519204",
+    "http://www.loc.gov/item/92519204/",
+    "https://search.catalog.loc.gov/instances/a0b1cecc-d35d-539d-add4-fdfcddf92441",
+    "https://hdl.loc.gov/loc.pnp/pga.03107",
+    "http://www.loc.gov/resource/pga.03107/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b40289",
+    "http://www.loc.gov/resource/cph.3b40289/",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008271",
+    "http://www.loc.gov/resource/g3824p.pm008271/",
+    "https://www.loc.gov/pictures/item/92519204/",
+    "http://www.loc.gov/pictures/item/92519204/",
+    "https://www.loc.gov/pictures/collection/pga/item/92519204/",
+    "http://www.loc.gov/pictures/collection/pga/item/92519204/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "bachmann, john",
+    "p.s. duval & son"
+   ],
+   "date": "1868",
+   "dates": [
+    "1868"
+   ],
+   "description": [
+    "Bird's-eye view of Philadelphia, Pennsylvania with the Schuykill River in the foreground."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:53.213Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-00",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/92519204/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008271.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008271.gif#h=150&w=208",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008271/full/pct:12.5/0/default.jpg#h=1009&w=1401",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008271/full/pct:25/0/default.jpg#h=2018&w=2803"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "philadelphia",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "92519204",
+    "sheet",
+    "http://www.loc.gov/item/11609376",
+    "2013-06-15t11:40:44",
+    "online resource",
+    "2025-06-06t17:45:37.400000",
+    "http://www.loc.gov/item/92519204"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "geography and map division",
+    "prints and photographs division",
+    "popular graphic arts",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 34.42551,
+   "shelf_id": "PGA - Bachmann--Bird's-eye view of Philadelphia",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "color",
+    "philadelphia (pa.)",
+    "pennsylvania",
+    "united states",
+    "philadelphia",
+    "lithographs",
+    "bird's-eye view prints",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:27:33.830Z",
+   "title": "Bird's eye view of Philadelphia",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/92519204/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98508490",
+    "http://www.loc.gov/item/98508490/",
+    "https://search.catalog.loc.gov/instances/dde0cdf3-0fd9-56d3-b657-cc8f5f008727",
+    "https://hdl.loc.gov/loc.pnp/ppmsca.09396",
+    "http://www.loc.gov/resource/ppmsca.09396/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a24737",
+    "http://www.loc.gov/resource/cph.3a24737/",
+    "https://hdl.loc.gov/loc.gmd/g3824p.pm008283",
+    "http://www.loc.gov/resource/g3824p.pm008283/",
+    "https://www.loc.gov/pictures/item/98508490/",
+    "http://www.loc.gov/pictures/item/98508490/",
+    "https://www.loc.gov/pictures/collection/pga/item/98508490/",
+    "http://www.loc.gov/pictures/collection/pga/item/98508490/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "h.j. toudy & co"
+   ],
+   "date": "1876",
+   "dates": [
+    "1876"
+   ],
+   "description": [
+    "Bird's eye view of Philadelphia between the Schuykill River, in the foreground, and the Delaware River in the background; vignettes of prominent buildings along top and bottom borders."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:00.765Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-11",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98508490/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008283.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008283.gif#h=150&w=206",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008283/full/pct:12.5/0/default.jpg#h=1095&w=1502",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008283/full/pct:25/0/default.jpg#h=2191&w=3004"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "philadelphia",
+    "united states",
+    "pennsylvania"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-06t17:55:54.600000",
+    "98508490",
+    "2013-06-15t11:43:17",
+    "online resource",
+    "http://www.loc.gov/item/11715601",
+    "http://www.loc.gov/item/98508490"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "geography and map division",
+    "prints and photographs division",
+    "popular graphic arts",
+    "panoramic maps",
+    "catalog"
+   ],
+   "score": 34.42551,
+   "shelf_id": "PGA - Toudy & Co.--Bird's eye view, Philadelphia",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "philadelphia (pa.)",
+    "pennsylvania",
+    "united states",
+    "philadelphia",
+    "lithographs",
+    "bird's-eye view prints",
+    "cityscape prints"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "Bird's eye view, Philadelphia",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98508490/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn89077510/1869-09-04/ed-1/",
+    "http://www.loc.gov/resource/sn89077510/1869-09-04/ed-1/"
+   ],
+   "batch": [
+    "iune_amethyst_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "university of illinois at urbana-champaign library, urbana, il"
+   ],
+   "date": "1869-09-04",
+   "dates": [
+    "1869-09-04"
+   ],
+   "description": [
+    "Chicago [Ill.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-05-21T10:16:00.883Z",
+   "group": [
+    "ndnp/iune",
+    "university-of-illinois-at-urbana-champaign-library-urbana-il-awardee"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn89077510/1869-09-04/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869090401:0465/full/pct:3.125/0/default.jpg#h=278&w=210",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869090401:0465/full/pct:6.25/0/default.jpg#h=556&w=421",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869090401:0465/full/pct:12.5/0/default.jpg#h=1113&w=842"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "michigan",
+    "cook",
+    "hamilton",
+    "pennsylvania",
+    "cook county",
+    "ohio",
+    "wayne county",
+    "united states",
+    "philadelphia",
+    "philadelphia county",
+    "hamilton county",
+    "detroit",
+    "wayne",
+    "chicago",
+    "cincinnati",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "00332897883",
+    "1",
+    "sn89077510"
+   ],
+   "numeric_shelf_id": 186909041,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "other_title": [
+    "Workingman's advocate and anti-monopolist"
+   ],
+   "partof": [
+    "chronicling america",
+    "the workingman's advocate (chicago [ill.]) 1864-1877",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 24.249006,
+   "shelf_id": "sn89077510, 1869-09-04, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "philadelphia county",
+    "wayne",
+    "michigan",
+    "wayne county (mich.)",
+    "cook county",
+    "cook",
+    "pennsylvania",
+    "hamilton",
+    "wayne county",
+    "united states",
+    "hamilton county (ohio)",
+    "hamilton county",
+    "detroit",
+    "illinois",
+    "newspapers",
+    "philadelphia (pa.)",
+    "ohio",
+    "philadelphia",
+    "philadelphia county (pa.)",
+    "cook county (ill.)",
+    "detroit (mich.)",
+    "chicago (ill.)",
+    "labor unions",
+    "chicago",
+    "cincinnati"
+   ],
+   "timestamp": "2025-05-21T11:56:18.131Z",
+   "title": "The workingman's advocate (Chicago [Ill.]), September 4, 1869",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn89077510/1869-09-04/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn89077510/1869-09-11/ed-1/",
+    "http://www.loc.gov/resource/sn89077510/1869-09-11/ed-1/"
+   ],
+   "batch": [
+    "iune_amethyst_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "university of illinois at urbana-champaign library, urbana, il"
+   ],
+   "date": "1869-09-11",
+   "dates": [
+    "1869-09-11"
+   ],
+   "description": [
+    "Chicago [Ill.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-05-21T10:16:00.883Z",
+   "group": [
+    "ndnp/iune",
+    "university-of-illinois-at-urbana-champaign-library-urbana-il-awardee"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn89077510/1869-09-11/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869091101:0469/full/pct:3.125/0/default.jpg#h=280&w=210",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869091101:0469/full/pct:6.25/0/default.jpg#h=560&w=421",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869091101:0469/full/pct:12.5/0/default.jpg#h=1120&w=842"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "michigan",
+    "cook",
+    "hamilton",
+    "pennsylvania",
+    "cook county",
+    "ohio",
+    "wayne county",
+    "united states",
+    "philadelphia",
+    "philadelphia county",
+    "hamilton county",
+    "detroit",
+    "wayne",
+    "chicago",
+    "cincinnati",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "00332897883",
+    "1",
+    "sn89077510"
+   ],
+   "numeric_shelf_id": 186909111,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "other_title": [
+    "Workingman's advocate and anti-monopolist"
+   ],
+   "partof": [
+    "chronicling america",
+    "the workingman's advocate (chicago [ill.]) 1864-1877",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 24.249006,
+   "shelf_id": "sn89077510, 1869-09-11, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "philadelphia county",
+    "wayne",
+    "michigan",
+    "wayne county (mich.)",
+    "cook county",
+    "cook",
+    "pennsylvania",
+    "hamilton",
+    "wayne county",
+    "united states",
+    "hamilton county (ohio)",
+    "hamilton county",
+    "detroit",
+    "illinois",
+    "newspapers",
+    "philadelphia (pa.)",
+    "ohio",
+    "philadelphia",
+    "philadelphia county (pa.)",
+    "cook county (ill.)",
+    "detroit (mich.)",
+    "chicago (ill.)",
+    "labor unions",
+    "chicago",
+    "cincinnati"
+   ],
+   "timestamp": "2025-05-21T11:56:18.131Z",
+   "title": "The workingman's advocate (Chicago [Ill.]), September 11, 1869",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn89077510/1869-09-11/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn89077510/1869-09-18/ed-1/",
+    "http://www.loc.gov/resource/sn89077510/1869-09-18/ed-1/"
+   ],
+   "batch": [
+    "iune_amethyst_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "university of illinois at urbana-champaign library, urbana, il"
+   ],
+   "date": "1869-09-18",
+   "dates": [
+    "1869-09-18"
+   ],
+   "description": [
+    "Chicago [Ill.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-05-21T10:16:00.883Z",
+   "group": [
+    "ndnp/iune",
+    "university-of-illinois-at-urbana-champaign-library-urbana-il-awardee"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn89077510/1869-09-18/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869091801:0473/full/pct:3.125/0/default.jpg#h=280&w=211",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869091801:0473/full/pct:6.25/0/default.jpg#h=560&w=422",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869091801:0473/full/pct:12.5/0/default.jpg#h=1121&w=845"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "michigan",
+    "cook",
+    "hamilton",
+    "pennsylvania",
+    "cook county",
+    "ohio",
+    "wayne county",
+    "united states",
+    "philadelphia",
+    "philadelphia county",
+    "hamilton county",
+    "detroit",
+    "wayne",
+    "chicago",
+    "cincinnati",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "00332897883",
+    "1",
+    "sn89077510"
+   ],
+   "numeric_shelf_id": 186909181,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "other_title": [
+    "Workingman's advocate and anti-monopolist"
+   ],
+   "partof": [
+    "chronicling america",
+    "the workingman's advocate (chicago [ill.]) 1864-1877",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 24.249006,
+   "shelf_id": "sn89077510, 1869-09-18, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "philadelphia county",
+    "wayne",
+    "michigan",
+    "wayne county (mich.)",
+    "cook county",
+    "cook",
+    "pennsylvania",
+    "hamilton",
+    "wayne county",
+    "united states",
+    "hamilton county (ohio)",
+    "hamilton county",
+    "detroit",
+    "illinois",
+    "newspapers",
+    "philadelphia (pa.)",
+    "ohio",
+    "philadelphia",
+    "philadelphia county (pa.)",
+    "cook county (ill.)",
+    "detroit (mich.)",
+    "chicago (ill.)",
+    "labor unions",
+    "chicago",
+    "cincinnati"
+   ],
+   "timestamp": "2025-05-21T11:56:18.131Z",
+   "title": "The workingman's advocate (Chicago [Ill.]), September 18, 1869",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn89077510/1869-09-18/ed-1/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/sn89077510/1869-09-25/ed-1/",
+    "http://www.loc.gov/resource/sn89077510/1869-09-25/ed-1/"
+   ],
+   "batch": [
+    "iune_amethyst_ver01"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "university of illinois at urbana-champaign library, urbana, il"
+   ],
+   "date": "1869-09-25",
+   "dates": [
+    "1869-09-25"
+   ],
+   "description": [
+    "Chicago [Ill.]"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-05-21T10:16:00.883Z",
+   "group": [
+    "ndnp/iune",
+    "university-of-illinois-at-urbana-champaign-library-urbana-il-awardee"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/sn89077510/1869-09-25/ed-1/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869092501:0477/full/pct:3.125/0/default.jpg#h=278&w=209",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869092501:0477/full/pct:6.25/0/default.jpg#h=557&w=418",
+    "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_amethyst_ver01:data:sn89077510:00332897883:1869092501:0477/full/pct:12.5/0/default.jpg#h=1114&w=837"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "michigan",
+    "cook",
+    "hamilton",
+    "pennsylvania",
+    "cook county",
+    "ohio",
+    "wayne county",
+    "united states",
+    "philadelphia",
+    "philadelphia county",
+    "hamilton county",
+    "detroit",
+    "wayne",
+    "chicago",
+    "cincinnati",
+    "illinois"
+   ],
+   "mime_type": [
+    "image/jp2",
+    "application/pdf",
+    "text/xml",
+    "image/jpeg"
+   ],
+   "number": [
+    "00332897883",
+    "1",
+    "sn89077510"
+   ],
+   "numeric_shelf_id": 186909251,
+   "online_format": [
+    "image",
+    "pdf",
+    "online text"
+   ],
+   "original_format": [
+    "newspaper"
+   ],
+   "other_title": [
+    "Workingman's advocate and anti-monopolist"
+   ],
+   "partof": [
+    "chronicling america",
+    "the workingman's advocate (chicago [ill.]) 1864-1877",
+    "serial and government publications division"
+   ],
+   "publication_frequency": [
+    "weekly"
+   ],
+   "score": 24.249006,
+   "shelf_id": "sn89077510, 1869-09-25, Edition 1",
+   "site": [
+    "chroniclingamerica"
+   ],
+   "subject": [
+    "philadelphia county",
+    "wayne",
+    "michigan",
+    "wayne county (mich.)",
+    "cook county",
+    "cook",
+    "pennsylvania",
+    "hamilton",
+    "wayne county",
+    "united states",
+    "hamilton county (ohio)",
+    "hamilton county",
+    "detroit",
+    "illinois",
+    "newspapers",
+    "philadelphia (pa.)",
+    "ohio",
+    "philadelphia",
+    "philadelphia county (pa.)",
+    "cook county (ill.)",
+    "detroit (mich.)",
+    "chicago (ill.)",
+    "labor unions",
+    "chicago",
+    "cincinnati"
+   ],
+   "timestamp": "2025-05-21T11:56:18.131Z",
+   "title": "The workingman's advocate (Chicago [Ill.]), September 25, 1869",
+   "type": [
+    "issue"
+   ],
+   "url": "https://www.loc.gov/item/sn89077510/1869-09-25/ed-1/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 852,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008280/full/pct:12.5/0/default.jpg",
+      "width": 1218
+     },
+     {
+      "height": 1704,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008280/full/pct:25/0/default.jpg",
+      "width": 2436
+     },
+     {
+      "height": 6816,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008280/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 13628918,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008280.jp2",
+      "width": 9744
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 11979,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008280.gif",
+      "width": 214
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 199245500,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd382/g3824/g3824p/pm008280.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd382/g3824/g3824p/pm008280.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3824p.pm008280/"
+  }
+ ],
+ "timestamp": 1796654974917
+}

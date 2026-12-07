@@ -1,0 +1,1643 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 11.590811,
+   "title": "Today in History - November 2",
+   "url": "https://www.loc.gov/item/today-in-history/november-02/"
+  },
+  {
+   "score": 7.036277,
+   "title": "Lewis & Clark - Lewis & Clark and the Revealing of America",
+   "url": "https://www.loc.gov/exhibits/lewisandclark/lewis-landc.html"
+  },
+  {
+   "score": 5.868368,
+   "title": "Reason Gallery A - American Treasures of the Library of Congress",
+   "url": "https://www.loc.gov/exhibits/treasures/tr22a.html"
+  },
+  {
+   "score": 5.868368,
+   "title": "Experiencing Maps in \u201cCollecting Memories\u201d",
+   "url": "https://blogs.loc.gov/maps/2024/06/maps-in-collecting-memories/"
+  },
+  {
+   "score": 5.868368,
+   "title": "Gearing Up for a Mega Family Day on June 15th!",
+   "url": "https://blogs.loc.gov/families/2024/06/gearing-up-for-a-mega-family-day-on-june-15th/"
+  },
+  {
+   "score": 5.722442,
+   "title": "Today in History - October 20",
+   "url": "https://www.loc.gov/item/today-in-history/october-20/"
+  },
+  {
+   "score": 5.722442,
+   "title": "Today in History - August 18",
+   "url": "https://www.loc.gov/item/today-in-history/august-18/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Lewis, S., Clark, W., Harrison, S. &amp; Bradford And Inskeep. (1804) <cite>A map of Lewis and Clark's track, across the western portion of North America from the Mississippi to the Pacific Ocean: by order of the executive of the United States in , 5 & 6</cite>. [Philadelphia: Bradford and Inskeep] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/79692907/.",
+  "chicago": "Lewis, Samuel, 1753 Or, William Clark, Samuel Harrison, and  Bradford And Inskeep. <cite>A map of Lewis and Clark's track, across the western portion of North America from the Mississippi to the Pacific Ocean: by order of the executive of the United States in , 5 & 6</cite>. [Philadelphia: Bradford and Inskeep, 1804] Map. https://www.loc.gov/item/79692907/.",
+  "mla": "Lewis, Samuel, 1753 Or, et al. <cite>A map of Lewis and Clark's track, across the western portion of North America from the Mississippi to the Pacific Ocean: by order of the executive of the United States in , 5 & 6</cite>. [Philadelphia: Bradford and Inskeep, 1804] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/79692907/&gt;."
+ },
+ "item": {
+  "_version_": 1863822391690395648,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/79692907",
+   "http://www.loc.gov/item/79692907/",
+   "https://search.catalog.loc.gov/instances/7a6a68bc-8ee2-578a-9de0-855d0a9e2571",
+   "https://hdl.loc.gov/loc.gmd/g4126s.ct000028",
+   "http://www.loc.gov/resource/g4126s.ct000028/"
+  ],
+  "call_number": [
+   "G4126.S12 1814 .L4"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Lewis, Samuel, 1753 or 1754-1822",
+   "Clark, William, 1770-1838",
+   "Harrison, Samuel, 1789-1818",
+   "Bradford and Inskeep"
+  ],
+  "contributors": [
+   {
+    "bradford and inskeep": "https://www.loc.gov/search/?fa=contributor:bradford+and+inskeep&fo=json"
+   },
+   {
+    "clark, william": "https://www.loc.gov/search/?fa=contributor:clark,+william&fo=json"
+   },
+   {
+    "harrison, samuel": "https://www.loc.gov/search/?fa=contributor:harrison,+samuel&fo=json"
+   },
+   {
+    "lewis, samuel": "https://www.loc.gov/search/?fa=contributor:lewis,+samuel&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[Philadelphia : Bradford and Inskeep, 1814]"
+  ],
+  "date": "1804 d1806",
+  "description": [
+   "Relief shown by hachures. Meridian: London and Washington. From Lewis, Meriwether, History of the expedition under the command of Captains Lewis and Clark, 1814. Scale ca. 1:4,300,000. Available also through the Library of Congress Web site as a raster image. Vault AACR2"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g4126s.ct000028"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:38:52.576Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/79692907#gmd.mar",
+   "http://lccn.loc.gov/79692907#catalog-split-01"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-01",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-01"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/79692907/",
+  "iiif_manifest_url": "https://www.loc.gov/item/79692907/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000028.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000028.gif#h=150&w=327",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000028/full/pct:12.5/0/default.jpg#h=504&w=1098",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000028/full/pct:25/0/default.jpg#h=1008&w=2196"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G4126.S12 1814 .L4"
+   ],
+   "contributors": [
+    "Lewis, Samuel, 1753 or 1754-1822",
+    "Clark, William, 1770-1838",
+    "Harrison, Samuel, 1789-1818",
+    "Bradford and Inskeep"
+   ],
+   "created_published": [
+    "[Philadelphia : Bradford and Inskeep, 1814]"
+   ],
+   "date": "1804 d1806",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g4126s.ct000028"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Maps"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Northwestern States"
+   ],
+   "medium": [
+    "1 map ; 30 x 70 cm."
+   ],
+   "notes": [
+    "Relief shown by hachures.",
+    "Meridian: London and Washington.",
+    "From Lewis, Meriwether, History of the expedition under the command of Captains Lewis and Clark, 1814.",
+    "Scale ca. 1:4,300,000.",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "Vault",
+    "AACR2"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Lewis and Clark Expedition--(1804-1806)--Maps",
+    "Northwestern States--Maps",
+    "United States--Northwestern States"
+   ],
+   "title": "A map of Lewis and Clark's track, across the western portion of North America from the Mississippi to the Pacific Ocean : by order of the executive of the United States in 1804, 5 & 6"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "79692907",
+  "location": [
+   "united states",
+   "northwestern states"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "northwestern states"
+  ],
+  "locations": [
+   {
+    "northwestern states": "https://www.loc.gov/search/?fa=location:northwestern+states&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "northwestern states": "https://www.loc.gov/search/?fa=location_state:northwestern+states&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map ; 30 x 70 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Relief shown by hachures.",
+   "Meridian: London and Washington.",
+   "From Lewis, Meriwether, History of the expedition under the command of Captains Lewis and Clark, 1814.",
+   "Scale ca. 1:4,300,000.",
+   "Vault",
+   "AACR2"
+  ],
+  "number": [
+   "2013-05-01t11:02:09",
+   "79692907",
+   "2025-06-07t18:33:19"
+  ],
+  "number_lccn": [
+   "79692907"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:33:19",
+   "2013-05-01t11:02:09"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/79692907/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/79692907/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/79692907/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 84,
+    "title": "louisiana: european explorations and the louisiana purchase",
+    "url": "https://www.loc.gov/collections/louisiana-european-explorations-and-the-louisiana-purchase/?fo=json"
+   },
+   {
+    "count": 229,
+    "title": "discovery and exploration",
+    "url": "https://www.loc.gov/collections/discovery-and-exploration/?fo=json"
+   },
+   {
+    "count": 389,
+    "title": "parallel histories: spain, the united states, and the american frontier",
+    "url": "https://www.loc.gov/collections/parallel-histories-spain-the-united-states-and-the-american-frontier/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000028.gif",
+    "url": "https://www.loc.gov/resource/g4126s.ct000028/"
+   }
+  ],
+  "rights": [
+   "<p>The contents of the Library of Congress Louisiana: European Explorations and the Louisiana Purchase are in the public domain and are free to use and reuse.</p>\n<p>Credit Line: Library of Congress, Geography and Map Division, Louisiana: European Explorations and the Louisiana Purchase.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\nFor guidance about compiling full citations consult <a href=\"https://www.loc.gov/teachers/usingprimarysources/citing.html\">Citing Primary Sources</a>."
+  ],
+  "score": 17.157427,
+  "shard": "01",
+  "shelf_id": "G4126.S12 1814 .L4",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "maps",
+   "lewis and clark expedition",
+   "northwestern states",
+   "united states"
+  ],
+  "subject_headings": [
+   "Lewis and Clark Expedition--(1804-1806)--Maps",
+   "Northwestern States--Maps",
+   "United States--Northwestern States"
+  ],
+  "subjects": [
+   {
+    "lewis and clark expedition": "https://www.loc.gov/search/?fa=subject:lewis+and+clark+expedition&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "northwestern states": "https://www.loc.gov/search/?fa=subject:northwestern+states&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:19:05.234Z",
+  "title": "A map of Lewis and Clark's track, across the western portion of North America from the Mississippi to the Pacific Ocean : by order of the executive of the United States in 1804, 5 & 6",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/79692907/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2003621336",
+    "http://www.loc.gov/item/2003621336/",
+    "https://search.catalog.loc.gov/instances/6a844d7d-140b-5852-a1d2-17abc148ca0c",
+    "https://hdl.loc.gov/loc.gmd/g4126s.ct004316",
+    "http://www.loc.gov/resource/g4126s.ct004316/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "geological survey (u.s.)",
+    "lewis, samuel",
+    "harrison, samuel",
+    "clark, william"
+   ],
+   "description": [
+    "Shows facsimile of Lewis and Clark exploration map and contemporary physical map of approximately the same geographic coverage. Relief shown by hachures on facsimile map. Relief shown by shading and gradient tints on contemporary physical map. \"The original Lewis and Clark map has been digitally enhanced and prepared by the U.S. Geological Survey. Reproduced from the original held in the Library of Congress, Geography and Map Division.\" Prime meridians on facsimile map: Washington, D.C. and London. At lower right corner: Rebecca Garcia, Bruce Boman & John Kosovich. Includes text and ill. (chiefly col.). Available also through the Library of Congress Web site as a raster image. Facsimile map originally published: Philadelphia : Bradford and Inskeep, 1814."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:53.904Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2003621336/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct004316.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct004316.gif#h=117&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct004316/full/pct:12.5/0/default.jpg#h=1578&w=2029",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct004316/full/pct:25/0/default.jpg#h=3156&w=4058"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "northwestern states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-06t20:10:21.800000",
+    "2014-12-08t14:38:06",
+    "2003621336",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "geography and map division",
+    "discovery and exploration"
+   ],
+   "score": 54.318974,
+   "shelf_id": "G4126.S12 1814 .L4 2003",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps, physical",
+    "united states",
+    "lewis and clark expedition",
+    "facsimiles",
+    "maps",
+    "northwestern states"
+   ],
+   "timestamp": "2026-04-29T15:45:00.362Z",
+   "title": "Lewis and Clark, a legacy of science",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2003621336/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98687178",
+    "http://www.loc.gov/item/98687178/",
+    "https://search.catalog.loc.gov/instances/8fd6e7a4-66f7-5e1e-9846-bfbe3c80cea8",
+    "https://hdl.loc.gov/loc.gmd/g4126s.ct000071",
+    "http://www.loc.gov/resource/g4126s.ct000071/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "king, n. (nicholas)",
+    "clark, william",
+    "lewis, meriwether"
+   ],
+   "date": "1803",
+   "dates": [
+    "1803"
+   ],
+   "description": [
+    "Pen and ink. Author information provided by Prof. Donald Jackson, 1/12/1977. See also: pp. 97-103 of Allen's Passage through the garden (F592.7.A48 G&M RR) See also: Geographical review, vol. 1, p. 220, May 1916. LC Annual report, 1925, p. 85. See also: Wheat. Mapping the transmississippi West, no. 239. Available also through the Library of Congress web site as a raster image. American Treasures Exhibit, 1997."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:52.576Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98687178/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000071.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000071.gif#h=150&w=223",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000071/full/pct:12.5/0/default.jpg#h=800&w=1188",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000071/full/pct:25/0/default.jpg#h=1600&w=2376"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "northwestern states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t18:45:16.700000",
+    "2007-03-07t18:49:46",
+    "98687178",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "geography and map division",
+    "louisiana: european explorations and the louisiana purchase",
+    "catalog",
+    "parallel histories: spain, the united states, and the american frontier",
+    "discovery and exploration"
+   ],
+   "score": 52.510098,
+   "shelf_id": "G4126.S12 1803 .K5 TIL",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps, manuscript",
+    "united states",
+    "lewis and clark expedition",
+    "maps",
+    "northwestern states"
+   ],
+   "timestamp": "2026-04-29T16:31:21.687Z",
+   "title": "[Lewis and Clark map, with annotations in brown ink by Meriwether Lewis, tracing showing the Mississippi, the Missouri for a short distance above Kansas, Lakes Michigan, Superior, and Winnipeg, and the country onwards to the Pacific]",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98687178/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/79692908",
+    "http://www.loc.gov/item/79692908/",
+    "https://search.catalog.loc.gov/instances/8c82dd0d-7185-5807-b0e6-b73c6ef76b04",
+    "https://hdl.loc.gov/loc.gmd/g4126s.ct000763",
+    "http://www.loc.gov/resource/g4126s.ct000763/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "lewis, samuel",
+    "longman (firm)",
+    "clark, william",
+    "neele & son"
+   ],
+   "description": [
+    "Relief shown by hachures. Meridian: London and Washington. Scale ca. 1:4,400,000. Available also through the Library of Congress Web site as a raster image. Vault AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:53.904Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/79692908/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000763.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000763.gif#h=150&w=309",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000763/full/pct:12.5/0/default.jpg#h=521&w=1072",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000763/full/pct:25/0/default.jpg#h=1043&w=2145"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "northwestern states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t18:33:18.900000",
+    "79692908",
+    "2013-05-01t11:02:10"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "geography and map division",
+    "discovery and exploration"
+   ],
+   "score": 46.424892,
+   "shelf_id": "G4126.S12 1814 .L41",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps",
+    "lewis and clark expedition",
+    "northwestern states",
+    "united states"
+   ],
+   "timestamp": "2026-04-29T16:19:05.234Z",
+   "title": "A map of Lewis and Clark's track across the western portion of North America, from the Mississippi to the Pacific Ocean : by order of the executive of the United States in 1804, 5 & 6",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/79692908/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2003627093",
+    "http://www.loc.gov/item/2003627093/",
+    "https://search.catalog.loc.gov/instances/e72ab912-bda2-5f92-984e-2b9f853a27de",
+    "https://hdl.loc.gov/loc.gmd/g4127l.ct001114",
+    "http://www.loc.gov/resource/g4127l.ct001114/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "muhly, frank",
+    "lewis and clark trail heritage foundation",
+    "clark, william",
+    "lewis, meriwether"
+   ],
+   "date": "2003",
+   "dates": [
+    "2003"
+   ],
+   "description": [
+    "Legend includes preparation, recruitment, exploration and homecoming, Indian reservations, Louisiana Purchase boundary, and Lewis and Clark National Historic Trail. Includes historical and descriptive text about the expedition and the historic trail. Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:52.576Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-00",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-00"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2003627093/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4127/g4127l/ct001114.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4127/g4127l/ct001114.gif#h=150&w=243",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127l:ct001114/full/pct:12.5/0/default.jpg#h=490&w=794",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127l:ct001114/full/pct:25/0/default.jpg#h=981&w=1588"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "clark national historic trail",
+    "northwestern states",
+    "lewis"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2009-06-01t15:11:31",
+    "52211296",
+    "sheet",
+    "2025-06-06t20:26:33.600000",
+    "2003627093"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "geography and map division",
+    "discovery and exploration"
+   ],
+   "score": 39.040306,
+   "shelf_id": "G4127.L4 2003 .D5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "trails",
+    "lewis and clark expedition",
+    "maps",
+    "northwestern states",
+    "lewis and clark national historic trail"
+   ],
+   "timestamp": "2026-04-29T15:45:40.510Z",
+   "title": "Discovering the legacy of Lewis and Clark : bicentennial commemoration 2003-2006",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2003627093/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2002621122",
+    "http://www.loc.gov/item/2002621122/",
+    "https://search.catalog.loc.gov/instances/c5be3dc2-c62d-59ef-ba61-fa0631e920e2",
+    "https://hdl.loc.gov/loc.gmd/g4127m.ct000583",
+    "http://www.loc.gov/resource/g4127m.ct000583/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "harrison, william henry",
+    "lewis, meriwether",
+    "mackay, james",
+    "evans, john",
+    "finiels, nicolas de",
+    "clark, william"
+   ],
+   "date": "1798",
+   "dates": [
+    "1798"
+   ],
+   "description": [
+    "Date from accompanying text. Relief shown by symbols for \"Black Mountains\" or Black Hills. Based on surveys up to the Mandan-Hidatsa villages by James Mackay and John Evans. Longitudinal errors, at least in part, account for map not being drawn to scale. Prime meridian: Paris [?]. Pen-and-ink. Some pen-and-ink annotations made after 1798. Map backed with Japanese tissue paper. Accompanied by photocopy of text on mapping of de Finiels: Missouri Historical Review, vol. 81, no. 4, July 1987, p. 387-402. On verso written in pen-and-ink by William Henry Harrison but unsigned: For Captn. William Clark or Captn. Meriwether Lewis on their voyage up the Mississippi. Also on verso written in pen-and-ink: Mr. Peter Tabeau at the Ricraries. Imperfect: Stains, darkening, tears, creases, and small pieces missing. Available also through the Library of Congress Web site as a raster image. Some place names in both English and French."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:53.904Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2002621122/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4127/g4127m/ct000583.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4127/g4127m/ct000583.gif#h=150&w=184",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:12.5/0/default.jpg#h=1229&w=1506",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4127:g4127m:ct000583/full/pct:25/0/default.jpg#h=2458&w=3013"
+   ],
+   "index": 5,
+   "language": [
+    "english (translated from french)",
+    "french",
+    "english"
+   ],
+   "location": [
+    "united states",
+    "missouri river watershed"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2002621122",
+    "2007-03-07t18:45:38",
+    "2025-06-06t19:22:35.100000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "louisiana: european explorations and the louisiana purchase",
+    "geography and map division",
+    "discovery and exploration"
+   ],
+   "score": 31.858995,
+   "shelf_id": "G4127.M5 1798 .F5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps, manuscript",
+    "missouri river watershed",
+    "united states",
+    "lewis and clark expedition",
+    "early works to 1800"
+   ],
+   "timestamp": "2026-04-29T15:43:52.237Z",
+   "title": "[Map of Missouri River and vicinity from Saint Charles, Missouri, to Mandan villages of North Dakota : used by Meriwether Lewis and William Clark in their 1804 expedition up Missouri River]",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2002621122/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2004626119",
+    "http://www.loc.gov/item/2004626119/",
+    "https://search.catalog.loc.gov/instances/5be11a5e-84df-5200-8a9f-3732e7730cfa",
+    "https://hdl.loc.gov/loc.gmd/g4125.ct000762",
+    "http://www.loc.gov/resource/g4125.ct000762/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "frazer, robert"
+   ],
+   "date": "1807",
+   "dates": [
+    "1807"
+   ],
+   "description": [
+    "Relief shown pictorially. Meridians: London and Philadelphia. Ink and watercolor, sectioned in 2 and mounted on cloth. Scanned surrogate in vault available for reference. Imperfect: Mended horizontal tear across upper west section, smaller mended tear from middle of west edge, some losses on edges, spotting throughout, with dark stains in lower right corner. Available also through the Library of Congress Web site as a raster image. Exhibited: Rivers, edens, empires: Lewis & Clark and the revealing of America, Library of Congress, Washington, D.C., July 24-Nov. 29, 2003."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:52.576Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-15",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-15"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2004626119/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4125/g4125/ct000762.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4125/g4125/ct000762.gif#h=150&w=451",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4125:g4125:ct000762/full/pct:12.5/0/default.jpg#h=780&w=2345",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4125:g4125:ct000762/full/pct:25/0/default.jpg#h=1560&w=4691"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "northwestern states"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2004626119",
+    "2026-03-18t14:36:33.700000",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "catalog",
+    "geography and map division",
+    "discovery and exploration"
+   ],
+   "score": 31.452883,
+   "shelf_id": "G4126.S12 1807 .F5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "maps, manuscript",
+    "united states",
+    "lewis and clark expedition",
+    "maps",
+    "northwestern states"
+   ],
+   "timestamp": "2026-04-29T15:46:33.955Z",
+   "title": "A map of the discoveries of Capt. Lewis & Clark from the Rockey Mountain and the River Lewis to the Cap of Disappointement or the Coloumbia River at the north Pacific Ocean",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2004626119/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-01",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-01",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-00",
+   "main-catalog-split-00",
+   "catalog-split-15",
+   "main-catalog-split-15",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "paprika-rbc",
+   "catalog-split-12",
+   "main-catalog-split-12"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 22.59991455078125,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "79692907/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/79692907/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/79692907/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654742.5445583,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/01021531",
+    "http://www.loc.gov/item/01021531/",
+    "https://search.catalog.loc.gov/instances/ecc8bc46-295a-599a-aeb5-370d0a6e384b",
+    "https://hdl.loc.gov/loc.gmd/g4042mm.gct00039",
+    "http://www.loc.gov/resource/g4042mm.gct00039/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "collot, georges-henri-victor"
+   ],
+   "date": "1826",
+   "dates": [
+    "1826"
+   ],
+   "description": [
+    "List of geographical atlases in the Library of Congress, 1214 Available also through the Library of Congress Web site as a raster image. LAC snh 2019-07-08 update (1 card)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:52.576Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-13"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/01021531/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd404m/g4042m/g4042mm/gct00039/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd404m/g4042m/g4042mm/gct00039/ca000001.gif#h=206&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404m:g4042m:g4042mm:gct00039:ca000001/full/pct:12.5/0/default.jpg#h=519&w=378",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404m:g4042m:g4042mm:gct00039:ca000001/full/pct:25/0/default.jpg#h=1039&w=757"
+   ],
+   "index": 1,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "ohio river valley",
+    "united states",
+    "missouri river valley",
+    "mississippi river valley"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2024-04-04t16:04:58",
+    "2025-06-08t01:47:26.500000",
+    "01021531"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "catalog",
+    "louisiana: european explorations and the louisiana purchase",
+    "geography and map division",
+    "discovery and exploration"
+   ],
+   "score": 19.539263,
+   "shelf_id": "F353 .C71 G1375 .C6 1826",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "mississippi river valley",
+    "description and travel",
+    "united states",
+    "ohio river valley",
+    "missouri river valley",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T15:42:12.187Z",
+   "title": "Voyage dans l'Am\u00e9rique Septentrionale, ou, Description des pays arros\u00e9s par le Mississipi, l'Ohio, le Missouri et autres rivi\u00e8res affluentes : observations exactes sur le cours et les sondes de ces rivi\u00e8res, sur les villes, villages, hameaux et fermes... Avec un atlas de 36 cartes, plans, vues et figures",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/01021531/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02",
+    "http://www.loc.gov/resource/rbc.2025kislak81458648v01-02/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:6.25/0/default.jpg#h=301&w=220",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:12.5/0/default.jpg#h=602&w=440",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:25.0/0/default.jpg#h=1204&w=881",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:50.0/0/default.jpg#h=2408&w=1762",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v01-02:0006/full/pct:100.0/0/default.jpg#h=4817&w=3525"
+   ],
+   "index": 2,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "western hemisphere",
+    "latin america",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "81458648",
+    "http://www.loc.gov/resource/rbc0001.2025kislak81458648v01-02",
+    "2026-10-05t18:13:30.500000"
+   ],
+   "numeric_shelf_id": 1,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "southeast asian digital collection",
+    "geography and map division",
+    "rare book and special collections division",
+    "catalog",
+    "rare book selections",
+    "jay i. kislak collection",
+    "discovery and exploration"
+   ],
+   "score": 15.72355,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..1",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "western hemisphere",
+    "history",
+    "early works to 1800",
+    "latin america",
+    "early accounts to 1600",
+    "america",
+    "spanish",
+    "maps",
+    "to 1600",
+    "discovery and exploration"
+   ],
+   "timestamp": "2026-12-02T12:11:01.631Z",
+   "title": "[Kislak Collection, copy 2; volume 1-2] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v01-02"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04",
+    "http://www.loc.gov/resource/rbc.2025kislak81458648v03-04/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:6.25/0/default.jpg#h=301&w=225",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:12.5/0/default.jpg#h=602&w=451",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:25.0/0/default.jpg#h=1204&w=902",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:50.0/0/default.jpg#h=2408&w=1804",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2025kislak81458648v03-04:0006/full/pct:100.0/0/default.jpg#h=4817&w=3609"
+   ],
+   "index": 3,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "western hemisphere",
+    "latin america",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "81458648",
+    "http://www.loc.gov/resource/rbc0001.2025kislak81458648v03-04",
+    "2026-10-05t18:13:30.500000"
+   ],
+   "numeric_shelf_id": 2,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "southeast asian digital collection",
+    "geography and map division",
+    "rare book and special collections division",
+    "catalog",
+    "rare book selections",
+    "jay i. kislak collection",
+    "discovery and exploration"
+   ],
+   "score": 15.72355,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..2",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "western hemisphere",
+    "history",
+    "early works to 1800",
+    "latin america",
+    "early accounts to 1600",
+    "america",
+    "spanish",
+    "maps",
+    "to 1600",
+    "discovery and exploration"
+   ],
+   "timestamp": "2026-12-02T12:11:11.394Z",
+   "title": "[Kislak Collection, copy 2; volume 3-4] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/rbc.2025kislak81458648v03-04"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08",
+    "http://www.loc.gov/resource/rbc.2026kislak81458648v07-v08/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:6.25/0/default.jpg#h=294&w=211",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:12.5/0/default.jpg#h=589&w=423",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:25.0/0/default.jpg#h=1178&w=846",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:50.0/0/default.jpg#h=2356&w=1693",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v07-v08:0006/full/pct:100.0/0/default.jpg#h=4713&w=3387"
+   ],
+   "index": 4,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "western hemisphere",
+    "latin america",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "81458648",
+    "http://www.loc.gov/resource/rbc0001.2026kislak81458648v07-v08",
+    "2026-10-05t18:13:30.500000"
+   ],
+   "numeric_shelf_id": 4,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "southeast asian digital collection",
+    "geography and map division",
+    "rare book and special collections division",
+    "catalog",
+    "rare book selections",
+    "jay i. kislak collection",
+    "discovery and exploration"
+   ],
+   "score": 15.72355,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "western hemisphere",
+    "history",
+    "early works to 1800",
+    "latin america",
+    "early accounts to 1600",
+    "america",
+    "spanish",
+    "maps",
+    "to 1600",
+    "discovery and exploration"
+   ],
+   "timestamp": "2026-12-02T12:11:26.025Z",
+   "title": "[Kislak Collection, copy 2; volume 7-8] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v07-v08"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v05-v06",
+    "http://www.loc.gov/resource/rbc.2026kislak81458648v05-v06/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v05-v06",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:6.25/0/default.jpg#h=291&w=206",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:12.5/0/default.jpg#h=582&w=413",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:25.0/0/default.jpg#h=1165&w=826",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:50.0/0/default.jpg#h=2330&w=1653",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2026kislak81458648v05-v06:0006/full/pct:100.0/0/default.jpg#h=4660&w=3306"
+   ],
+   "index": 5,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "western hemisphere",
+    "latin america",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "81458648",
+    "2026-10-05t18:13:30.500000",
+    "http://www.loc.gov/resource/rbc0001.2026kislak81458648v05-v06"
+   ],
+   "numeric_shelf_id": 3,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "southeast asian digital collection",
+    "geography and map division",
+    "rare book and special collections division",
+    "catalog",
+    "rare book selections",
+    "jay i. kislak collection",
+    "discovery and exploration"
+   ],
+   "score": 15.72355,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "western hemisphere",
+    "history",
+    "early works to 1800",
+    "latin america",
+    "early accounts to 1600",
+    "america",
+    "spanish",
+    "maps",
+    "to 1600",
+    "discovery and exploration"
+   ],
+   "timestamp": "2026-12-02T12:11:18.742Z",
+   "title": "[Kislak Collection, copy 2; volume 5-6] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/rbc.2026kislak81458648v05-v06"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/item/81458648/resource/g3290m.gct00084",
+    "http://www.loc.gov/resource/g3290m.gct00084/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "herrera y tordesillas, antonio de",
+    "jay i. kislak collection (library of congress)"
+   ],
+   "date": "1601",
+   "dates": [
+    "1601"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-02T11:54:22.212Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-12",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-12",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/81458648/resource/g3290m.gct00084",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3290m/g3290m/gct00084/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3290m/g3290m/gct00084/ca000001.gif#h=224&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3290m:g3290m:gct00084:ca000001/full/pct:12.5/0/default.jpg#h=402&w=269",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3290m:g3290m:gct00084:ca000001/full/pct:25/0/default.jpg#h=804&w=539"
+   ],
+   "index": 6,
+   "language": [
+    "spanish"
+   ],
+   "location": [
+    "western hemisphere",
+    "latin america",
+    "america"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf",
+    "image/gif",
+    "image/tiff"
+   ],
+   "number": [
+    "http://www.loc.gov/resource/rbc0001.2025kislak81458648v01-02",
+    "2026-10-05t18:13:30.500000",
+    "http://www.loc.gov/resource/rbc0001.2026kislak81458648v05-v06",
+    "http://www.loc.gov/resource/rbc0001.2026kislak81458648v07-v08",
+    "81458648",
+    "http://www.loc.gov/resource/rbc0001.2025kislak81458648v03-04"
+   ],
+   "numeric_shelf_id": 5,
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "southeast asian digital collection",
+    "geography and map division",
+    "rare book and special collections division",
+    "catalog",
+    "rare book selections",
+    "jay i. kislak collection",
+    "discovery and exploration"
+   ],
+   "score": 15.72355,
+   "shelf_id": "F1411 .H6 1601 F1411 .H6 1601 Copy 2. G1100 .H4 1601 Copy 1..5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "western hemisphere",
+    "history",
+    "early works to 1800",
+    "latin america",
+    "early accounts to 1600",
+    "america",
+    "spanish",
+    "maps",
+    "to 1600",
+    "discovery and exploration"
+   ],
+   "timestamp": "2026-12-02T12:11:28.142Z",
+   "title": "[Copy 3, atlas only] Historia general de los hechos de los castellanos en las Islas i Tierra Firme del Mar Oceano,",
+   "type": [
+    "resource"
+   ],
+   "url": "https://www.loc.gov/item/81458648/resource/g3290m.gct00084"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 504,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000028/full/pct:12.5/0/default.jpg",
+      "width": 1098
+     },
+     {
+      "height": 1008,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000028/full/pct:25/0/default.jpg",
+      "width": 2196
+     },
+     {
+      "height": 4032,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000028/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 5350268,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000028.jp2",
+      "width": 8784
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 16928,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000028.gif",
+      "width": 327
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 106251452,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd412/g4126/g4126s/ct000028.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd412/g4126/g4126s/ct000028.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g4126s.ct000028/"
+  }
+ ],
+ "timestamp": 1796654765144
+}

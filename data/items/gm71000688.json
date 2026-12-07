@@ -1,0 +1,1634 @@
+{
+ "articles_and_essays": null,
+ "cite_this": {
+  "apa": "Hills, J. (1781) <cite>Plan of York Town and Gloucester in Virginia, shewing the works constructed for the defence of those posts by the Rt. Honble: Lieut. General Earl Cornwallis, with the attacks of the combined army of French and rebels under the command of the Generals Count de Rochambaud and Washington which capitulated October</cite>. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/gm71000688/.",
+  "chicago": "Hills, John. <cite>Plan of York Town and Gloucester in Virginia, shewing the works constructed for the defence of those posts by the Rt. Honble: Lieut. General Earl Cornwallis, with the attacks of the combined army of French and rebels under the command of the Generals Count de Rochambaud and Washington which capitulated October</cite>. [1781] Map. https://www.loc.gov/item/gm71000688/.",
+  "mla": "Hills, John. <cite>Plan of York Town and Gloucester in Virginia, shewing the works constructed for the defence of those posts by the Rt. Honble: Lieut. General Earl Cornwallis, with the attacks of the combined army of French and rebels under the command of the Generals Count de Rochambaud and Washington which capitulated October</cite>. [1781] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/gm71000688/&gt;."
+ },
+ "item": {
+  "_version_": 1863823470833434624,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/gm71000688",
+   "http://www.loc.gov/item/gm71000688/",
+   "https://search.catalog.loc.gov/instances/555cfc14-3633-5f1e-9dae-ca0b63eb9528",
+   "https://hdl.loc.gov/loc.gmd/g3884y.ar147300",
+   "http://www.loc.gov/resource/g3884y.ar147300/"
+  ],
+  "call_number": [
+   "G3884.Y6S3 1781 .P51"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Hills, John (Surveyor)"
+  ],
+  "contributors": [
+   {
+    "hills, john": "https://www.loc.gov/search/?fa=contributor:hills,+john&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[1781]"
+  ],
+  "date": "1781",
+  "dates": [
+   {
+    "1781": "https://www.loc.gov/search/?dates=1781/1781&fo=json"
+   }
+  ],
+  "description": [
+   "Manuscript, pen-and-ink (black and red) and watercolor. Relief shown by shading. Scale ca. 1:5,850. LC Maps of North America, 1750-1789, 1473 Available also through the Library of Congress Web site as a raster image. Conserved; 002151.9 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda Vault AACR2: 300, 651/1"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3884y.ar147300"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:39:36.285Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/gm71000688#gmd.mar",
+   "http://lccn.loc.gov/gm71000688#catalog-split-02"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-02",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-02"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/gm71000688/",
+  "iiif_manifest_url": "https://www.loc.gov/item/gm71000688/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147300.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147300.gif#h=228&w=150",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147300/full/pct:12.5/0/default.jpg#h=1386&w=913",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147300/full/pct:25/0/default.jpg#h=2773&w=1827"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3884.Y6S3 1781 .P51"
+   ],
+   "contributors": [
+    "Hills, John (Surveyor)"
+   ],
+   "created_published": [
+    "[1781]"
+   ],
+   "date": "1781",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3884y.ar147300"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Yorktown (Va.)"
+   ],
+   "medium": [
+    "1 map : hand col. ; 91 x 59 cm."
+   ],
+   "notes": [
+    "Manuscript, pen-and-ink (black and red) and watercolor.",
+    "Relief shown by shading.",
+    "Scale ca. 1:5,850.",
+    "LC Maps of North America, 1750-1789, 1473",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "Conserved; 002151.9 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+    "Vault",
+    "AACR2: 300, 651/1"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Yorktown (Va.)--History--Siege, 1781--Maps, Manuscript--Early works to 1800",
+    "United States--Virginia--Yorktown"
+   ],
+   "title": "Plan of York Town and Gloucester in Virginia, shewing the works constructed for the defence of those posts by the Rt. Honble: Lieut. General Earl Cornwallis, with the attacks of the combined army of French and rebels under the command of the Generals Count de Rochambaud and Washington which capitulated October 1781"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "gm71000688",
+  "location": [
+   "united states",
+   "yorktown",
+   "virginia"
+  ],
+  "location_city": [
+   "yorktown"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "virginia"
+  ],
+  "locations": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   },
+   {
+    "virginia": "https://www.loc.gov/search/?fa=location:virginia&fo=json"
+   },
+   {
+    "yorktown": "https://www.loc.gov/search/?fa=location:yorktown&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "yorktown": "https://www.loc.gov/search/?fa=location_city:yorktown&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "virginia": "https://www.loc.gov/search/?fa=location_state:virginia&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map : hand col. ; 91 x 59 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Manuscript, pen-and-ink (black and red) and watercolor.",
+   "Relief shown by shading.",
+   "Scale ca. 1:5,850.",
+   "LC Maps of North America, 1750-1789, 1473",
+   "Conserved; 002151.9 1976 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda",
+   "Vault",
+   "AACR2: 300, 651/1"
+  ],
+  "number": [
+   "gm71000688",
+   "2025-07-08t19:10:50.300000"
+  ],
+  "number_lccn": [
+   "gm71000688"
+  ],
+  "number_source_modified": [
+   "2025-07-08t19:10:50.300000"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/gm71000688/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/gm71000688/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/gm71000688/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 1470,
+    "title": "american revolution and its era: maps and charts of north america and the west indies, 1750-1789",
+    "url": "https://www.loc.gov/collections/american-revolutionary-war-maps/?fo=json"
+   },
+   {
+    "count": 4557,
+    "title": "military battles and campaigns",
+    "url": "https://www.loc.gov/collections/military-battles-and-campaigns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147300.gif",
+    "url": "https://www.loc.gov/resource/g3884y.ar147300/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 17.157413,
+  "shard": "01",
+  "shelf_id": "G3884.Y6S3 1781 .P51",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "history",
+   "yorktown",
+   "early works to 1800",
+   "virginia",
+   "united states",
+   "maps, manuscript",
+   "siege",
+   "yorktown (va.)"
+  ],
+  "subject_headings": [
+   "Yorktown (Va.)--History--Siege, 1781--Maps, Manuscript--Early works to 1800",
+   "United States--Virginia--Yorktown"
+  ],
+  "subjects": [
+   {
+    "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+   },
+   {
+    "history": "https://www.loc.gov/search/?fa=subject:history&fo=json"
+   },
+   {
+    "maps, manuscript": "https://www.loc.gov/search/?fa=subject:maps,+manuscript&fo=json"
+   },
+   {
+    "siege": "https://www.loc.gov/search/?fa=subject:siege&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   },
+   {
+    "virginia": "https://www.loc.gov/search/?fa=subject:virginia&fo=json"
+   },
+   {
+    "yorktown": "https://www.loc.gov/search/?fa=subject:yorktown&fo=json"
+   },
+   {
+    "yorktown (va.)": "https://www.loc.gov/search/?fa=subject:yorktown+%28va.%29&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:36:14.397Z",
+  "title": "Plan of York Town and Gloucester in Virginia, shewing the works constructed for the defence of those posts by the Rt. Honble: Lieut. General Earl Cornwallis, with the attacks of the combined army of French and rebels under the command of the Generals Count de Rochambaud and Washington which capitulated October 1781",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/gm71000688/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/gm71000687",
+    "http://www.loc.gov/item/gm71000687/",
+    "https://search.catalog.loc.gov/instances/32dd5e81-ce66-50f8-96a1-a2e50efd42e0",
+    "https://hdl.loc.gov/loc.gmd/g3884y.ct000189",
+    "http://www.loc.gov/resource/g3884y.ct000189/"
+   ],
+   "campaigns": [],
+   "date": "1781",
+   "dates": [
+    "1781"
+   ],
+   "description": [
+    "Manuscript, pen-and-ink. Depths shown by soundings. Annotated \"London, Published by Wm. Faden, Charing Cross, Novr. 26th 1781.\" Scale ca. 1:240,500. LC Maps of North America, 1750-1789, 1464 Available also through the Library of Congress Web site as a raster image. Vault AACR2: 651"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:37.178Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-01",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/gm71000687/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ct000189.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ct000189.gif#h=150&w=189",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ct000189/full/pct:12.5/0/default.jpg#h=622&w=786",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ct000189/full/pct:25/0/default.jpg#h=1245&w=1572"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "yorktown",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t18:28:36.100000",
+    "2003-10-21t14:18:29",
+    "gm71000687"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "american revolution and its era: maps and charts of north america and the west indies, 1750-1789",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 57.97954,
+   "shelf_id": "G3884.Y6S3 1781 .P5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "yorktown",
+    "early works to 1800",
+    "virginia",
+    "united states",
+    "maps, manuscript",
+    "siege",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2026-04-29T16:36:14.397Z",
+   "title": "A Plan of the entrance of Chesapeak [sic] Bay, with James and York Rivers; wherein are shewn the respective positions (in the beginning of October) 1. of the British Army commanded by Lord Cornwallis, at Gloucester and York in Virginia; 2. of the American and French forces under General Washington, 3. and of the French fleet under Count de Grasse",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/gm71000687/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/gm71000871",
+    "http://www.loc.gov/item/gm71000871/",
+    "https://search.catalog.loc.gov/instances/a6013f41-dd41-50fb-9842-eebdd95a1497",
+    "https://hdl.loc.gov/loc.gmd/g3884y.ar147500",
+    "http://www.loc.gov/resource/g3884y.ar147500/"
+   ],
+   "campaigns": [],
+   "date": "1781",
+   "dates": [
+    "1781"
+   ],
+   "description": [
+    "Manuscript, pen-and-ink and watercolor. Relief shown by shading. Includes descriptive index to military works. Scale ca. 1:134,000. LC Maps of North America, 1750-1789, 1475 Available also through the Library of Congress Web site as a raster image. Vault AACR2"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:54.578Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/gm71000871/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147500.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147500.gif#h=150&w=188",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147500/full/pct:12.5/0/default.jpg#h=703&w=883",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147500/full/pct:25/0/default.jpg#h=1407&w=1766"
+   ],
+   "index": 2,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "united states",
+    "yorktown",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t18:28:37.100000",
+    "2014-06-02t14:34:46",
+    "gm71000871"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "american revolution and its era: maps and charts of north america and the west indies, 1750-1789",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 57.97954,
+   "shelf_id": "G3884.Y6S3 1781 .Y6",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "yorktown",
+    "early works to 1800",
+    "virginia",
+    "united states",
+    "maps, manuscript",
+    "siege",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2026-04-29T16:36:14.397Z",
+   "title": "York en Virginie, 1781. Carte des environs d'York avec les attaques \u00e0 la position des Arm\u00e9es francaise et americaine devant cette place",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/gm71000871/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2007632271",
+    "http://www.loc.gov/item/2007632271/",
+    "https://search.catalog.loc.gov/instances/c6aecd5a-c17e-53b4-a7a9-0cad2d75fad2",
+    "https://hdl.loc.gov/loc.gmd/g3884y.ct001971",
+    "http://www.loc.gov/resource/g3884y.ct001971/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "crosby, e.",
+    "downae, james"
+   ],
+   "date": "1781",
+   "dates": [
+    "1781"
+   ],
+   "description": [
+    "Shows Yorktown Virginia and the York River on conical powder horn. Relief shown by hachures. Manuscript: Engraved bovine horn, shellacked. Has wooden pouring spout inserted at narrow end and wooden hinged cap inserted at wide end. Inscriptions: James Downae his horn, made by E. Crosby - 1781, A: Bowery, A: Lion, The: Elem Tree, and Mare Maid at: Sea. Includes pictorial represenations of the Moore House and gardens where Cornwallis's surrender took place, several vessels, a conventional flowering vine, and a school of fish. Housed on wooden base covered by clear plastic box casement screwed-on to base at bottom. A listing of this horn is in \"American Engraved Powder Horns\", N.Y., no. 285, 1945, p. 51. Available also through the Library of Congress Web site as a raster image. Conserved; 002219 1975 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.832Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2007632271/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ct001971.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ct001971.gif#h=392&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ct001971/full/pct:12.5/0/default.jpg#h=1683&w=643",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ct001971/full/pct:25/0/default.jpg#h=3367&w=1287"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "yorktown",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2007632271",
+    "2025-07-10t19:57:33.300000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "military battles and campaigns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 52.664032,
+   "shelf_id": "G3884.Y6S3 1781 .C7",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "moore house (yorktown, va.)",
+    "marquis",
+    "history",
+    "yorktown",
+    "powder flasks",
+    "early works to 1800",
+    "cornwallis, charles cornwallis",
+    "virginia",
+    "united states",
+    "maps, manuscript",
+    "siege",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2026-04-29T15:54:34.395Z",
+   "title": "Lord Cornwallis surrender, 1781",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2007632271/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/74692129",
+    "http://www.loc.gov/item/74692129/",
+    "https://search.catalog.loc.gov/instances/55fa06ef-be88-5e01-99de-7b4bd6193c50",
+    "https://hdl.loc.gov/loc.gmd/g3884y.ar146100",
+    "http://www.loc.gov/resource/g3884y.ar146100/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "graves, thomas graves",
+    "grasse, fran\u00e7ois joseph paul de grasse"
+   ],
+   "date": "1781",
+   "dates": [
+    "1781"
+   ],
+   "description": [
+    "Shows engagement at entrance to Chesapeake Bay. Includes text, index to positions, and list of British ships and captains. Scale ca. 1:444,000. Available also through the Library of Congress Web site as a raster image. Vault AACR2: 651/1; 651/2; 700/1"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:36.710Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-08",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-08"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/74692129/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar146100.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar146100.gif#h=150&w=201",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar146100/full/pct:12.5/0/default.jpg#h=517&w=695",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar146100/full/pct:25/0/default.jpg#h=1035&w=1390"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "yorktown",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "74692129",
+    "2012-02-24t12:18:07",
+    "2025-06-07t18:30:13.200000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "american revolution and its era: maps and charts of north america and the west indies, 1750-1789",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 51.065758,
+   "shelf_id": "G3884.Y6S3 1781 .R4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "yorktown",
+    "early works to 1800",
+    "virginia",
+    "united states",
+    "siege",
+    "revolution",
+    "participation, french",
+    "maps",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2026-04-29T16:13:54.573Z",
+   "title": "A Representation, of the sea fight, on the 5th of Sepr. 1781, between Rear Admiral Graves and the Count de Grasse",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/74692129/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/gm71002176",
+    "http://www.loc.gov/item/gm71002176/",
+    "https://search.catalog.loc.gov/instances/b3759453-97a2-5bca-a76d-360c1d75e987",
+    "https://hdl.loc.gov/loc.gmd/g3884y.ar146700",
+    "http://www.loc.gov/resource/g3884y.ar146700/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "querenet de la combe"
+   ],
+   "date": "1781",
+   "dates": [
+    "1781"
+   ],
+   "description": [
+    "\"This manuscript map in pen-and-ink and watercolor was drawn in 1781 by Querenet de la Combe, a cartographer and lieutenant colonel in the French Royal Corps of Engineers in the army of the French commander, General Rochambeau, during the Revolutionary War. The British had captured New York in September 1776. In the summer of 1781, General George Washington, commander of the Continental Army, considered an attack on New York, but he and the Comte de Rochambeau instead feigned preparations for an attack on the city while stealthily moving their troops to Yorktown, Virginia. There the British under General Charles Cornwallis (1738-1805) were forced to surrender after what proved to be the climactic battle of the Revolutionary War. The map depicts the area at which General Cornwallis established his base of operations by constructing fortifications in York (known as Yorktown after the Revolutionary War) and the peninsula of Gloucester Point during the siege of Yorktown. It shows British lines of defense, American and French parallels, troop positions, military headquarters, hospitals, and fortifications on Gloucester Point. Moore House (marked M. Moor on the map), on the York River and accessible to both sides, is where the Articles of Capitulation were drafted after the battle on October 18. They were signed by both sides the next day. The map includes references describing British redoubts and a \"Nota\" with some explanation of the map's colors. The map is oriented with north to the upper right. The scale is in toises, an old French unit measuring about 1.95 meters. The map is from the Rochambeau Collection at the Library of Congress, which consists of 40 manuscript maps, 26 printed maps, and a manuscript atlas that belonged to Jean-Baptiste-Donatien de Vimeur, comte de Rochambeau (1725-1807), commander in chief of the French expeditionary army (1780-82) during the American Revolution. Some of the maps were used by Rochambeau during the war. Dating from 1717 to 1795, the maps cover much of eastern North America, from Newfoundland and Labrador in the north to Haiti in the south. The collection includes maps of cities, maps showing Revolutionary War battles and military campaigns, and early state maps from the 1790s.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:49.412Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/gm71002176/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar146700.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar146700.gif#h=150&w=204",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar146700/full/pct:12.5/0/default.jpg#h=706&w=959",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar146700/full/pct:25/0/default.jpg#h=1413&w=1918"
+   ],
+   "index": 5,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "united states",
+    "yorktown",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-07-14t10:55:01",
+    "2025-06-07t18:28:55.200000",
+    "gm71002176"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "rochambeau map collection",
+    "france in america",
+    "military battles and campaigns",
+    "american revolution and its era: maps and charts of north america and the west indies, 1750-1789",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 51.065758,
+   "shelf_id": "G3884.Y6S3 1781 .Q41",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "yorktown",
+    "early works to 1800",
+    "virginia",
+    "united states",
+    "siege",
+    "manuscript maps",
+    "maps",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2026-04-29T16:36:27.580Z",
+   "title": "Siege d'York, 1781. Plan d'York en Virginie avec les attaques et les campemens de l'Arm\u00e9e combin\u00e9e de France et d'Am\u00e9rique",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/gm71002176/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/gm71002364",
+    "http://www.loc.gov/item/gm71002364/",
+    "https://search.catalog.loc.gov/instances/4bd00e43-4ec7-5b9b-97b3-95b19a04596a",
+    "https://hdl.loc.gov/loc.gmd/g3884y.ar146200",
+    "http://www.loc.gov/resource/g3884y.ar146200/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "esnauts et rapilly"
+   ],
+   "date": "1781",
+   "dates": [
+    "1781"
+   ],
+   "description": [
+    "Hand colored. Relief shown by hachures. Situation of the fleets shown pictorially. Scale ca. 1:215,000. LC Maps of North America, 1750-1789, 1462 Available also through the Library of Congress Web site as a raster image. Vault AACR2: 651/1"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:51.159Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/gm71002364/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar146200.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar146200.gif#h=150&w=192",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar146200/full/pct:12.5/0/default.jpg#h=684&w=874",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar146200/full/pct:25/0/default.jpg#h=1368&w=1749"
+   ],
+   "index": 6,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "united states",
+    "yorktown",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "gm71002364",
+    "2025-06-07t18:28:55.900000",
+    "2006-03-29t12:37:16"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "military battles and campaigns",
+    "american revolution and its era: maps and charts of north america and the west indies, 1750-1789",
+    "geography and map division",
+    "catalog"
+   ],
+   "score": 51.065758,
+   "shelf_id": "G3884.Y6S3 1781 .E8",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "yorktown",
+    "early works to 1800",
+    "virginia",
+    "united states",
+    "siege",
+    "maps",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2026-04-29T16:36:40.909Z",
+   "title": "Carte de la partie de la Virginie ou l'arm\u00e9e combin\u00e9e de France & des \u00c9tats-Unis de l'Am\u00e9rique a fait prisonni\u00e8re l'Arm\u00e9e anglaise command\u00e9e par Lord Cornwallis le 19 octobre. 1781, avec le plan de l'attaque d'York-town & de Glocester",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/gm71002364/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-02",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-02",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-14",
+   "main-catalog-split-14",
+   "catalog-split-08",
+   "main-catalog-split-08",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "cph",
+   "miscellaneous-items-high-demand",
+   "main-catalog",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "pga",
+   "catalog-split-06",
+   "popular-graphic-arts",
+   "main-catalog-split-06",
+   "catalog-split-07",
+   "main-catalog-split-07"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 5.275633811950684,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "gm71000688/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/gm71000688/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/gm71000688/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654867.2321448,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2004671451/",
+    "http://www.loc.gov/item/2004671451/",
+    "http://www.loc.gov/pictures/item/2004671451/",
+    "https://www.loc.gov/pictures/collection/cph/item/2004671451/",
+    "http://www.loc.gov/pictures/collection/cph/item/2004671451/",
+    "http://www.loc.gov/resource/cph.3a39933/",
+    "http://lccn.loc.gov/2004671451",
+    "https://hdl.loc.gov/loc.pnp/cph.3a39933"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ponce, nicolas",
+    "lebarbier, jean jacques fran\u00e7ois",
+    "godefroy, fran\u00e7ois"
+   ],
+   "date": "1784-01-01",
+   "dates": [
+    "1784"
+   ],
+   "description": [
+    "1 print : etching and engraving. | Print shows the surrender of the British Army at Yorktown on October 19th 1781, with Comte de Rochambeau directing British General Charles O'Hara to present Cornwallis's sword to General George Washington; includes text."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-25T02:30:56.544Z",
+   "group": [
+    "cph",
+    "catalog-split-14",
+    "catalog",
+    "miscellaneous-items-high-demand",
+    "main-catalog-split-14",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2004671451/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a39000/3a39900/3a39933_150px.jpg#h=140&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a39000/3a39900/3a39933t.gif#h=140&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a39000/3a39900/3a39933r.jpg#h=596&w=640"
+   ],
+   "index": 1,
+   "language": [
+    "english",
+    "french"
+   ],
+   "location": [
+    "yorktown",
+    "united states",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2017-06-13t11:16:31",
+    "http://www.loc.gov/item/13584253",
+    "2004671451"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "rare book and special collections division",
+    "prints and photographs division",
+    "miscellaneous items in high demand",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 32.911594,
+   "shelf_id": "Illus. in E209 .P65 [Rare Book RR] Copy 3",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "history",
+    "o'hara, charles",
+    "cornwallis, charles cornwallis",
+    "virginia",
+    "rochambeau, jean-baptiste-donatien de vimeur",
+    "washington, george",
+    "intaglio prints",
+    "conjectural works",
+    "revolution",
+    "yorktown (va.)",
+    "lincoln, benjamin",
+    "marquis",
+    "surrenders",
+    "british",
+    "yorktown",
+    "comte de",
+    "siege",
+    "book illustrations",
+    "united states",
+    "military personnel"
+   ],
+   "timestamp": "2022-05-02T00:49:07.315Z",
+   "title": "Reddition de l'arm\u00e9e du Lord Cornwalis",
+   "url": "https://www.loc.gov/item/2004671451/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2004671450/",
+    "http://www.loc.gov/item/2004671450/",
+    "http://www.loc.gov/pictures/item/2004671450/",
+    "https://www.loc.gov/pictures/collection/cph/item/2004671450/",
+    "http://www.loc.gov/pictures/collection/cph/item/2004671450/",
+    "http://www.loc.gov/resource/cph.3a39934/",
+    "http://lccn.loc.gov/2004671450",
+    "https://hdl.loc.gov/loc.pnp/cph.3a39934"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ponce, nicolas",
+    "godefroy, fran\u00e7ois"
+   ],
+   "date": "1784-01-01",
+   "dates": [
+    "1784"
+   ],
+   "description": [
+    "1 drawing : wash. | Wash drawing (reverse of printed versions) shows the surrender of Lord Cornwallis at Yorktown, Virginia."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-08-26T01:38:27.607Z",
+   "group": [
+    "cph",
+    "catalog-split-13",
+    "catalog",
+    "miscellaneous-items-high-demand",
+    "main-catalog-split-13",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2004671450/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a39000/3a39900/3a39934_150px.jpg#h=111&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a39000/3a39900/3a39934t.gif#h=111&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a39000/3a39900/3a39934r.jpg#h=475&w=640"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "yorktown",
+    "united states",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2004671450",
+    "http://www.loc.gov/item/13584178",
+    "2005-06-01t08:22:59"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "rare book and special collections division",
+    "prints and photographs division",
+    "miscellaneous items in high demand",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 32.911594,
+   "shelf_id": "Illus. in E209 .P65 [Rare Book RR] Copy 3",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "marquis",
+    "surrenders",
+    "british",
+    "yorktown",
+    "history",
+    "cornwallis, charles cornwallis",
+    "virginia",
+    "united states",
+    "book illustrations",
+    "drawings",
+    "siege",
+    "revolution",
+    "yorktown (va.)",
+    "conjectural works"
+   ],
+   "timestamp": "2022-05-02T00:49:07.315Z",
+   "title": "[Surrender of Cornwallis at Yorktown]",
+   "url": "https://www.loc.gov/item/2004671450/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2002695770/",
+    "http://www.loc.gov/item/2002695770/",
+    "http://www.loc.gov/pictures/item/2002695770/",
+    "https://www.loc.gov/pictures/collection/pga/item/2002695770/",
+    "http://www.loc.gov/pictures/collection/pga/item/2002695770/",
+    "http://www.loc.gov/resource/ds.00687/",
+    "http://www.loc.gov/resource/cph.3b50926/",
+    "http://www.loc.gov/resource/cph.3a06941/",
+    "http://lccn.loc.gov/2002695770",
+    "https://hdl.loc.gov/loc.pnp/cph.3b50926",
+    "https://hdl.loc.gov/loc.pnp/ds.00687",
+    "https://hdl.loc.gov/loc.pnp/cph.3a06941"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "n. currier (firm)"
+   ],
+   "date": "1846-01-01",
+   "dates": [
+    "1846"
+   ],
+   "description": [
+    "1 print : lithograph, hand-colored. | Print shows Major General O'Hara, surrounded by French and American soldiers handing his sword in surrender to General Lincoln."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-06-28T22:07:07.980Z",
+   "group": [
+    "pga",
+    "catalog-split-06",
+    "catalog",
+    "popular-graphic-arts",
+    "main-catalog-split-06",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2002695770/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/ds/00600/00687_150px.jpg#h=119&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/ds/00600/00687r.jpg#h=510&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/ds/00600/00687v.jpg#h=815&w=1024"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "yorktown",
+    "united states",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2002695770",
+    "2011-05-10t14:25:33",
+    "http://www.loc.gov/item/2002695770",
+    "http://www.loc.gov/item/12632747"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 32.911594,
+   "shelf_id": "PGA - Currier & Ives--Surrender of Cornwallis:... (A size) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "lithographs",
+    "surrenders",
+    "british",
+    "yorktown",
+    "history",
+    "hand-colored",
+    "campaigns & battles",
+    "virginia",
+    "united states",
+    "siege",
+    "revolution",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2022-04-30T22:41:25.221Z",
+   "title": "Surrender of Cornwallis: at York-Town Va. Oct. 1781",
+   "url": "https://www.loc.gov/item/2002695770/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2002695775/",
+    "http://www.loc.gov/item/2002695775/",
+    "http://www.loc.gov/pictures/item/2002695775/",
+    "https://www.loc.gov/pictures/collection/pga/item/2002695775/",
+    "http://www.loc.gov/pictures/collection/pga/item/2002695775/",
+    "http://www.loc.gov/resource/pga.00927/",
+    "http://www.loc.gov/resource/cph.3a05997/",
+    "http://lccn.loc.gov/2002695775",
+    "https://hdl.loc.gov/loc.pnp/cph.3a05997",
+    "https://hdl.loc.gov/loc.pnp/pga.00927"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "n. currier (firm)"
+   ],
+   "date": "1852-01-01",
+   "dates": [
+    "1852"
+   ],
+   "description": [
+    "1 print : lithograph. | Print shows British officers walking next to General Lincoln between lines of American and French soldiers."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-06-28T21:32:43.969Z",
+   "group": [
+    "pga",
+    "catalog-split-11",
+    "catalog",
+    "popular-graphic-arts",
+    "main-catalog-split-11",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2002695775/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00900/00927_150px.jpg#h=110&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00900/00927t.gif#h=110&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00900/00927r.jpg#h=468&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00900/00927v.jpg#h=749&w=1024"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "yorktown",
+    "united states",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/2002695775",
+    "http://www.loc.gov/item/12632799",
+    "2007-07-25t17:19:02",
+    "2002695775"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 32.911594,
+   "shelf_id": "PGA - Currier & Ives--Surrender of Lord Cornwallis... (D size) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "lithographs",
+    "surrenders",
+    "british",
+    "yorktown",
+    "history",
+    "campaigns & battles",
+    "virginia",
+    "united states",
+    "siege",
+    "revolution",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2022-04-30T22:41:25.221Z",
+   "title": "Surrender of Lord Cornwallis at Yorktown Va. Oct. 19th. 1781",
+   "url": "https://www.loc.gov/item/2002695775/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2003666439/",
+    "http://www.loc.gov/item/2003666439/",
+    "http://www.loc.gov/pictures/item/2003666439/",
+    "https://www.loc.gov/pictures/collection/pga/item/2003666439/",
+    "http://www.loc.gov/pictures/collection/pga/item/2003666439/",
+    "http://www.loc.gov/resource/pga.00458/",
+    "http://lccn.loc.gov/2003666439",
+    "https://hdl.loc.gov/loc.pnp/pga.00458"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "campbell, a. gilchrist"
+   ],
+   "date": "1881-01-01",
+   "dates": [
+    "1881"
+   ],
+   "description": [
+    "1 print : etching with engraving."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-06-28T21:39:39.141Z",
+   "group": [
+    "pga",
+    "catalog-split-07",
+    "catalog",
+    "popular-graphic-arts",
+    "main-catalog-split-07",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2003666439/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00400/00458_150px.jpg#h=112&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00400/00458t.gif#h=112&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00400/00458r.jpg#h=476&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/00400/00458v.jpg#h=761&w=1024"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "yorktown",
+    "united states",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2013-04-15t18:15:04",
+    "http://www.loc.gov/item/13187466",
+    "2003666439"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 32.911594,
+   "shelf_id": "PGA - Campbell--Dawn of peace... (D size) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "surrenders",
+    "british",
+    "yorktown",
+    "history",
+    "virginia",
+    "united states",
+    "siege",
+    "revolution",
+    "washington, george",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2022-04-30T23:13:08.736Z",
+   "title": "The dawn of peace. Morning of the surrender of Yorktown",
+   "url": "https://www.loc.gov/item/2003666439/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2003670164/",
+    "http://www.loc.gov/item/2003670164/",
+    "http://www.loc.gov/pictures/item/2003670164/",
+    "https://www.loc.gov/pictures/collection/pga/item/2003670164/",
+    "http://www.loc.gov/pictures/collection/pga/item/2003670164/",
+    "http://www.loc.gov/resource/pga.07259/",
+    "http://www.loc.gov/resource/cph.3a36562/",
+    "http://lccn.loc.gov/2003670164",
+    "https://hdl.loc.gov/loc.pnp/cph.3a36562",
+    "https://hdl.loc.gov/loc.pnp/pga.07259"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "k\u00fchn, gustav"
+   ],
+   "date": "1861-01-01",
+   "dates": [
+    "1861"
+   ],
+   "description": [
+    "1 print : hand-colored lithograph ; sheet 33.4 x 41.8 cm, on paper mount 34.8 x 42.5 cm. | Print shows American soldiers on the left, attacking British and German soldiers on the right, during the siege of Yorktown, Virginia. Includes lengthy text below title."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-06-28T23:46:32.710Z",
+   "group": [
+    "pga",
+    "catalog-split-13",
+    "catalog",
+    "popular-graphic-arts",
+    "main-catalog-split-13",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2003670164/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/pga/07200/07259_150px.jpg#h=124&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/07200/07259r.jpg#h=527&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/pga/07200/07259v.jpg#h=844&w=1024"
+   ],
+   "index": 6,
+   "language": [
+    "german",
+    "english"
+   ],
+   "location": [
+    "yorktown",
+    "united states",
+    "virginia"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/13182331",
+    "2018-01-26t12:08:07",
+    "2003670164",
+    "sheet"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "popular graphic arts",
+    "catalog",
+    "prints & photographs online catalog (library of congress)"
+   ],
+   "score": 32.911594,
+   "shelf_id": "PGA - K\u00fchn (G.)--Wiedereroberung von York-town (B size) [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "lithographs",
+    "history",
+    "yorktown",
+    "hand-colored",
+    "campaigns & battles",
+    "virginia",
+    "united states",
+    "picture sheets (broadsides)",
+    "siege",
+    "revolution",
+    "german",
+    "yorktown (va.)"
+   ],
+   "timestamp": "2022-04-30T23:17:37.770Z",
+   "title": "Wiedereroberung von York-town",
+   "url": "https://www.loc.gov/item/2003670164/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1386,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147300/full/pct:12.5/0/default.jpg",
+      "width": 913
+     },
+     {
+      "height": 2773,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147300/full/pct:25/0/default.jpg",
+      "width": 1827
+     },
+     {
+      "height": 11094,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147300/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 12258242,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147300.jp2",
+      "width": 7308
+     },
+     {
+      "height": 228,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 12182,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147300.gif",
+      "width": 150
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 243270396,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd388/g3884/g3884y/ar147300.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd388/g3884/g3884y/ar147300.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3884y.ar147300/"
+  }
+ ],
+ "timestamp": 1796654872508
+}

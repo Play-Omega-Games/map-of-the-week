@@ -1,0 +1,1742 @@
+{
+ "meta": {
+  "plan": "Map of the Week",
+  "shelf": "Story Shelf",
+  "ages": "7 to 12",
+  "weeks": 24,
+  "themes": {
+   "us": "US history",
+   "world": "World exploration",
+   "cities": "Cities"
+  },
+  "length": {
+   "quick": {
+    "minutes": 5,
+    "find_its": 3,
+    "challenge": false
+   },
+   "full": {
+    "minutes": 10,
+    "find_its": 5,
+    "challenge": "10 to 12 only"
+   }
+  },
+  "rights_note": "Map images: Library of Congress, Geography and Map Division and World Digital Library collections. Each map's rights statement and item link are listed with it.",
+  "sources": "Maps from the Library of Congress, each with no Rights Advisory and a free-to-use rights statement. Then-and-now notes link to their sources.",
+  "next_shelf": {
+   "heading": "Next shelf",
+   "picks": [
+    {
+     "name": "Story of America",
+     "why": "America's story read aloud, a few minutes a night.",
+     "url": "https://x.ai/bot/xkJs5oOBYvS1yMpIlFvwa"
+    },
+    {
+     "name": "100 Years Ago Today",
+     "why": "A real newspaper page from 100 years ago, every day.",
+     "url": "https://x.ai/bot/5QXnAseS4QUrUnawaXEei"
+    }
+   ]
+  },
+  "contact": "Questions or ideas? Contact Omega Games at john@playomega.games.",
+  "license": "Plan text CC0 1.0. Map images are from the Library of Congress; see each map's rights statement."
+ },
+ "maps": [
+  {
+   "id": "motw-01",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Lewis and Clark's Track",
+   "year": "1814",
+   "maker": "Samuel Lewis and William Clark",
+   "intro": "This map shows the track of the Lewis and Clark expedition across the western part of North America, from the Mississippi River to the Pacific Ocean. It was made by order of the United States government.",
+   "care": null,
+   "loc_id": "79692907",
+   "item_url": "https://www.loc.gov/item/79692907/",
+   "record_title": "A map of Lewis and Clark's track, across the western portion of North America from the Mississippi to the Pacific Ocean : by order of the executive of the United States in 1804, 5 & 6",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd412:g4126:g4126s:ct000028/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The contents of the Library of Congress Louisiana: European Explorations and the Louisiana Purchase are in the public domain and are free to use and reuse.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/79692907/"
+   },
+   "find_its": [
+    {
+     "find": "The words Pacific Ocean",
+     "hint": "Look along the far left edge. The words run up and down.",
+     "place": "Pacific Ocean"
+    },
+    {
+     "find": "Lake Superior",
+     "hint": "Top right corner: a big lake with its name written inside it.",
+     "place": "Lake Superior"
+    },
+    {
+     "find": "The title",
+     "hint": "Bottom left, in curly letters: A Map of Lewis and Clark's Track.",
+     "place": null
+    },
+    {
+     "find": "The mountains",
+     "hint": "Left of the middle: long dark ridges running top to bottom, like caterpillars. These are the Rocky Mountains.",
+     "place": "Rocky Mountains"
+    },
+    {
+     "find": "The Columbia River",
+     "hint": "Near the left side: the river that runs west into the Pacific Ocean.",
+     "place": "Columbia River"
+    }
+   ],
+   "challenge": {
+    "find": "Lake of the Woods",
+    "hint": "Along the top, to the left of Lake Superior: a small lake with a long name.",
+    "place": "Lake of the Woods"
+   },
+   "skills": {
+    "skill": "relief",
+    "question": "How did the mapmaker show the mountains?",
+    "choices": [
+     "Red dots",
+     "Tiny triangles",
+     "Shaded ridge lines"
+    ],
+    "answer": "Shaded ridge lines",
+    "why": "Old maps drew mountains as shaded ridges, so you can see where the land rises without any color."
+   },
+   "then_now": {
+    "then": "The expedition's track crosses the whole West on this map.",
+    "now": "Today the Lewis and Clark National Historic Trail winds nearly 4,900 miles from Pittsburgh, Pennsylvania, to the Pacific Ocean.",
+    "source_url": "https://www.nps.gov/lecl/index.htm",
+    "check": [
+     "4,900 miles",
+     "Pittsburgh"
+    ]
+   }
+  },
+  {
+   "id": "motw-02",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "Waldseemüller's World Map",
+   "year": "1507",
+   "maker": "Martin Waldseemüller",
+   "intro": "Martin Waldseemüller made this map in 1507 and named the new lands America, after the explorer Amerigo Vespucci. It was the first map to show the Pacific as a separate ocean.",
+   "care": null,
+   "loc_id": "2003626426",
+   "item_url": "https://www.loc.gov/item/2003626426/",
+   "record_title": "Universalis cosmographia secundum Ptholomaei traditionem et Americi Vespucii alioru[m]que lustrationes",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct000725C/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/2003626426/"
+   },
+   "find_its": [
+    {
+     "find": "The word America",
+     "hint": "Left side, low down, on the long land that is South America today.",
+     "place": "South America"
+    },
+    {
+     "find": "Two small globes",
+     "hint": "Top middle: two little round maps side by side.",
+     "place": null
+    },
+    {
+     "find": "Amerigo Vespucci",
+     "hint": "Top, right of the globes: a man holding a tool, with his name above him.",
+     "place": null
+    },
+    {
+     "find": "Ptolemy",
+     "hint": "Top, left of the globes: the old geographer with a book.",
+     "place": null
+    },
+    {
+     "find": "Africa",
+     "hint": "Bottom middle: the big land that comes to a point at the bottom.",
+     "place": "Africa"
+    }
+   ],
+   "challenge": {
+    "find": "A ship",
+    "hint": "Lower left, out in the sea.",
+    "place": null
+   },
+   "skills": {
+    "skill": "projection",
+    "question": "Why is this map shaped like a big curved heart?",
+    "choices": [
+     "People thought the world was heart shaped",
+     "To show the round world on flat paper",
+     "The paper was cut that way"
+    ],
+    "answer": "To show the round world on flat paper",
+    "why": "A round Earth never lies flat. Mapmakers stretch and curve it, and each way is called a projection."
+   },
+   "then_now": {
+    "then": "Experts believe about 1,000 copies of this map were printed.",
+    "now": "Today this is the only known surviving copy of the first edition, and it is at the Library of Congress.",
+    "source_url": "https://www.loc.gov/item/2003626426/",
+    "check": [
+     "only known surviving copy",
+     "1,000 copies"
+    ]
+   }
+  },
+  {
+   "id": "motw-03",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "The City of New York",
+   "year": "1876",
+   "maker": "Currier & Ives",
+   "intro": "This bird's-eye view looks down on New York City in 1876, as if you were flying above the harbor.",
+   "care": null,
+   "loc_id": "75694810",
+   "item_url": "https://www.loc.gov/item/75694810/",
+   "record_title": "The city of New York",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:pm005970/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75694810/"
+   },
+   "find_its": [
+    {
+     "find": "The big bridge",
+     "hint": "Right side: the tall bridge with two towers. It is the Brooklyn Bridge.",
+     "place": "Brooklyn Bridge"
+    },
+    {
+     "find": "Castle Garden",
+     "hint": "Bottom left: the round red building at the tip of the city.",
+     "place": "Castle Garden"
+    },
+    {
+     "find": "Steamboats",
+     "hint": "Bottom left: big white paddle boats.",
+     "place": null
+    },
+    {
+     "find": "The Hudson River",
+     "hint": "Left side of the city.",
+     "place": "Hudson River"
+    },
+    {
+     "find": "The East River",
+     "hint": "Right side of the city, under the bridge.",
+     "place": "East River"
+    }
+   ],
+   "challenge": {
+    "find": "A ship with three masts",
+    "hint": "Bottom middle: white sails.",
+    "place": null
+   },
+   "skills": {
+    "skill": "bird's-eye view",
+    "question": "This picture looks down on the city like a bird flying overhead. What is it called?",
+    "choices": [
+     "A bird's-eye view",
+     "A street map",
+     "A globe"
+    ],
+    "answer": "A bird's-eye view",
+    "why": "Artists drew bird's-eye views by walking the streets and imagining them from above."
+   },
+   "then_now": {
+    "then": "In 1876 the bridge was still being built, so the artist drew how it would look.",
+    "now": "Construction of the Brooklyn Bridge began in 1869 and was completed in 1883.",
+    "source_url": "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml",
+    "check": [
+     "completed in 1883"
+    ]
+   }
+  },
+  {
+   "id": "motw-04",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Plan of the City of Washington",
+   "year": "1792",
+   "maker": "from Pierre Charles L'Enfant's plan, engraved by Thackara & Vallance",
+   "intro": "This is a plan for a new capital city for the United States. President George Washington asked Pierre L'Enfant to design it.",
+   "care": null,
+   "loc_id": "88694159",
+   "item_url": "https://www.loc.gov/item/88694159/",
+   "record_title": "Plan of the city of Washington",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct000509/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/88694159/"
+   },
+   "find_its": [
+    {
+     "find": "The Potomac River",
+     "hint": "Lower left: the wide river with its name in big letters.",
+     "place": "Potomac River"
+    },
+    {
+     "find": "The Eastern Branch",
+     "hint": "Lower right: the second river, joining the Potomac.",
+     "place": "Eastern Branch (Anacostia River)"
+    },
+    {
+     "find": "George Town",
+     "hint": "Top left: a little box with the town's name in it.",
+     "place": "Georgetown"
+    },
+    {
+     "find": "The compass rose",
+     "hint": "Lower left, above the writing: a star with a fleur-de-lis on top pointing north.",
+     "place": null
+    },
+    {
+     "find": "The Capitol",
+     "hint": "In the middle, where many streets meet like the spokes of a wheel.",
+     "place": "U.S. Capitol"
+    }
+   ],
+   "challenge": {
+    "find": "The line Lat. Capitol 38:53 N",
+    "hint": "Under the compass rose: it tells how far north the Capitol is.",
+    "place": null
+   },
+   "skills": {
+    "skill": "latitude",
+    "question": "The map says Lat. Capitol 38:53 N. What does that tell you?",
+    "choices": [
+     "How tall the Capitol is",
+     "When the Capitol was built",
+     "How far north the Capitol is"
+    ],
+    "answer": "How far north the Capitol is",
+    "why": "Latitude measures how far north or south of the equator a place is. Every place has its own number."
+   },
+   "then_now": {
+    "then": "The plan leaves a long open strip between the Capitol and the President's House.",
+    "now": "Today the open spaces of the National Mall, which L'Enfant's plan imagined, are cared for by the National Park Service.",
+    "source_url": "https://www.nps.gov/nama/learn/historyculture/index.htm",
+    "check": [
+     "L'Enfant"
+    ]
+   }
+  },
+  {
+   "id": "motw-05",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "Battista Agnese's World Map",
+   "year": "about 1544",
+   "maker": "Battista Agnese, painted by hand in Venice",
+   "intro": "Battista Agnese painted this world map by hand, with gold and silver, about 50 years after Columbus sailed in 1492. It shows Magellan's voyage around the world.",
+   "care": null,
+   "loc_id": "98687206",
+   "item_url": "https://www.loc.gov/resource/gmdatlases.98687206/?sp=15",
+   "record_title": "[Portolan atlas of 9 charts and a world map, etc.]",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000015/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The materials in Parallel Histories: Spain, the United States, and the American Frontier are in the public domain and are free to use and reuse.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/98687206/"
+   },
+   "find_its": [
+    {
+     "find": "The wind heads",
+     "hint": "All around the edge: faces in blue and gold clouds, blowing wind.",
+     "place": null
+    },
+    {
+     "find": "Magellan's route",
+     "hint": "A thin dark line that goes all the way around the world.",
+     "place": null
+    },
+    {
+     "find": "The Cape of Good Hope",
+     "hint": "The bottom tip of Africa, labeled C. de Bona Speranza.",
+     "place": "Cape of Good Hope"
+    },
+    {
+     "find": "The equator",
+     "hint": "The line across the middle, labeled Aequinoctialis.",
+     "place": "Equator"
+    },
+    {
+     "find": "The Red Sea",
+     "hint": "Northeast Africa: a narrow sea painted red.",
+     "place": "Red Sea"
+    }
+   ],
+   "challenge": {
+    "find": "The gold route across Panama",
+    "hint": "A line that crosses the thin land between North and South America.",
+    "place": "Isthmus of Panama"
+   },
+   "skills": {
+    "skill": "directions",
+    "question": "The wind heads stand for winds from twelve directions. What do we use instead today?",
+    "choices": [
+     "Nothing at all",
+     "Compass directions like north and east",
+     "Only weather apps"
+    ],
+    "answer": "Compass directions like north and east",
+    "why": "Our compass directions grew out of these old named winds."
+   },
+   "then_now": {
+    "then": "The faces around this map stand for the twelve classical winds.",
+    "now": "Modern compass directions grew out of those twelve-point winds.",
+    "source_url": "https://www.loc.gov/item/98687206/",
+    "check": [
+     "twelve-point winds"
+    ]
+   }
+  },
+  {
+   "id": "motw-06",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "The City of San Francisco",
+   "year": "1878",
+   "maker": "Currier & Ives",
+   "intro": "This bird's-eye view of San Francisco looks from the bay toward the south-west.",
+   "care": null,
+   "loc_id": "75693104",
+   "item_url": "https://www.loc.gov/item/75693104/",
+   "record_title": "The city of San Francisco. Birds eye view from the bay looking south-west",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:pm000371/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75693104/"
+   },
+   "find_its": [
+    {
+     "find": "A steamship with smoke",
+     "hint": "Bottom of the picture, out on the bay.",
+     "place": null
+    },
+    {
+     "find": "A ship with three tall masts",
+     "hint": "Lower right, on the bay.",
+     "place": null
+    },
+    {
+     "find": "A round cove",
+     "hint": "Left side: a round bay with a long curving pier.",
+     "place": null
+    },
+    {
+     "find": "The title",
+     "hint": "Bottom: THE CITY OF SAN FRANCISCO.",
+     "place": null
+    },
+    {
+     "find": "The hills",
+     "hint": "At the back of the picture, behind the city.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "The words Pacific Ocean",
+    "hint": "In the row of tiny labels under the picture.",
+    "place": "Pacific Ocean"
+   },
+   "skills": {
+    "skill": "orientation",
+    "question": "The title says looking south-west. Which way is the back of the picture?",
+    "choices": [
+     "South-west",
+     "North",
+     "East"
+    ],
+    "answer": "South-west",
+    "why": "A view's title often tells you which way the artist was facing."
+   },
+   "then_now": {
+    "then": "No bridges cross the water in this 1878 view.",
+    "now": "The Golden Gate Bridge opened to the public on May 27, 1937.",
+    "source_url": "https://www.loc.gov/item/today-in-history/may-27/",
+    "check": [
+     "Golden Gate",
+     "May 27",
+     "1937"
+    ]
+   }
+  },
+  {
+   "id": "motw-07",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Plan of York Town and Gloucester",
+   "year": "1781",
+   "maker": "John Hills, a British surveyor, drawn by hand",
+   "intro": "A British surveyor drew this map by hand in 1781. It shows York Town and Gloucester in Virginia, where the armies of Washington and Rochambeau surrounded the British army of General Cornwallis.",
+   "care": "This map shows a battle. The game sticks to the river, the land and the map tools.",
+   "loc_id": "gm71000688",
+   "item_url": "https://www.loc.gov/item/gm71000688/",
+   "record_title": "Plan of York Town and Gloucester in Virginia, shewing the works constructed for the defence of those posts by the Rt. Honble: Lieut. General Earl Cornwallis, with the attacks of the combined army of French and rebels under the command of the Generals Count de Rochambaud and Washington which capitulated October 1781",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd388:g3884:g3884y:ar147300/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/gm71000688/"
+   },
+   "find_its": [
+    {
+     "find": "The York River",
+     "hint": "In the middle: the words YORK and RIVER, written far apart across the water.",
+     "place": "York River"
+    },
+    {
+     "find": "Gloucester Point",
+     "hint": "Top of the map: the point of land poking into the river.",
+     "place": "Gloucester Point"
+    },
+    {
+     "find": "The north arrow",
+     "hint": "Right side: a red fleur-de-lis on top of a long line.",
+     "place": null
+    },
+    {
+     "find": "The scale bar",
+     "hint": "Low on the map, left of the middle: a line marked like a ruler.",
+     "place": null
+    },
+    {
+     "find": "Two ships",
+     "hint": "In the river, just above the shore on the left half.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "The words French and Rebels",
+    "hint": "In the long title at the top. Who was this British mapmaker calling Rebels?",
+    "place": null
+   },
+   "skills": {
+    "skill": "point of view",
+    "question": "The British mapmaker called the Americans Rebels. Why might an American map use a different word?",
+    "choices": [
+     "Rebels was the army's real name",
+     "The mapmaker made a spelling mistake",
+     "Maps show the maker's point of view"
+    ],
+    "answer": "Maps show the maker's point of view",
+    "why": "Every map is made by someone. The words they pick can tell you which side they were on."
+   },
+   "then_now": {
+    "then": "This map shows the British defenses and the French and American attacks at Yorktown in October 1781.",
+    "now": "On October 19, Cornwallis surrendered, effectively ending the war. Today the battlefield is part of Colonial National Historical Park.",
+    "source_url": "https://www.nps.gov/york/index.htm",
+    "check": [
+     "Cornwallis surrendered",
+     "Colonial National Historical Park"
+    ]
+   }
+  },
+  {
+   "id": "motw-08",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "Typus Orbis Terrarum",
+   "year": "1579",
+   "maker": "Abraham Ortelius",
+   "intro": "Abraham Ortelius made this oval world map for his atlas, the Theatrum Orbis Terrarum. Its title is Latin for a map of the world.",
+   "care": null,
+   "loc_id": "2017585794",
+   "item_url": "https://www.loc.gov/item/2017585794/",
+   "record_title": "Typvs orbis terrarvm",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007008/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/2017585794/"
+   },
+   "find_its": [
+    {
+     "find": "The title",
+     "hint": "Top middle: TYPUS ORBIS TERRARUM in a frame.",
+     "place": null
+    },
+    {
+     "find": "America",
+     "hint": "Top left: America sive India Nova.",
+     "place": "North America"
+    },
+    {
+     "find": "A sea monster",
+     "hint": "Lower right, out in the sea, near Mar di India.",
+     "place": null
+    },
+    {
+     "find": "Terra Australis Nondum Cognita",
+     "hint": "Bottom: long words stretching across the southern land.",
+     "place": null
+    },
+    {
+     "find": "Septentrio",
+     "hint": "Top middle, just above the oval: the Latin word for north.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "Occidens and Oriens",
+    "hint": "On the far left and far right edges: Latin for west and east.",
+    "place": null
+   },
+   "skills": {
+    "skill": "directions",
+    "question": "Septentrio is at the top and Meridies is at the bottom. Which direction is at the top?",
+    "choices": [
+     "East",
+     "North",
+     "South"
+    ],
+    "answer": "North",
+    "why": "Septentrio means north and Meridies means south, so this map has north at the top."
+   },
+   "then_now": {
+    "then": "Terra Australis Nondum Cognita means the southern land not yet known. Mapmakers guessed at its shape.",
+    "now": "Today we know Antarctica, Earth's highest, driest, coldest, windiest continent. The United States runs three year-round research stations there.",
+    "source_url": "https://www.nsf.gov/od/opp/us-antarctic-program",
+    "check": [
+     "three year-round research stations",
+     "highest, driest, coldest, windiest"
+    ]
+   }
+  },
+  {
+   "id": "motw-09",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "Bird's Eye View of Chicago",
+   "year": "1892",
+   "maker": "Peter Roy",
+   "intro": "This view shows Chicago in 1892, with a small picture of the town in 1832 for comparison.",
+   "care": null,
+   "loc_id": "75693206",
+   "item_url": "https://www.loc.gov/item/75693206/",
+   "record_title": "Bird's eye view of Chicago, 1892",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001510/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75693206/"
+   },
+   "find_its": [
+    {
+     "find": "View of Chicago in 1832",
+     "hint": "Lower right: a small picture on a scroll.",
+     "place": null
+    },
+    {
+     "find": "Lake Michigan",
+     "hint": "Bottom: all the water.",
+     "place": "Lake Michigan"
+    },
+    {
+     "find": "The harbor",
+     "hint": "Bottom middle: water held in by a long wall.",
+     "place": null
+    },
+    {
+     "find": "Sailing ships",
+     "hint": "Out on the lake.",
+     "place": null
+    },
+    {
+     "find": "The Chicago River",
+     "hint": "The winding line that runs from the harbor into the city.",
+     "place": "Chicago River"
+    }
+   ],
+   "challenge": {
+    "find": "The numbered list",
+    "hint": "Under the picture: find World's Columbian Exposition.",
+    "place": null
+   },
+   "skills": {
+    "skill": "inset",
+    "question": "The small picture on the scroll is called what?",
+    "choices": [
+     "An inset",
+     "A legend",
+     "A compass rose"
+    ],
+    "answer": "An inset",
+    "why": "An inset is a small extra map or picture inside a bigger one."
+   },
+   "then_now": {
+    "then": "The inset shows Chicago as a small town in 1832.",
+    "now": "Lake Michigan is the second largest Great Lake by volume and the only one located wholly within the United States.",
+    "source_url": "https://www.epa.gov/greatlakes/lake-michigan",
+    "check": [
+     "wholly within the United States"
+    ]
+   }
+  },
+  {
+   "id": "motw-10",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Map of the Gold Regions of California",
+   "year": "1849",
+   "maker": "James Wyld, a mapmaker in London",
+   "intro": "Gold was found in California in 1848. The next year, James Wyld made this map in London to show where it was.",
+   "care": null,
+   "loc_id": "99446205",
+   "item_url": "https://www.loc.gov/item/99446205/",
+   "record_title": "Map of the gold regions of California",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4361:g4361h:mf000059/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/99446205/"
+   },
+   "find_its": [
+    {
+     "find": "San Francisco",
+     "hint": "Left side, on the coast, a little above the middle.",
+     "place": "San Francisco"
+    },
+    {
+     "find": "The Great Basin",
+     "hint": "In the middle: big, spaced-out letters spelling THE GREAT BASIN.",
+     "place": "Great Basin"
+    },
+    {
+     "find": "The gold lines",
+     "hint": "Left side: yellow-gold color along some of the rivers.",
+     "place": null
+    },
+    {
+     "find": "The small map of the Coast of California",
+     "hint": "Lower right: a box with its own little map inside.",
+     "place": null
+    },
+    {
+     "find": "The scale of miles",
+     "hint": "Bottom left, under the title.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "San Diego",
+    "hint": "Near the bottom, by the line marking the boundary between the United States and Mexico.",
+    "place": "San Diego"
+   },
+   "skills": {
+    "skill": "legend",
+    "question": "At the bottom it says: Gold found in the localities marked thus. What does that line do?",
+    "choices": [
+     "Names the mapmaker",
+     "Shows how far apart places are",
+     "Tells you what the gold color means"
+    ],
+    "answer": "Tells you what the gold color means",
+    "why": "A line like this is a legend. It explains a symbol or color, so you know what you are looking at."
+   },
+   "then_now": {
+    "then": "The gold-colored marks show where gold had been found.",
+    "now": "James Marshall first found gold in 1848 at Sutter's sawmill in Coloma. Today the spot is Marshall Gold Discovery State Historic Park.",
+    "source_url": "https://www.parks.ca.gov/?page_id=484",
+    "check": [
+     "Marshall",
+     "Coloma"
+    ]
+   }
+  },
+  {
+   "id": "motw-11",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "Leo Belgicus",
+   "year": "1611",
+   "maker": "Jodocus Hondius",
+   "intro": "Mapmakers sometimes drew the Low Countries as a lion, called Leo Belgicus. Jodocus Hondius made this one in Amsterdam.",
+   "care": null,
+   "loc_id": "97683562",
+   "item_url": "https://www.loc.gov/item/97683562/",
+   "record_title": "Leo Belgicus",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/97683562/"
+   },
+   "find_its": [
+    {
+     "find": "The lion's head",
+     "hint": "Top left: the open mouth and teeth.",
+     "place": null
+    },
+    {
+     "find": "De Noort Zee",
+     "hint": "Upper right: big curly script for the North Sea.",
+     "place": "North Sea"
+    },
+    {
+     "find": "The sun compass",
+     "hint": "Top middle: a sun with rays shooting out.",
+     "place": null
+    },
+    {
+     "find": "Ships",
+     "hint": "Top of the map, sailing in the sea.",
+     "place": null
+    },
+    {
+     "find": "The Zuider Zee",
+     "hint": "On the lion's back, on the right: a lake inside the land.",
+     "place": "Zuiderzee"
+    }
+   ],
+   "challenge": {
+    "find": "Amsterdam",
+    "hint": "Near the top of the lion's back, above his left foot.",
+    "place": "Amsterdam"
+   },
+   "skills": {
+    "skill": "orientation",
+    "question": "This map has west at the top. Where is north?",
+    "choices": [
+     "At the bottom",
+     "On the right side",
+     "At the top"
+    ],
+    "answer": "On the right side",
+    "why": "Turn the map so west is up and north lands on the right. Not every map puts north on top."
+   },
+   "then_now": {
+    "then": "Families hung lion maps like this on their walls. One appears in Jan Vermeer's painting The Painter and His Studio.",
+    "now": "Most maps today put north at the top, but this lion has west at the top.",
+    "source_url": "https://www.loc.gov/item/97683562/",
+    "check": [
+     "Vermeer",
+     "west at the top"
+    ]
+   }
+  },
+  {
+   "id": "motw-12",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "Boston, Bird's-eye View from the North",
+   "year": "1877",
+   "maker": "John Bachmann, printed by L. Prang & Co.",
+   "intro": "This view looks at Boston from the north, across the river and the harbor.",
+   "care": null,
+   "loc_id": "75694554",
+   "item_url": "https://www.loc.gov/item/75694554/",
+   "record_title": "Boston bird's-eye view from the north",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002760/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75694554/"
+   },
+   "find_its": [
+    {
+     "find": "The Bunker Hill Monument",
+     "hint": "Left side: the tall stone tower.",
+     "place": "Bunker Hill Monument"
+    },
+    {
+     "find": "The State House dome",
+     "hint": "Middle: the round dome beside the green park.",
+     "place": "Massachusetts State House"
+    },
+    {
+     "find": "Boston Common",
+     "hint": "Middle: the big green park.",
+     "place": "Boston Common"
+    },
+    {
+     "find": "A train with white smoke",
+     "hint": "Bottom middle, near the bridges.",
+     "place": null
+    },
+    {
+     "find": "The title",
+     "hint": "Bottom middle: BOSTON.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "Sailing ships in the harbor",
+    "hint": "Upper left, out on the water.",
+    "place": null
+   },
+   "skills": {
+    "skill": "orientation",
+    "question": "This view is from the north. Where is north on this picture?",
+    "choices": [
+     "At the bottom, where the artist stood",
+     "At the top",
+     "On the right"
+    ],
+    "answer": "At the bottom, where the artist stood",
+    "why": "The artist was north of the city looking south, so north is behind you, at the bottom."
+   },
+   "then_now": {
+    "then": "The tall tower on the left was already standing in 1877.",
+    "now": "The Bunker Hill Monument is a 221-foot tall granite obelisk.",
+    "source_url": "https://www.nps.gov/bost/learn/historyculture/bhm.htm",
+    "check": [
+     "221-foot tall obelisk"
+    ]
+   }
+  },
+  {
+   "id": "motw-13",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Map of the State of New York",
+   "year": "1824",
+   "maker": "A. Finley",
+   "intro": "This 1824 map of New York State includes a drawing of the Grand Erie Canal, a long waterway dug for boats.",
+   "care": null,
+   "loc_id": "00554823",
+   "item_url": "https://www.loc.gov/item/00554823/",
+   "record_title": "Map of the state of New York",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3800:g3800:ct006492/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/00554823/"
+   },
+   "find_its": [
+    {
+     "find": "Lake Ontario",
+     "hint": "Top left: the big lake, with its name in spaced letters.",
+     "place": "Lake Ontario"
+    },
+    {
+     "find": "Lake Erie",
+     "hint": "Far left edge, below Lake Ontario.",
+     "place": "Lake Erie"
+    },
+    {
+     "find": "The Profile of the Levels of the Grand Erie Canal",
+     "hint": "Bottom left: a long box with a line that steps up and down.",
+     "place": "Erie Canal"
+    },
+    {
+     "find": "Long Island",
+     "hint": "Bottom right: the long island with its name across it.",
+     "place": "Long Island"
+    },
+    {
+     "find": "Vermont",
+     "hint": "Top right: the name of the state next door.",
+     "place": "Vermont"
+    }
+   ],
+   "challenge": {
+    "find": "The Statistical Table",
+    "hint": "Right side: a tall column of names and numbers.",
+    "place": null
+   },
+   "skills": {
+    "skill": "profile",
+    "question": "The canal profile line steps up and down. What does it show?",
+    "choices": [
+     "How deep the lakes are",
+     "How many boats used the canal",
+     "How the land rises and falls along the canal"
+    ],
+    "answer": "How the land rises and falls along the canal",
+    "why": "A profile is a side view of the land. Canal boats had to climb and drop through these steps."
+   },
+   "then_now": {
+    "then": "This 1824 map shows the canal's levels, step by step, across the state.",
+    "now": "Today the Erie Canal has been in continuous operation since 1825.",
+    "source_url": "https://www.nps.gov/places/erie-canalway-national-heritage-corridor.htm",
+    "check": [
+     "continuous operation since 1825"
+    ]
+   }
+  },
+  {
+   "id": "motw-14",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "A New Map of the Whole World",
+   "year": "1641",
+   "maker": "Henricus Hondius, published by Jan Jansson in Amsterdam",
+   "intro": "This world map shows the Earth as two round halves. Around the edges are portraits of Julius Caesar, Ptolemy, Mercator and Hondius.",
+   "care": null,
+   "loc_id": "2017585792",
+   "item_url": "https://www.loc.gov/item/2017585792/",
+   "record_title": "Nova totivs terrarvm orbis geographica ac hydrographica tabvla",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007034/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/2017585792/"
+   },
+   "find_its": [
+    {
+     "find": "The two halves of the world",
+     "hint": "The two big circles side by side.",
+     "place": null
+    },
+    {
+     "find": "Julius Caesar",
+     "hint": "Top left corner: a man wearing a leaf crown.",
+     "place": null
+    },
+    {
+     "find": "Ptolemy",
+     "hint": "Top right corner: the old geographer.",
+     "place": null
+    },
+    {
+     "find": "A globe",
+     "hint": "Top middle, between the two circles.",
+     "place": null
+    },
+    {
+     "find": "Mare Pacificum",
+     "hint": "Left circle, low down: the Pacific Ocean.",
+     "place": "Pacific Ocean"
+    }
+   ],
+   "challenge": {
+    "find": "A sun with a face",
+    "hint": "Between the two circles, just under the globe.",
+    "place": null
+   },
+   "skills": {
+    "skill": "hemispheres",
+    "question": "Why are there two circles on this map?",
+    "choices": [
+     "One of them is the Moon",
+     "Each circle is one half of the round Earth",
+     "They show two different worlds"
+    ],
+    "answer": "Each circle is one half of the round Earth",
+    "why": "Hemisphere means half a sphere. Put the two halves together and you have the whole globe."
+   },
+   "then_now": {
+    "then": "This map was engraved by hand and printed from two sheets joined together.",
+    "now": "Since 1972, Landsat satellites have been taking pictures of Earth's land from space.",
+    "source_url": "https://www.usgs.gov/landsat-missions",
+    "check": [
+     "Since 1972"
+    ]
+   }
+  },
+  {
+   "id": "motw-15",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "Bird's-eye View of Washington City",
+   "year": "1872",
+   "maker": "W.H. & O.H. Morrison",
+   "intro": "This view of Washington City in 1872 puts the U.S. Capitol right up front.",
+   "care": null,
+   "loc_id": "75693174",
+   "item_url": "https://www.loc.gov/item/75693174/",
+   "record_title": "Bird's-eye-view of Washington City, D.C.",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001070/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75693174/"
+   },
+   "find_its": [
+    {
+     "find": "The Capitol dome",
+     "hint": "Middle: the giant dome.",
+     "place": "U.S. Capitol"
+    },
+    {
+     "find": "The Washington Monument",
+     "hint": "Top left, far back: a tall thin tower.",
+     "place": "Washington Monument"
+    },
+    {
+     "find": "A horse and carriage",
+     "hint": "Bottom right.",
+     "place": null
+    },
+    {
+     "find": "People walking",
+     "hint": "Bottom: tiny people on the open ground.",
+     "place": null
+    },
+    {
+     "find": "The numbered key",
+     "hint": "Bottom left: number 1 is the U.S. Capitol.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "A horse rider",
+    "hint": "Bottom middle, near the people.",
+    "place": null
+   },
+   "skills": {
+    "skill": "legend",
+    "question": "Number 5 in the key is the Washington Monument. What is the key for?",
+    "choices": [
+     "Matching numbers to place names",
+     "Showing the scale",
+     "Telling the date"
+    ],
+    "answer": "Matching numbers to place names",
+    "why": "A key, or legend, explains what the numbers or symbols on a map mean."
+   },
+   "then_now": {
+    "then": "In 1872 work on the Washington Monument had stopped, and it stood only partly finished for more than two decades.",
+    "now": "When it was completed in 1884, it was the tallest building in the world.",
+    "source_url": "https://www.nps.gov/wamo/learn/historyculture/index.htm",
+    "check": [
+     "only partly finished",
+     "tallest building in the world"
+    ]
+   }
+  },
+  {
+   "id": "motw-16",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Map of the Union Pacific Rail Road",
+   "year": "1869",
+   "maker": "Grenville M. Dodge, the railroad's chief engineer",
+   "intro": "This map shows the surveys for the Union Pacific Railroad, made from 1864 to 1868, as the railroad was built west.",
+   "care": null,
+   "loc_id": "98688835",
+   "item_url": "https://www.loc.gov/item/98688835/",
+   "record_title": "Map of the Union Pacific Rail Road and surveys of 1864, 65, 66, 67, 1868 from Missouri River to Humboldt Wells, G.M. Dodge, Chief Engineer",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005920/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/98688835/"
+   },
+   "find_its": [
+    {
+     "find": "The title",
+     "hint": "Top right, in fancy letters: Map of the Union Pacific Rail Road.",
+     "place": null
+    },
+    {
+     "find": "The Profile of Grades",
+     "hint": "The long strip across the bottom.",
+     "place": null
+    },
+    {
+     "find": "The survey years",
+     "hint": "Under the title: 1864, 65, 66, 67, 1868.",
+     "place": null
+    },
+    {
+     "find": "The mountains",
+     "hint": "Middle of the map: the dark, shaded part.",
+     "place": null
+    },
+    {
+     "find": "The word Nevada",
+     "hint": "Left side: spaced-out letters.",
+     "place": "Nevada"
+    }
+   ],
+   "challenge": {
+    "find": "The highest point on the Profile of Grades",
+    "hint": "Follow the strip at the bottom from right to left. Where does it climb highest?",
+    "place": null
+   },
+   "skills": {
+    "skill": "profile",
+    "question": "Where is the Profile of Grades line highest?",
+    "choices": [
+     "At the far right end",
+     "It stays flat all the way",
+     "Toward the middle, near the mountains"
+    ],
+    "answer": "Toward the middle, near the mountains",
+    "why": "The profile is a side view of the railroad. Trains had to climb up and over the mountains."
+   },
+   "then_now": {
+    "then": "This map shows the surveys for the railroad's route west.",
+    "now": "On May 10, 1869, the first transcontinental railroad was joined at Promontory Summit in Utah Territory. Today the spot is Golden Spike National Historical Park.",
+    "source_url": "https://www.nps.gov/gosp/index.htm",
+    "check": [
+     "transcontinental",
+     "Golden Spike"
+    ]
+   }
+  },
+  {
+   "id": "motw-17",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "Map of the World on Mercator's Projection",
+   "year": "about 1690",
+   "maker": "Robert Morden and William Berry, London",
+   "intro": "This London map uses Mercator's projection, a kind of map sailors used. It shows California as an island, which was a mistake.",
+   "care": null,
+   "loc_id": "2017585715",
+   "item_url": "https://www.loc.gov/item/2017585715/",
+   "record_title": "To Capt. John Wood this map of the world, drawn according to Mercators projection, is humbly dedicated",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007058/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/2017585715/"
+   },
+   "find_its": [
+    {
+     "find": "California as an island",
+     "hint": "Left side: a long island off the west coast of North America.",
+     "place": "California"
+    },
+    {
+     "find": "The North Pole circle",
+     "hint": "Top left corner: a round map of the top of the world.",
+     "place": "North Pole"
+    },
+    {
+     "find": "A compass rose",
+     "hint": "Left of the middle, out in the Pacific: a star with many points.",
+     "place": null
+    },
+    {
+     "find": "Ships",
+     "hint": "Bottom left, around the title.",
+     "place": null
+    },
+    {
+     "find": "Hollandia Nova",
+     "hint": "Lower right: the old name for Australia.",
+     "place": "Australia"
+    }
+   ],
+   "challenge": {
+    "find": "The second compass rose",
+    "hint": "Lower right, in the Indian Ocean.",
+    "place": null
+   },
+   "skills": {
+    "skill": "rhumb lines",
+    "question": "The straight lines shooting out from the compass roses helped sailors do what?",
+    "choices": [
+     "Count the fish",
+     "Steer a steady direction",
+     "Measure how deep the sea is"
+    ],
+    "answer": "Steer a steady direction",
+    "why": "These lines are rhumb lines. A sailor could follow one with a compass to keep a steady course."
+   },
+   "then_now": {
+    "then": "This map shows California as an island.",
+    "now": "Spanish explorers later showed that California is joined to the mainland.",
+    "source_url": "https://www.loc.gov/item/99443375/",
+    "check": [
+     "connected"
+    ]
+   }
+  },
+  {
+   "id": "motw-18",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "Bird's-eye View of Philadelphia",
+   "year": "1872",
+   "maker": "Theodore R. Davis, for Harper's Weekly",
+   "intro": "This view of Philadelphia was printed in a magazine, Harper's Weekly, in 1872.",
+   "care": null,
+   "loc_id": "75694509",
+   "item_url": "https://www.loc.gov/item/75694509/",
+   "record_title": "Bird's eye view of Philadelphia",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008280/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75694509/"
+   },
+   "find_its": [
+    {
+     "find": "The Delaware River",
+     "hint": "Bottom: the river full of ships.",
+     "place": "Delaware River"
+    },
+    {
+     "find": "A ship with smoke",
+     "hint": "Bottom, on the river.",
+     "place": null
+    },
+    {
+     "find": "The street grid",
+     "hint": "The whole city: streets crossing like a checkerboard.",
+     "place": null
+    },
+    {
+     "find": "Two dark squares",
+     "hint": "Upper middle: parks in the grid.",
+     "place": null
+    },
+    {
+     "find": "The title",
+     "hint": "Bottom middle: BIRD'S-EYE VIEW OF PHILADELPHIA.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "The magazine's date",
+    "hint": "Top middle: Supplement to Harper's Weekly, June 15, 1872.",
+    "place": null
+   },
+   "skills": {
+    "skill": "grid",
+    "question": "Most streets here cross at right angles. What is that pattern called?",
+    "choices": [
+     "A grid",
+     "A maze",
+     "A circle"
+    ],
+    "answer": "A grid",
+    "why": "A grid makes a city easy to find your way around, block by block."
+   },
+   "then_now": {
+    "then": "This 1872 view shows the city that grew around Independence Hall.",
+    "now": "The Declaration of Independence and the U.S. Constitution were both debated and signed inside Independence Hall, now a World Heritage Site.",
+    "source_url": "https://www.nps.gov/inde/index.htm",
+    "check": [
+     "debated and signed",
+     "World Heritage Site"
+    ]
+   }
+  },
+  {
+   "id": "motw-19",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Centennial Exhibition Grounds",
+   "year": "1876",
+   "maker": "The Graphic Company",
+   "intro": "In 1876 the United States turned 100 years old, and Philadelphia held a giant fair. This bird's-eye view shows the fairgrounds.",
+   "care": null,
+   "loc_id": "79695385",
+   "item_url": "https://www.loc.gov/item/79695385/",
+   "record_title": "Grand bird's-eye view of the Centennial Exhibition grounds and the surrounding country : showing the exact location of every building connected with the great international exposition, drawn in crayon from official topographic surveys made expressly for the Daily Graphic",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008293/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/79695385/"
+   },
+   "find_its": [
+    {
+     "find": "The river",
+     "hint": "Bottom of the picture: the wide water.",
+     "place": null
+    },
+    {
+     "find": "The bridge with arches",
+     "hint": "Bottom right, crossing the river.",
+     "place": null
+    },
+    {
+     "find": "Railroad tracks",
+     "hint": "Right side: long tracks running beside the river.",
+     "place": null
+    },
+    {
+     "find": "The biggest building",
+     "hint": "Left of the middle: a huge building with many long roofs.",
+     "place": null
+    },
+    {
+     "find": "The list of buildings",
+     "hint": "Along the bottom edge, under the title: tiny numbered names.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "North",
+    "hint": "The Library's record says north is toward the lower right. Point to it.",
+    "place": null
+   },
+   "skills": {
+    "skill": "orientation",
+    "question": "This map has north toward the lower right. What does that mean?",
+    "choices": [
+     "The map was printed upside down by mistake",
+     "North is always at the top",
+     "The top of this map is not north"
+    ],
+    "answer": "The top of this map is not north",
+    "why": "Mapmakers can turn a map any way they like. Always look for where north is."
+   },
+   "then_now": {
+    "then": "The fair marked 100 years since the Declaration of Independence.",
+    "now": "The Centennial Exhibition opened May 10, 1876, and was the first World's Fair held in the United States.",
+    "source_url": "https://guides.loc.gov/chronicling-america-worlds-fair-philadelphia/introduction",
+    "check": [
+     "World's Fair",
+     "May 10, 1876"
+    ]
+   }
+  },
+  {
+   "id": "motw-20",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "Map of Africa: the Travels of Barth and Livingstone",
+   "year": "1857",
+   "maker": "August Petermann, published by Justus Perthes in Gotha",
+   "intro": "This German map compares two journeys across Africa: Heinrich Barth in the west and the Sahara, and David Livingstone along the Zambezi River.",
+   "care": null,
+   "loc_id": "98687116",
+   "item_url": "https://www.loc.gov/item/98687116/",
+   "record_title": "Kartenskizze von Africa zur vergleichenden Übersicht der Reisen Dr. Barth's und Dr. Livingstone's",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201s:ct000153/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/98687116/"
+   },
+   "find_its": [
+    {
+     "find": "Atlantischer Ocean",
+     "hint": "Left side: big letters running down the coast. It is German for the Atlantic Ocean.",
+     "place": "Atlantic Ocean"
+    },
+    {
+     "find": "Mittelländisches Meer",
+     "hint": "Top of the map: the Mediterranean Sea, in German.",
+     "place": "Mediterranean Sea"
+    },
+    {
+     "find": "Timbuktu",
+     "hint": "Upper left, on a red route line.",
+     "place": "Timbuktu"
+    },
+    {
+     "find": "The pink area",
+     "hint": "Top half: a big pink patch. It shows the land Barth explored.",
+     "place": null
+    },
+    {
+     "find": "Masiwatunja Fall",
+     "hint": "Bottom box, the Zambezi map: a waterfall's name near the bottom.",
+     "place": "Victoria Falls (Mosi-oa-Tunya)"
+    }
+   ],
+   "challenge": {
+    "find": "The Aequator line",
+    "hint": "The line across the middle of Africa, labeled Aequator.",
+    "place": "Equator"
+   },
+   "skills": {
+    "skill": "labels",
+    "question": "Atlantischer Ocean is German. Which ocean is it?",
+    "choices": [
+     "The Indian Ocean",
+     "The Atlantic Ocean",
+     "The Pacific Ocean"
+    ],
+    "answer": "The Atlantic Ocean",
+    "why": "Maps are written in the mapmaker's language. Many names look a lot like the English ones."
+   },
+   "then_now": {
+    "then": "David Livingstone traveled down the Zambezi River from 1851 to 1856.",
+    "now": "Today Mosi-oa-Tunya, or Victoria Falls, is a World Heritage site, and its spray can be seen from 30 km (about 19 miles) away.",
+    "source_url": "https://whc.unesco.org/en/list/509",
+    "check": [
+     "Mosi-oa-Tunya",
+     "30 km"
+    ]
+   }
+  },
+  {
+   "id": "motw-21",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "New Orleans and Its Vicinity",
+   "year": "1863",
+   "maker": "J. Wells and W. Ridgway, published by Virtue & Co.",
+   "intro": "This view of New Orleans shows the city on a bend of the Mississippi River, with lakes and the Gulf of Mexico far behind.",
+   "care": null,
+   "loc_id": "75693238",
+   "item_url": "https://www.loc.gov/item/75693238/",
+   "record_title": "New Orleans, La. and its vicinity",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4014:g4014n:pm002410/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75693238/"
+   },
+   "find_its": [
+    {
+     "find": "The Mississippi River",
+     "hint": "The big river curving through the picture. It is number 1 in the list.",
+     "place": "Mississippi River"
+    },
+    {
+     "find": "Steamboats with smoke",
+     "hint": "On the river, near the city.",
+     "place": null
+    },
+    {
+     "find": "Lake Pontchartrain",
+     "hint": "Number 4: find the 4 on the left edge of the picture.",
+     "place": "Lake Pontchartrain"
+    },
+    {
+     "find": "The Gulf of Mexico",
+     "hint": "Number 11: find the 11 along the top edge.",
+     "place": "Gulf of Mexico"
+    },
+    {
+     "find": "Fort Jackson",
+     "hint": "Number 15: along the top edge, on the right.",
+     "place": "Fort Jackson"
+    }
+   ],
+   "challenge": {
+    "find": "Algiers",
+    "hint": "Number 20: on the right edge.",
+    "place": "Algiers, New Orleans"
+   },
+   "skills": {
+    "skill": "legend",
+    "question": "Numbers around the edge match a list at the bottom. Why use numbers?",
+    "choices": [
+     "So names don't cover the picture",
+     "To count the boats",
+     "To show the date"
+    ],
+    "answer": "So names don't cover the picture",
+    "why": "Numbers keep a busy picture clear. You look up each number in the key."
+   },
+   "then_now": {
+    "then": "Steamboats crowded the river in 1863.",
+    "now": "Today New Orleans Jazz National Historical Park celebrates the roots of jazz in the French Quarter.",
+    "source_url": "https://www.nps.gov/jazz/index.htm",
+    "check": [
+     "roots of jazz",
+     "French Quarter"
+    ]
+   }
+  },
+  {
+   "id": "motw-22",
+   "theme": "us",
+   "theme_name": "US history",
+   "title": "Map of the Battlefield of Gettysburg",
+   "year": "1883",
+   "maker": "John B. Bachelder",
+   "intro": "John B. Bachelder made this map of the land around Gettysburg, Pennsylvania, with the places the armies stood in July 1863.",
+   "care": "This map shows a battle. The game sticks to the town, the hills and the map tools.",
+   "loc_id": "99447492",
+   "item_url": "https://www.loc.gov/item/99447492/",
+   "record_title": "Map of the battlefield of Gettysburg. July 1st, 2nd, 3rd, 1863",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824g:cw0326000a/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/99447492/"
+   },
+   "find_its": [
+    {
+     "find": "The town of Gettysburg",
+     "hint": "Middle of the map: big letters spelled out across the town's streets.",
+     "place": "Gettysburg"
+    },
+    {
+     "find": "Penn College",
+     "hint": "Just above the town, a little to the left.",
+     "place": "Gettysburg College (then Penn College)"
+    },
+    {
+     "find": "East Cemetery Hill",
+     "hint": "Below the town: a hill with its name on it.",
+     "place": "East Cemetery Hill"
+    },
+    {
+     "find": "The Positions of Troops key",
+     "hint": "Bottom left: dark blue bars for the Union, red bars for the Confederates.",
+     "place": null
+    },
+    {
+     "find": "The scale",
+     "hint": "Bottom right, near the title.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "A hill drawn with rings",
+    "hint": "Find the number 424 to the right of the town. The rings around it are a hill.",
+    "place": null
+   },
+   "skills": {
+    "skill": "contour lines",
+    "question": "What do the thin wavy rings on this map show?",
+    "choices": [
+     "Roads",
+     "Rivers",
+     "Hills, with each line a height of the land"
+    ],
+    "answer": "Hills, with each line a height of the land",
+    "why": "Contour lines join places of the same height. Lines close together mean a steep hill."
+   },
+   "then_now": {
+    "then": "This map shows the town and hills as they were in 1863.",
+    "now": "Today the land is Gettysburg National Military Park. The battle inspired President Abraham Lincoln's Gettysburg Address.",
+    "source_url": "https://www.nps.gov/gett/index.htm",
+    "check": [
+     "Gettysburg Address"
+    ]
+   }
+  },
+  {
+   "id": "motw-23",
+   "theme": "world",
+   "theme_name": "World exploration",
+   "title": "Polar Regions: Baffin Bay to Lincoln Sea",
+   "year": "1903",
+   "maker": "the U.S. Navy Hydrographic Office",
+   "intro": "This Navy map of the far north shows the routes of Arctic explorers, with Robert E. Peary's routes marked in red and blue.",
+   "care": null,
+   "loc_id": "2021668663",
+   "item_url": "https://www.loc.gov/item/2021668663/",
+   "record_title": "North America Polar Regions, Baffin Bay to Lincoln Sea.",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:66:8:wdl_15668:am006050/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/2021668663/"
+   },
+   "find_its": [
+    {
+     "find": "Greenland",
+     "hint": "Right of the middle: big letters spelled far apart.",
+     "place": "Greenland"
+    },
+    {
+     "find": "Baffin Bay",
+     "hint": "Bottom left: the bay at the bottom of the map.",
+     "place": "Baffin Bay"
+    },
+    {
+     "find": "The Lincoln Sea",
+     "hint": "Top middle.",
+     "place": "Lincoln Sea"
+    },
+    {
+     "find": "Grant Land",
+     "hint": "Top left.",
+     "place": "Grant Land"
+    },
+    {
+     "find": "The flag picture",
+     "hint": "Bottom right: explorers raising a flag on a pile of stones.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "Peary's red route",
+    "hint": "Top of the map: a thin red line heading north.",
+    "place": null
+   },
+   "skills": {
+    "skill": "legend",
+    "question": "The map says Soundings in fathoms. What are soundings?",
+    "choices": [
+     "How cold the air is",
+     "How deep the water is",
+     "Sounds the ice makes"
+    ],
+    "answer": "How deep the water is",
+    "why": "Sailors measured the depth of the water and wrote it on charts. A fathom is 6 feet."
+   },
+   "then_now": {
+    "then": "In 1900 Peary reached and named Cape Morris Jesup, probably the most northern land on the globe.",
+    "now": "Today scientists track Arctic sea ice with satellite data.",
+    "source_url": "https://nsidc.org/sea-ice-today",
+    "check": [
+     "satellite data",
+     "Arctic"
+    ]
+   }
+  },
+  {
+   "id": "motw-24",
+   "theme": "cities",
+   "theme_name": "Cities",
+   "title": "Seattle and Environs",
+   "year": "1891",
+   "maker": "Augustus Koch",
+   "intro": "This view of Seattle was drawn eighteen months after the Great Fire, as the city was being rebuilt.",
+   "care": null,
+   "loc_id": "75696663",
+   "item_url": "https://www.loc.gov/item/75696663/",
+   "record_title": "Birds-eye-view of Seattle and environs King County, Wash., 1891",
+   "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd428:g4284:g4284s:pm009750/full/!2000,2000/0/default.jpg",
+   "rights": {
+    "statement": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+    "rights_advisory": "No Rights Advisory present",
+    "record": "https://www.loc.gov/item/75696663/"
+   },
+   "find_its": [
+    {
+     "find": "The title",
+     "hint": "Bottom middle: SEATTLE, and under it Eighteen Months after the Great Fire.",
+     "place": null
+    },
+    {
+     "find": "Lake Washington",
+     "hint": "Top right: the long lake with its name.",
+     "place": "Lake Washington"
+    },
+    {
+     "find": "Lake Union",
+     "hint": "Top left: the smaller lake.",
+     "place": "Lake Union"
+    },
+    {
+     "find": "Sailing ships",
+     "hint": "On the bay, left of the middle.",
+     "place": null
+    },
+    {
+     "find": "Long wooden trestles",
+     "hint": "Bottom right: long walkways built out over the water.",
+     "place": null
+    }
+   ],
+   "challenge": {
+    "find": "The numbered list",
+    "hint": "Along the bottom edge: tiny numbered names of places.",
+    "place": null
+   },
+   "skills": {
+    "skill": "date",
+    "question": "The title says Eighteen Months after the Great Fire. Why put that on a map?",
+    "choices": [
+     "To show the city had been rebuilt",
+     "To warn about fires",
+     "To name the mapmaker"
+    ],
+    "answer": "To show the city had been rebuilt",
+    "why": "A date on a map tells you when the picture is true. This one shows a city bouncing back."
+   },
+   "then_now": {
+    "then": "This view was drawn eighteen months after the fire.",
+    "now": "The Great Fire of June 6, 1889 was a turning point in Seattle's history.",
+    "source_url": "https://www.seattle.gov/city-archives/exhibits-and-education/digital-document-libraries/the-great-seattle-fire-of-1889",
+    "check": [
+     "June 6, 1889",
+     "turning point"
+    ]
+   }
+  }
+ ]
+}

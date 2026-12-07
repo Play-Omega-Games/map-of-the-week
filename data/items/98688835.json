@@ -1,0 +1,1572 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 12.931235,
+   "title": "Today in History - May 10",
+   "url": "https://www.loc.gov/item/today-in-history/may-10/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Dodge, G. M., Lambach, H. &amp; Union Pacific Railroad Company. (1869) <cite>Map of the Union Pacific Rail Road and surveys of , 65, 66, 67, 1868 from Missouri River to Humboldt Wells, G.M. Dodge, Chief Engineer</cite>. [N.P] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/98688835/.",
+  "chicago": "Dodge, Grenville M, H Lambach, and  Union Pacific Railroad Company. <cite>Map of the Union Pacific Rail Road and surveys of , 65, 66, 67, 1868 from Missouri River to Humboldt Wells, G.M. Dodge, Chief Engineer</cite>. [N.P, 1869] Map. https://www.loc.gov/item/98688835/.",
+  "mla": "Dodge, Grenville M, H Lambach, and  Union Pacific Railroad Company. <cite>Map of the Union Pacific Rail Road and surveys of , 65, 66, 67, 1868 from Missouri River to Humboldt Wells, G.M. Dodge, Chief Engineer</cite>. [N.P, 1869] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/98688835/&gt;."
+ },
+ "item": {
+  "_version_": 1863823247144910848,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/98688835",
+   "http://www.loc.gov/item/98688835/",
+   "https://search.catalog.loc.gov/instances/3d0a6a31-d646-5af0-878a-639b5d08c59f",
+   "https://hdl.loc.gov/loc.gmd/g4051p.rr005920",
+   "http://www.loc.gov/resource/g4051p.rr005920/"
+  ],
+  "call_number": [
+   "G4051.P3 1869 .D6"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Dodge, Grenville M., 1831-1916",
+   "Lambach, H.",
+   "Union Pacific Railroad Company"
+  ],
+  "contributors": [
+   {
+    "dodge, grenville m.": "https://www.loc.gov/search/?fa=contributor:dodge,+grenville+m.&fo=json"
+   },
+   {
+    "lambach, h.": "https://www.loc.gov/search/?fa=contributor:lambach,+h.&fo=json"
+   },
+   {
+    "union pacific railroad company": "https://www.loc.gov/search/?fa=contributor:union+pacific+railroad+company&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[n.p.], 1869."
+  ],
+  "date": "1869",
+  "dates": [
+   {
+    "1869": "https://www.loc.gov/search/?dates=1869/1869&fo=json"
+   }
+  ],
+  "description": [
+   "Topographical strip map between Council Bluffs, Iowa, to west of Great Salt Lake, Utah, showing located and experimental lines and profile of grades."
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g4051p.rr005920"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:38:55.965Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/98688835#gmd.mar",
+   "http://lccn.loc.gov/98688835#catalog-split-07"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-07",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-07"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/98688835/",
+  "iiif_manifest_url": "https://www.loc.gov/item/98688835/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005920.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005920.gif#h=150&w=422",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005920/full/pct:12.5/0/default.jpg#h=890&w=2506",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005920/full/pct:25/0/default.jpg#h=1780&w=5012"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G4051.P3 1869 .D6"
+   ],
+   "contributors": [
+    "Dodge, Grenville M., 1831-1916",
+    "Lambach, H.",
+    "Union Pacific Railroad Company"
+   ],
+   "created_published": [
+    "[n.p.], 1869."
+   ],
+   "date": "1869",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g4051p.rr005920"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "West (U.S.)"
+   ],
+   "medium": [
+    "map 52 x 165 cm."
+   ],
+   "notes": [
+    "Description derived from published bibliography.",
+    "Scale 1:1,267,200.",
+    "LC Railroad maps, 592",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "2 copies"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Union Pacific Railroad Company--Maps",
+    "Railroads--West (U.S.)--Maps",
+    "United States--West"
+   ],
+   "summary": [
+    "Topographical strip map between Council Bluffs, Iowa, to west of Great Salt Lake, Utah, showing located and experimental lines and profile of grades."
+   ],
+   "title": "Map of the Union Pacific Rail Road and surveys of 1864, 65, 66, 67, 1868 from Missouri River to Humboldt Wells, G.M. Dodge, Chief Engineer"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "98688835",
+  "location": [
+   "united states",
+   "west"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_county": [
+   "west"
+  ],
+  "locations": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   },
+   {
+    "west": "https://www.loc.gov/search/?fa=location:west&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_county": [
+   {
+    "west": "https://www.loc.gov/search/?fa=location_county:west&fo=json"
+   }
+  ],
+  "medium": [
+   "map 52 x 165 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Description derived from published bibliography.",
+   "Scale 1:1,267,200.",
+   "LC Railroad maps, 592",
+   "2 copies"
+  ],
+  "number": [
+   "98688835",
+   "2025-06-07t18:45:22",
+   "2015-10-26t13:34:48"
+  ],
+  "number_lccn": [
+   "98688835"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:45:22",
+   "2015-10-26t13:34:48"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/98688835/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/98688835/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/98688835/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 635,
+    "title": "railroad maps, 1828-1900",
+    "url": "https://www.loc.gov/collections/railroad-maps-1828-to-1900/?fo=json"
+   },
+   {
+    "count": 1308,
+    "title": "transportation and communication",
+    "url": "https://www.loc.gov/collections/transportation-and-communication/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005920.gif",
+    "url": "https://www.loc.gov/resource/g4051p.rr005920/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 17.157427,
+  "shard": "01",
+  "shelf_id": "G4051.P3 1869 .D6",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "west (u.s.)",
+   "united states",
+   "union pacific railroad company",
+   "railroads",
+   "west",
+   "maps"
+  ],
+  "subject_headings": [
+   "Union Pacific Railroad Company--Maps",
+   "Railroads--West (U.S.)--Maps",
+   "United States--West"
+  ],
+  "subjects": [
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "railroads": "https://www.loc.gov/search/?fa=subject:railroads&fo=json"
+   },
+   {
+    "union pacific railroad company": "https://www.loc.gov/search/?fa=subject:union+pacific+railroad+company&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   },
+   {
+    "west": "https://www.loc.gov/search/?fa=subject:west&fo=json"
+   },
+   {
+    "west (u.s.)": "https://www.loc.gov/search/?fa=subject:west+%28u.s.%29&fo=json"
+   }
+  ],
+  "summary": [
+   "Topographical strip map between Council Bluffs, Iowa, to west of Great Salt Lake, Utah, showing located and experimental lines and profile of grades."
+  ],
+  "timestamp": "2026-04-29T16:32:41.045Z",
+  "title": "Map of the Union Pacific Rail Road and surveys of 1864, 65, 66, 67, 1868 from Missouri River to Humboldt Wells, G.M. Dodge, Chief Engineer",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/98688835/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98688834",
+    "http://www.loc.gov/item/98688834/",
+    "https://search.catalog.loc.gov/instances/ad2320d5-0a7e-53b7-b3c7-01bb7189c148",
+    "https://hdl.loc.gov/loc.gmd/g4051p.rr005910",
+    "http://www.loc.gov/resource/g4051p.rr005910/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "keeler, w. j. (william j.)",
+    "union pacific railroad company"
+   ],
+   "date": "1867",
+   "dates": [
+    "1867"
+   ],
+   "description": [
+    "Strip map of the western United States from the Mississippi River to the Pacific Ocean showing relief by hachures, drainage, minerals, cities and towns, and forts. Includes completed and proposed railroads."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:57.816Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98688834/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005910.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005910.gif#h=150&w=370",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005910/full/pct:12.5/0/default.jpg#h=582&w=1435",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005910/full/pct:25/0/default.jpg#h=1165&w=2870"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2017-03-23t11:47:06",
+    "98688834",
+    "2025-06-07t18:45:22.100000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "railroad maps, 1828-1900",
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 51.410633,
+   "shelf_id": "G4051.P3 1867 .K4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "west (u.s.)",
+    "united states",
+    "union pacific railroad company",
+    "railroads",
+    "mines and mineral resources",
+    "west",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:32:41.045Z",
+   "title": "Map of the routes of the Union Pacific Rail Roads with their eastern connections, compiled from authorized explorations, public surveys, and other reliable data from the departments of the government, by W.J. Keeler, Civil Engineer, November, 1867",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98688834/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98688841",
+    "http://www.loc.gov/item/98688841/",
+    "https://search.catalog.loc.gov/instances/f27ddd41-d53f-5668-8add-4a1c02de81ec",
+    "https://hdl.loc.gov/loc.gmd/g4051p.rr005980",
+    "http://www.loc.gov/resource/g4051p.rr005980/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "rand mcnally and company",
+    "union pacific railroad company"
+   ],
+   "date": "1900",
+   "dates": [
+    "1900"
+   ],
+   "description": [
+    "Map of the western United States showing relief by hachures, drainage, cities and towns, and the railroad network coded by color. Shows lines as reorganized by Edward H. Harriman after the business depression of 1893. It was incorporated again in 1897 and assumed operation February 1, 1898."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:57.467Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-04",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-04"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98688841/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005980.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005980.gif#h=150&w=198",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005980/full/pct:12.5/0/default.jpg#h=749&w=990",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005980/full/pct:25/0/default.jpg#h=1498&w=1981"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "pacific coast",
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2002-12-14t20:37:43",
+    "2025-06-07t18:45:22",
+    "98688841"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "railroad maps, 1828-1900",
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 51.410633,
+   "shelf_id": "G4051.P3 1900 .R3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "steamboat lines",
+    "west (u.s.)",
+    "united states",
+    "union pacific railroad company",
+    "railroads",
+    "west",
+    "pacific coast (u.s.)",
+    "pacific coast",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:32:41.045Z",
+   "title": "The Union Pacific system of railroad and steamship lines, 1900",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98688841/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98688757",
+    "http://www.loc.gov/item/98688757/",
+    "https://search.catalog.loc.gov/instances/156f1efb-9e72-5d15-ac37-30e0e6a8b678",
+    "https://hdl.loc.gov/loc.gmd/g4051p.rr005110r",
+    "http://www.loc.gov/resource/g4051p.rr005110r/",
+    "https://hdl.loc.gov/loc.gmd/g4051p.rr005110v",
+    "http://www.loc.gov/resource/g4051p.rr005110v/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "union pacific railroad company",
+    "williams, henry t."
+   ],
+   "date": "1877",
+   "dates": [
+    "1877"
+   ],
+   "description": [
+    "Map of the western United States showing relief by hachures, drainage, cities and towns, stage routes, railroads completed and projected. Main lines in heavy black."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:55.965Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98688757/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005110r.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005110r.gif#h=150&w=217",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005110r/full/pct:12.5/0/default.jpg#h=1299&w=1880",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005110r/full/pct:25/0/default.jpg#h=2598&w=3761"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "98688757",
+    "2025-06-07t18:45:21.500000",
+    "2008-11-07t06:44:56"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "railroad maps, 1828-1900",
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 51.410633,
+   "shelf_id": "G4051.P3 1877 .W5",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "west (u.s.)",
+    "united states",
+    "union pacific railroad company",
+    "railroads",
+    "west",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:32:26.969Z",
+   "title": "New trans-continental map of the Pacific R.R. and routes of overland travel to Colorado, Nebraska, the Black Hills, Utah, Idaho, Nevada, Montana, California and the Pacific Coast",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98688757/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98688837",
+    "http://www.loc.gov/item/98688837/",
+    "https://search.catalog.loc.gov/instances/7d97809d-41cc-568c-9828-f24db9a4ddc5",
+    "https://hdl.loc.gov/loc.gmd/g4051p.rr005940",
+    "http://www.loc.gov/resource/g4051p.rr005940/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "union pacific railway company",
+    "g.w. & c.b. colton & co"
+   ],
+   "date": "1882",
+   "dates": [
+    "1882"
+   ],
+   "description": [
+    "Map of the western states showing relief by hachures, drainage, cities and towns, and the railroads with emphasis on the main line."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:57.816Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98688837/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005940.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005940.gif#h=150&w=216",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005940/full/pct:12.5/0/default.jpg#h=864&w=1244",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005940/full/pct:25/0/default.jpg#h=1728&w=2489"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "98688837",
+    "2002-12-14t20:37:42",
+    "2025-06-07t18:45:22"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "railroad maps, 1828-1900",
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 39.98315,
+   "shelf_id": "G4051.P3 1882 .G15",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "west (u.s.)",
+    "united states",
+    "railroads",
+    "union pacific railway company",
+    "west",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:32:41.045Z",
+   "title": "Map showing the Union Pacific Railway and connecting railroads",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98688837/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98688839",
+    "http://www.loc.gov/item/98688839/",
+    "https://search.catalog.loc.gov/instances/ef2f87a4-ec9e-518a-b49e-d923a7a0f795",
+    "https://hdl.loc.gov/loc.gmd/g4051p.rr005960",
+    "http://www.loc.gov/resource/g4051p.rr005960/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "union pacific railway company",
+    "g.w. & c.b. colton & co"
+   ],
+   "date": "1888",
+   "dates": [
+    "1888"
+   ],
+   "description": [
+    "Strip map of western United States from Illinois to California showing relief by hachures, drainage, cities and towns, railroads, and the Union Pacific System in red."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:55.210Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98688839/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005960.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005960.gif#h=150&w=427",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005960/full/pct:12.5/0/default.jpg#h=440&w=1254",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005960/full/pct:25/0/default.jpg#h=881&w=2508"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2002-12-14t20:37:42",
+    "98688839",
+    "2025-06-07t18:45:22.300000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "railroad maps, 1828-1900",
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 39.98315,
+   "shelf_id": "G4051.P3 1888 .G15",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "west (u.s.)",
+    "united states",
+    "railroads",
+    "union pacific railway company",
+    "west",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:32:41.045Z",
+   "title": "Map showing the Union Pacific Railway and branch lines",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98688839/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98688748",
+    "http://www.loc.gov/item/98688748/",
+    "https://search.catalog.loc.gov/instances/1353799a-3e46-5c46-80e4-8707edaccb50",
+    "https://hdl.loc.gov/loc.gmd/g4051p.rr005000",
+    "http://www.loc.gov/resource/g4051p.rr005000/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "northern pacific railroad company",
+    "rand mcnally and company"
+   ],
+   "date": "1882",
+   "dates": [
+    "1882"
+   ],
+   "description": [
+    "Map of the northern and western United States showing relief by hachures, drainage, cities and towns. Color coded to show \"Northern Pacific Lines, Proper, Oregon Railway & Navigation Co's System, Oregon and Transcontinental Branch Lines, Lines to be constructed.\" Fringed lines indicate roads under construction."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:56.739Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98688748/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005000.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005000.gif#h=150&w=334",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005000/full/pct:12.5/0/default.jpg#h=506&w=1127",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005000/full/pct:25/0/default.jpg#h=1013&w=2255"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "98688748",
+    "2014-12-03t14:14:23",
+    "2025-06-07t18:45:21.300000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "railroad maps, 1828-1900",
+    "transportation and communication",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 39.98315,
+   "shelf_id": "G4051.P3 1882 .R36",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "northern pacific railroad company",
+    "west (u.s.)",
+    "united states",
+    "railroads",
+    "west",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:32:26.969Z",
+   "title": "Northern Pacific Railroad Co.--completed road, September 5th, 1882",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98688748/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-07",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-07",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-04",
+   "main-catalog-split-04",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "paprika-iabooks",
+   "fsa",
+   "catalog-split-08",
+   "fsa-owi-black-and-white-negatives",
+   "main-catalog-split-08",
+   "main-catalog"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 3.954282283782959,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "98688835/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/98688835/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/98688835/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654770.8690114,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/03026075",
+    "http://www.loc.gov/item/03026075/",
+    "https://search.catalog.loc.gov/instances/f8612ff9-9a78-5d2e-8181-7d232403567b",
+    "https://hdl.loc.gov/loc.gmd/g4050m.gct00105a",
+    "http://www.loc.gov/resource/g4050m.gct00105a/",
+    "https://hdl.loc.gov/loc.gmd/g4050m.gct00105b",
+    "http://www.loc.gov/resource/g4050m.gct00105b/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "geographical surveys west of the 100th meridian (u.s.)",
+    "wright, horatio gouverneur",
+    "humphreys, a. a. (andrew atkinson)",
+    "wheeler, george m. (george montague)"
+   ],
+   "date": "1889",
+   "dates": [
+    "1889"
+   ],
+   "description": [
+    "A. A. Humphreys, chief of engineers until June 1879. Succeeded by H. G. Wright. Date of publication for vol. 2. Astronomy and barometric hypsometry: 1877 (t.p.) Available also through the Library of Congress Web site as a raster image. Form AACR2: ga10 2004-03-02"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:52.576Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-07",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-07"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/03026075/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405m/g4050m/g4050m/gct00105a/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd405m/g4050m/g4050m/gct00105a/ca000001.gif#h=190&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405m:g4050m:g4050m:gct00105a:ca000001/full/pct:12.5/0/default.jpg#h=924&w=731",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405m:g4050m:g4050m:gct00105a:ca000001/full/pct:25/0/default.jpg#h=1848&w=1462"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "03026075",
+    "2025-06-07t23:37:26.700000",
+    "2025-04-25t13:33:15"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "discovery and exploration",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 22.487299,
+   "shelf_id": "QE74 .W6 G1380 .U56 1873 Vault",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "discovery and exploration",
+    "west (u.s.)",
+    "surveys",
+    "united states",
+    "description and travel",
+    "west"
+   ],
+   "timestamp": "2026-04-29T15:42:50.105Z",
+   "title": "Report upon United States Geographical surveys west of the one hundredth meridian",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/03026075/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/10035482",
+    "http://www.loc.gov/item/10035482/",
+    "http://www.loc.gov/resource/gdcmassbookdig.howwebuiltunionp00dodg_1/",
+    "http://www.loc.gov/resource/scd0001.00161043825/",
+    "https://hdl.loc.gov/loc.gdc/scd0001.00161043825"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "dodge, grenville m."
+   ],
+   "date": "1910",
+   "dates": [
+    "1910"
+   ],
+   "description": [
+    "Presented by Mr. Hale; ordered printed, March 22, 1910. Also available in digital form. Record transcribed from OCLC -- jowe, BIP, 2006-09-03"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2025-08-02T07:05:04.123Z",
+   "group": [
+    "paprika-iabooks",
+    "catalog-split-07",
+    "catalog",
+    "main-catalog-split-07"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/10035482/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:howwebuiltunionp00dodg_1:howwebuiltunionp00dodg_1_0007/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:howwebuiltunionp00dodg_1:howwebuiltunionp00dodg_1_0007/full/pct:6.25/0/default.jpg#h=267&w=151",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:howwebuiltunionp00dodg_1:howwebuiltunionp00dodg_1_0007/full/pct:12.5/0/default.jpg#h=535&w=303",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:howwebuiltunionp00dodg_1:howwebuiltunionp00dodg_1_0007/full/pct:25.0/0/default.jpg#h=1070&w=607",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:howwebuiltunionp00dodg_1:howwebuiltunionp00dodg_1_0007/full/pct:50.0/0/default.jpg#h=2140&w=1215",
+    "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:howwebuiltunionp00dodg_1:howwebuiltunionp00dodg_1_0007/full/pct:100.0/0/default.jpg#h=4280&w=2430"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states"
+   ],
+   "mime_type": [
+    "text/xml",
+    "image/jpeg",
+    "image/jp2",
+    "text/plain",
+    "application/json",
+    "application/pdf"
+   ],
+   "number": [
+    "2018-01-10t18:05:30",
+    "10035482",
+    "http://www.loc.gov/resource/dcmsiabooks.howwebuiltunionp00dodg_1"
+   ],
+   "online_format": [
+    "online text",
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "general collections",
+    "catalog",
+    "selected digitized books"
+   ],
+   "score": 21.530804,
+   "shelf_id": "https://repo.loc.gov/access/public/gdcmassbookdig/howwebuiltunionp00dodg_1/.resource.json",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "west (u.s.)",
+    "united states",
+    "union pacific railroad company",
+    "railroads",
+    "description and travel",
+    "history"
+   ],
+   "timestamp": "2025-08-02T11:18:22.853Z",
+   "title": "How we built the Union Pacific railway, and other railway papers and addresses,",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/10035482/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/pictures/collection/fsa/item/2017784740/",
+    "http://www.loc.gov/item/2017784740/",
+    "http://www.loc.gov/pictures/item/2017784740/",
+    "https://hdl.loc.gov/loc.pnp/fsa.8b23276",
+    "http://www.loc.gov/resource/fsa.8b23276/",
+    "http://lccn.loc.gov/2017784740"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "lee, russell"
+   ],
+   "date": "1939-01-01",
+   "dates": [
+    "1939"
+   ],
+   "description": [
+    "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T20:16:40.977Z",
+   "group": [
+    "fsa",
+    "catalog-split-08",
+    "catalog",
+    "fsa-owi-black-and-white-negatives",
+    "main-catalog-split-08",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017784740/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23276_150px.jpg#h=113&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23276t.gif#h=112&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23276r.jpg#h=480&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23276v.jpg#h=768&w=1024"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "texas",
+    "mclennan county",
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2017784740",
+    "http://www.loc.gov/item/fsa2000015912/pp",
+    "http://www.loc.gov/item/2017784740",
+    "http://www.loc.gov/item/19908407",
+    "2017-08-16t14:27:01"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "american memory",
+    "prints & photographs online catalog (library of congress)",
+    "catalog",
+    "farm security administration/office of war information black-and-white negatives"
+   ],
+   "score": 16.99153,
+   "shelf_id": "LC-USF34- 034662-D [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "safety film negatives",
+    "texas",
+    "west",
+    "mclennan county"
+   ],
+   "timestamp": "2022-04-25T20:03:03.749Z",
+   "title": "Cotton gin yard with cow eating cotton seed hulls. West, Texas",
+   "url": "https://www.loc.gov/item/2017784740/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2017784741/",
+    "http://www.loc.gov/item/2017784741/",
+    "http://www.loc.gov/pictures/item/2017784741/",
+    "https://www.loc.gov/pictures/collection/fsa/item/2017784741/",
+    "http://www.loc.gov/pictures/collection/fsa/item/2017784741/",
+    "http://www.loc.gov/resource/fsa.8b23277/",
+    "https://hdl.loc.gov/loc.pnp/fsa.8b23277",
+    "http://lccn.loc.gov/2017784741"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "lee, russell"
+   ],
+   "date": "1939-01-01",
+   "dates": [
+    "1939"
+   ],
+   "description": [
+    "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T20:23:13.596Z",
+   "group": [
+    "fsa",
+    "catalog-split-09",
+    "catalog",
+    "fsa-owi-black-and-white-negatives",
+    "main-catalog-split-09",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017784741/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23277t.gif#h=111&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23277r.jpg#h=492&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23277v.jpg#h=787&w=1024"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "texas",
+    "mclennan county",
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/2017784741",
+    "2017784741",
+    "2020-11-09t14:50:10",
+    "http://www.loc.gov/item/fsa2000015913/pp",
+    "http://www.loc.gov/item/19908408"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "american memory",
+    "prints & photographs online catalog (library of congress)",
+    "catalog",
+    "farm security administration/office of war information black-and-white negatives"
+   ],
+   "score": 16.99153,
+   "shelf_id": "LC-USF34- 034663-D [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "safety film negatives",
+    "texas",
+    "west",
+    "mclennan county"
+   ],
+   "timestamp": "2022-04-25T20:03:03.749Z",
+   "title": "[Untitled photo, possibly related to: Cotton gin yard with cow eating cotton seed hulls. West, Texas]",
+   "url": "https://www.loc.gov/item/2017784741/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://www.loc.gov/pictures/collection/fsa/item/2017784742/",
+    "http://www.loc.gov/item/2017784742/",
+    "http://www.loc.gov/pictures/item/2017784742/",
+    "https://hdl.loc.gov/loc.pnp/fsa.8b23278",
+    "http://www.loc.gov/resource/fsa.8b23278/",
+    "http://lccn.loc.gov/2017784742"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "lee, russell"
+   ],
+   "date": "1939-01-01",
+   "dates": [
+    "1939"
+   ],
+   "description": [
+    "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T20:16:40.977Z",
+   "group": [
+    "fsa",
+    "catalog-split-10",
+    "catalog",
+    "fsa-owi-black-and-white-negatives",
+    "main-catalog-split-10",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017784742/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23278_150px.jpg#h=112&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23278t.gif#h=112&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23278r.jpg#h=479&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23278v.jpg#h=766&w=1024"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "texas",
+    "mclennan county",
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2017-08-16t14:27:06",
+    "2017784742",
+    "http://www.loc.gov/item/fsa2000015914/pp",
+    "http://www.loc.gov/item/19908409",
+    "http://www.loc.gov/item/2017784742"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "american memory",
+    "prints & photographs online catalog (library of congress)",
+    "catalog",
+    "farm security administration/office of war information black-and-white negatives"
+   ],
+   "score": 16.99153,
+   "shelf_id": "LC-USF34- 034664-D [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "safety film negatives",
+    "texas",
+    "west",
+    "mclennan county"
+   ],
+   "timestamp": "2022-04-25T20:03:03.749Z",
+   "title": "Cotton seed, cotton seed hulls and dry pads of cotton waste in the gin yard. West, Texas",
+   "url": "https://www.loc.gov/item/2017784742/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://www.loc.gov/pictures/item/2017784743/",
+    "http://www.loc.gov/item/2017784743/",
+    "http://www.loc.gov/pictures/item/2017784743/",
+    "https://www.loc.gov/pictures/collection/fsa/item/2017784743/",
+    "http://www.loc.gov/pictures/collection/fsa/item/2017784743/",
+    "http://www.loc.gov/resource/fsa.8b23279/",
+    "http://lccn.loc.gov/2017784743",
+    "https://hdl.loc.gov/loc.pnp/fsa.8b23279"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "lee, russell"
+   ],
+   "date": "1939-01-01",
+   "dates": [
+    "1939"
+   ],
+   "description": [
+    "1 negative : safety ; 3 1/4 x 4 1/4 inches or smaller."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-09-01T20:23:11.730Z",
+   "group": [
+    "fsa",
+    "catalog-split-11",
+    "catalog",
+    "fsa-owi-black-and-white-negatives",
+    "main-catalog-split-11",
+    "main-catalog"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017784743/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23279_150px.jpg#h=115&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23279t.gif#h=112&w=150",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23279r.jpg#h=493&w=640",
+    "https://tile.loc.gov/storage-services/service/pnp/fsa/8b23000/8b23200/8b23279v.jpg#h=788&w=1024"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "texas",
+    "mclennan county",
+    "united states",
+    "west"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/fsa2000015915/pp",
+    "2017784743",
+    "http://www.loc.gov/item/19908410",
+    "http://www.loc.gov/item/2017784743",
+    "2020-11-09t14:50:55"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "prints and photographs division",
+    "american memory",
+    "prints & photographs online catalog (library of congress)",
+    "catalog",
+    "farm security administration/office of war information black-and-white negatives"
+   ],
+   "score": 16.99153,
+   "shelf_id": "LC-USF34- 034665-D [P&P]",
+   "site": [
+    "pictures",
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "safety film negatives",
+    "texas",
+    "west",
+    "mclennan county"
+   ],
+   "timestamp": "2022-04-25T20:03:03.749Z",
+   "title": "[Untitled photo, possibly related to: Children playing in the waste in the gin yard on their way home from school. West, Texas]",
+   "url": "https://www.loc.gov/item/2017784743/"
+  }
+ ],
+ "resources": [
+  {
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 890,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005920/full/pct:12.5/0/default.jpg",
+      "width": 2506
+     },
+     {
+      "height": 1780,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005920/full/pct:25/0/default.jpg",
+      "width": 5012
+     },
+     {
+      "height": 7122,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd405:g4051:g4051p:rr005920/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 22046457,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005920.jp2",
+      "width": 20050
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 16343,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005920.gif",
+      "width": 422
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 428411116,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd405/g4051/g4051p/rr005920Z.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd405/g4051/g4051p/rr005920.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g4051p.rr005920/"
+  }
+ ],
+ "timestamp": 1796654774823
+}

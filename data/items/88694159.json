@@ -1,0 +1,1779 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.4312477,
+   "title": "The Architect Who Designed the District of Columbia \u2013 Pic of the Week",
+   "url": "https://blogs.loc.gov/law/2023/12/the-architect-who-designed-the-district-of-columbia-pic-of-the-week/"
+  },
+  {
+   "score": 6.4312477,
+   "title": "Francophone Folly in the Capital City",
+   "url": "https://blogs.loc.gov/maps/2022/07/francophone-folly-in-the-capital-city/"
+  },
+  {
+   "score": 5.980495,
+   "title": "Handle System Error Report Form | Contact",
+   "url": "http://www.loc.gov/contact/handle-system-error-report/"
+  },
+  {
+   "score": 5.980495,
+   "title": "Today in History - December 6",
+   "url": "https://www.loc.gov/item/today-in-history/december-06/"
+  }
+ ],
+ "cite_this": {
+  "apa": "L'Enfant, P. C. &amp; Thackara & Vallance. (1792) <cite>Plan of the city of Washington</cite>. [Philadelphia: s.n] [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/88694159/.",
+  "chicago": "L'Enfant, Pierre Charles, and  Thackara & Vallance. <cite>Plan of the city of Washington</cite>. [Philadelphia: s.n, 1792] Map. https://www.loc.gov/item/88694159/.",
+  "mla": "L'Enfant, Pierre Charles, and  Thackara & Vallance. <cite>Plan of the city of Washington</cite>. [Philadelphia: s.n, 1792] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/88694159/&gt;."
+ },
+ "item": {
+  "_version_": 1863822786318827520,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/88694159",
+   "http://www.loc.gov/item/88694159/",
+   "https://search.catalog.loc.gov/instances/2086c9b1-7cb4-5991-b92f-cc4568f7f724",
+   "https://hdl.loc.gov/loc.gmd/g3850.ct000509",
+   "http://www.loc.gov/resource/g3850.ct000509/"
+  ],
+  "call_number": [
+   "G3850 1792 .L4"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "L'Enfant, Pierre Charles, 1754-1825",
+   "Thackara & Vallance"
+  ],
+  "contributors": [
+   {
+    "l'enfant, pierre charles": "https://www.loc.gov/search/?fa=contributor:l%27enfant,+pierre+charles&fo=json"
+   },
+   {
+    "thackara & vallance": "https://www.loc.gov/search/?fa=contributor:thackara+%26+vallance&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[Philadelphia : s.n., 1792]"
+  ],
+  "date": "1792",
+  "dates": [
+   {
+    "1792": "https://www.loc.gov/search/?dates=1792/1792&fo=json"
+   }
+  ],
+  "description": [
+   "Printed from the same plate as the map appearing in The universal asylum, and Columbian magazine, Philadelphia, Mar. 1792. Includes latitude/longitude statement. Available also through the Library of Congress Web site as a raster image. LC copy 1 mounted on cloth backing and annotated in lead pencil: 1st printed edition of the L'Enfant plan. Copy 2 trimmed and mounted on cloth backing. Phillips. Washington 1280 2 copies Vault DCP"
+  ],
+  "digital_id": [
+   "http://hdl.loc.gov/loc.gmd/g3850.ct000509"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:40:03.430Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/88694159#gmd.mar",
+   "http://lccn.loc.gov/88694159#catalog-split-02"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Maps"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-02",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-02"
+  ],
+  "hassegments": false,
+  "id": "http://www.loc.gov/item/88694159/",
+  "iiif_manifest_url": "https://www.loc.gov/item/88694159/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct000509.gif",
+   "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct000509.gif#h=150&w=189",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct000509/full/pct:12.5/0/default.jpg#h=638&w=803",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct000509/full/pct:25/0/default.jpg#h=1276&w=1606"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G3850 1792 .L4"
+   ],
+   "contributors": [
+    "L'Enfant, Pierre Charles, 1754-1825",
+    "Thackara & Vallance"
+   ],
+   "created_published": [
+    "[Philadelphia : s.n., 1792]"
+   ],
+   "date": "1792",
+   "digital_id": [
+    "http://hdl.loc.gov/loc.gmd/g3850.ct000509"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Maps"
+   ],
+   "language": [
+    "eng"
+   ],
+   "location": [
+    "Washington (D.C.)"
+   ],
+   "medium": [
+    "1 map ; 21 x 26 cm., on sheet 35 x 43 cm."
+   ],
+   "notes": [
+    "Printed from the same plate as the map appearing in The universal asylum, and Columbian magazine, Philadelphia, Mar. 1792.",
+    "Includes latitude/longitude statement.",
+    "Available also through the Library of Congress Web site as a raster image.",
+    "LC copy 1 mounted on cloth backing and annotated in lead pencil: 1st printed edition of the L'Enfant plan. Copy 2 trimmed and mounted on cloth backing.",
+    "Phillips. Washington 1280",
+    "2 copies",
+    "Vault",
+    "DCP"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Washington (D.C.)--Maps--Early works to 1800",
+    "United States--District of Columbia--Washington"
+   ],
+   "title": "Plan of the city of Washington"
+  },
+  "language": [
+   "english"
+  ],
+  "languages": [
+   {
+    "english": "https://www.loc.gov/search/?fa=language:english&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "88694159",
+  "location": [
+   "united states",
+   "washington",
+   "district of columbia",
+   "washington d.c."
+  ],
+  "location_city": [
+   "washington"
+  ],
+  "location_country": [
+   "united states"
+  ],
+  "location_state": [
+   "district of columbia"
+  ],
+  "locations": [
+   {
+    "district of columbia": "https://www.loc.gov/search/?fa=location:district+of+columbia&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=location:united+states&fo=json"
+   },
+   {
+    "washington": "https://www.loc.gov/search/?fa=location:washington&fo=json"
+   },
+   {
+    "washington d.c.": "https://www.loc.gov/search/?fa=location:washington+d.c.&fo=json"
+   }
+  ],
+  "locations_city": [
+   {
+    "washington": "https://www.loc.gov/search/?fa=location_city:washington&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "united states": "https://www.loc.gov/search/?fa=location_country:united+states&fo=json"
+   }
+  ],
+  "locations_state": [
+   {
+    "district of columbia": "https://www.loc.gov/search/?fa=location_state:district+of+columbia&fo=json"
+   }
+  ],
+  "medium": [
+   "1 map ; 21 x 26 cm., on sheet 35 x 43 cm."
+  ],
+  "mime_type": [
+   "image/gif",
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "Printed from the same plate as the map appearing in The universal asylum, and Columbian magazine, Philadelphia, Mar. 1792.",
+   "Includes latitude/longitude statement.",
+   "LC copy 1 mounted on cloth backing and annotated in lead pencil: 1st printed edition of the L'Enfant plan. Copy 2 trimmed and mounted on cloth backing.",
+   "Phillips. Washington 1280",
+   "2 copies",
+   "Vault",
+   "DCP"
+  ],
+  "number": [
+   "sheet",
+   "2025-06-07t18:38:30.400000",
+   "2002-12-14t18:47:38",
+   "88694159"
+  ],
+  "number_carrier_type": [
+   "sheet"
+  ],
+  "number_lccn": [
+   "88694159"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:38:30.400000",
+   "2002-12-14t18:47:38"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/88694159/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/88694159/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/88694159/dc"
+   }
+  ],
+  "partof": [
+   {
+    "count": 3921,
+    "title": "cities and towns",
+    "url": "https://www.loc.gov/collections/cities-and-towns/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "caption": "Copy 1",
+    "files": 1,
+    "image": "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct000509.gif",
+    "url": "https://www.loc.gov/resource/g3850.ct000509/"
+   }
+  ],
+  "rights": [
+   "<p><strong>The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.</strong></p>\n<p>Credit Line: Library of Congress, Geography and Map Division.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>\n"
+  ],
+  "score": 17.157427,
+  "shard": "01",
+  "shelf_id": "G3850 1792 .L4",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "united states",
+   "maps",
+   "washington (d.c.)",
+   "early works to 1800",
+   "washington",
+   "district of columbia"
+  ],
+  "subject_headings": [
+   "Washington (D.C.)--Maps--Early works to 1800",
+   "United States--District of Columbia--Washington"
+  ],
+  "subjects": [
+   {
+    "district of columbia": "https://www.loc.gov/search/?fa=subject:district+of+columbia&fo=json"
+   },
+   {
+    "early works to 1800": "https://www.loc.gov/search/?fa=subject:early+works+to+1800&fo=json"
+   },
+   {
+    "maps": "https://www.loc.gov/search/?fa=subject:maps&fo=json"
+   },
+   {
+    "united states": "https://www.loc.gov/search/?fa=subject:united+states&fo=json"
+   },
+   {
+    "washington": "https://www.loc.gov/search/?fa=subject:washington&fo=json"
+   },
+   {
+    "washington (d.c.)": "https://www.loc.gov/search/?fa=subject:washington+%28d.c.%29&fo=json"
+   }
+  ],
+  "timestamp": "2026-04-29T16:25:21.564Z",
+  "title": "Plan of the city of Washington",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/88694159/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/88694120",
+    "http://www.loc.gov/item/88694120/",
+    "https://search.catalog.loc.gov/instances/3a1b42ff-5cc3-5055-9cfe-c9993a4a051d",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct004191",
+    "http://www.loc.gov/resource/g3850.ct004191/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thackara & vallance",
+    "l'enfant, pierre charles"
+   ],
+   "date": "1794",
+   "dates": [
+    "1794"
+   ],
+   "description": [
+    "Relief shown by hachures. Watermark: SL. Includes latitude/longitude statement. Available also through the Library of Congress Web site as a raster image. LC copy accompanied by printed exhibit caption slip, mounted on cloth backing, and annotated in pencil in lower margin: The final version of the L'Enfant Plan, probably printed in 1794 ... Vault DCP"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:35.101Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/88694120/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004191.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004191.gif#h=124&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004191/full/pct:12.5/0/default.jpg#h=496&w=602",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004191/full/pct:25/0/default.jpg#h=993&w=1204"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington",
+    "district of columbia",
+    "washington d.c."
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "88694120",
+    "sheet",
+    "2014-08-11t11:01:09",
+    "2025-06-07t18:38:29.700000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 55.17535,
+   "shelf_id": "G3850 1794 .L4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "maps",
+    "washington (d.c.)",
+    "early works to 1800",
+    "washington",
+    "district of columbia"
+   ],
+   "timestamp": "2026-04-29T16:25:21.564Z",
+   "title": "Plan of the city of Washington",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/88694120/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2017593100",
+    "http://www.loc.gov/item/2017593100/",
+    "https://search.catalog.loc.gov/instances/5f430302-120d-5b93-ab54-b65913795af2",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct008648",
+    "http://www.loc.gov/resource/g3850.ct008648/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thackara & vallance",
+    "volney, c.-f. (constantin-fran\u00e7ois)",
+    "ellicott, andrew",
+    "thornton, william"
+   ],
+   "date": "1798",
+   "dates": [
+    "1798"
+   ],
+   "description": [
+    "Shows proposed streets, block numbers, and proposed government buildings; also shows proposed \"University\" area (which does not appear on the original 1792 edition). Relief shown by hachures; depths shown by soundings. Also covers Georgetown. Black-ink script added at right-hand edge: Presented to M'r Volney the 9th of february [thus] 1798 by W'm Thornton commissioner to the public Buildings. A second inked script describing the colors indicating house types (dated \"February 1798\") appears below the first script. Annotated in red hand-coloration to show locations of brick houses and in blue to show locations of frame houses. Watermark on left side: Bud[unclear]n; on right side: \"GB\" [under fleur-de-lis]. LC copy imperfect: Fold-lined (8 panels). Includes text, notes, and Washington coat-of-arms. Annotated in ink script on verso: Federal-City. Available also through the Library of Congress Web site as a raster image. DCP"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:38:50.380Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/2017593100/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct008648.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct008648.gif#h=107&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct008648/full/pct:12.5/0/default.jpg#h=787&w=1099",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct008648/full/pct:25/0/default.jpg#h=1575&w=2198"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington d.c.",
+    "washington",
+    "district of columbia",
+    "georgetown"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t07:50:18.700000",
+    "sheet",
+    "2017593100",
+    "2025-01-15t13:56:42"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division",
+    "cultural landscapes"
+   ],
+   "score": 46.44358,
+   "shelf_id": "G3850 1798 .E4",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "buildings, structures, etc",
+    "united states",
+    "maps",
+    "dwellings",
+    "washington (d.c.)",
+    "early works to 1800",
+    "washington",
+    "georgetown (washington, d.c.)",
+    "early maps",
+    "district of columbia",
+    "georgetown"
+   ],
+   "timestamp": "2026-04-29T16:10:14.418Z",
+   "title": "Plan of the city of Washington in the territory of Columbia : ceded by the states of Virginia and Maryland to the United States of America, and by them established as the seat of their government, after the year MDCCC",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2017593100/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/88694161",
+    "http://www.loc.gov/item/88694161/",
+    "https://search.catalog.loc.gov/instances/c5a6a6af-640c-537a-9f1c-61804d79193b",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct003573a",
+    "http://www.loc.gov/resource/g3850.ct003573a/",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct003573b",
+    "http://www.loc.gov/resource/g3850.ct003573b/",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct003573c",
+    "http://www.loc.gov/resource/g3850.ct003573c/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thackara & vallance",
+    "ellicott, andrew"
+   ],
+   "date": "1792",
+   "dates": [
+    "1792"
+   ],
+   "description": [
+    "Shows block numbers and proposed government buildings. Relief shown by hachures. Depths shown by soundings. Also covers Georgetown. Watermark: [crown over fleur-de-lis]. Includes text, notes, and coat-of-arms. Fold-lined and mounted on cloth backing. Available also through the Library of Congress Web site as a raster image. Phillips. Washington 1279 DCP"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:33.557Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/88694161/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct003573a.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct003573a.gif#h=150&w=174",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct003573a/full/pct:12.5/0/default.jpg#h=1325&w=1535",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct003573a/full/pct:25/0/default.jpg#h=2651&w=3070"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "georgetown (washington)",
+    "united states",
+    "washington d.c.",
+    "washington",
+    "district of columbia",
+    "georgetown"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t18:38:30.300000",
+    "sheet",
+    "88694161",
+    "2019-09-06t14:56:01"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 46.44358,
+   "shelf_id": "G3850 1792 .E44 G3850 1792 .E44 G3850 1792 .E44",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "maps",
+    "washington (d.c.)",
+    "early works to 1800",
+    "washington",
+    "georgetown (washington, d.c.)",
+    "early maps",
+    "district of columbia",
+    "georgetown (washington)"
+   ],
+   "timestamp": "2026-04-29T16:25:21.564Z",
+   "title": "Plan of the city of Washington in the territory of Columbia : ceded by the states of Virginia and Maryland to the United States of America, and by them established as the seat of their government, after the year MDCCC",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/88694161/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/88694164",
+    "http://www.loc.gov/item/88694164/",
+    "https://search.catalog.loc.gov/instances/217a0f8d-2cbc-5f42-8af1-aeeaac036d52",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct004347",
+    "http://www.loc.gov/resource/g3850.ct004347/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thackara & vallance",
+    "u.s. coast and geodetic survey",
+    "ellicott, andrew"
+   ],
+   "date": "1792",
+   "dates": [
+    "1792"
+   ],
+   "description": [
+    "Shows block numbers and proposed government buildings. Relief shown by hachures. Depths shown by soundings. Also covers Georgetown. Facsimile. Includes text, notes, and coat-of-arms. At top center: Plate no. 2340. In left upper margin: No. 3035 price 45 cents. Available also through the Library of Congress Web site as a raster image. Original version: Engrav'd by Thackara & Vallance Philad'a 1792. [Philadelphia : s.n., 1792]. LC copies variously soiled, torn, fold-lined, laminated, and mounted on cloth backing. 3 copies DCP"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:56.333Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-14",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-14"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/88694164/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004347.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004347.gif#h=112&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004347/full/pct:12.5/0/default.jpg#h=820&w=1103",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004347/full/pct:25/0/default.jpg#h=1641&w=2206"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington d.c.",
+    "washington",
+    "district of columbia",
+    "georgetown"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "sheet",
+    "2025-06-07t18:38:30.600000",
+    "88694164",
+    "2015-03-09t10:55:29"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 46.44358,
+   "shelf_id": "G3850 1792 .E41 1921",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "maps",
+    "facsimiles",
+    "washington (d.c.)",
+    "early works to 1800",
+    "washington",
+    "georgetown (washington, d.c.)",
+    "district of columbia",
+    "georgetown"
+   ],
+   "timestamp": "2026-04-29T16:25:21.564Z",
+   "title": "Plan of the city of Washington in the territory of Columbia : ceded by the states of Virginia and Maryland to the United States of America, and by them established as the seat of their government, after the year MDCCC",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/88694164/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/88694170",
+    "http://www.loc.gov/item/88694170/",
+    "https://search.catalog.loc.gov/instances/e02de4b0-2d70-518f-baf8-c809541501b1",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct004351",
+    "http://www.loc.gov/resource/g3850.ct004351/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "norris peters co",
+    "thackara & vallance",
+    "ellicott, andrew"
+   ],
+   "date": "1792",
+   "dates": [
+    "1792"
+   ],
+   "description": [
+    "Shows block numbers and proposed government buildings. Relief shown by hachures. Depths shown by soundings. Also covers Georgetown. Facsimile. Includes text, notes, and coat-of-arms. At upper left: No. 3035, price 30 [cents]. Available also through the Library of Congress Web site as a raster image. Original version: Engrav'd by Thackara & Vallance Philad'a 1792. [Philadelphia : s.n., 1792]. LC copy 1 laminated and mounted on cloth backing. Copy 2 torn, fold-lined, and rubber-stamped. 2 copies DCP"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:56.333Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-11"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/88694170/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004351.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004351.gif#h=119&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004351/full/pct:12.5/0/default.jpg#h=666&w=839",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004351/full/pct:25/0/default.jpg#h=1332&w=1678"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington d.c.",
+    "washington",
+    "district of columbia",
+    "georgetown"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t18:38:30.300000",
+    "sheet",
+    "2015-04-06t08:25:27",
+    "88694170"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 46.44358,
+   "shelf_id": "G3850 1792 .E4 189-",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "maps",
+    "facsimiles",
+    "washington (d.c.)",
+    "early works to 1800",
+    "washington",
+    "georgetown (washington, d.c.)",
+    "district of columbia",
+    "georgetown"
+   ],
+   "timestamp": "2026-04-29T16:25:21.564Z",
+   "title": "Plan of the city of Washington in the territory of Columbia : ceded by the states of Virginia and Maryland to the United States of America, and by them established as the seat of their government, after the year MDCCC",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/88694170/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/88694172",
+    "http://www.loc.gov/item/88694172/",
+    "https://search.catalog.loc.gov/instances/b8b62305-b432-5135-a806-29670c12dc69",
+    "https://hdl.loc.gov/loc.gmd/g3850.ct004352",
+    "http://www.loc.gov/resource/g3850.ct004352/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thackara & vallance",
+    "u.s. coast and geodetic survey",
+    "ellicott, andrew"
+   ],
+   "date": "1792",
+   "dates": [
+    "1792"
+   ],
+   "description": [
+    "Shows block numbers and proposed government buildings. Relief shown by hachures. Depths shown by soundings. Also covers Georgetown. Facsimile. Includes text, notes, and coat-of-arms. At upper left of some copies: No. 3035 price 30 cents. Available also through the Library of Congress Web site as a raster image. Original version: Engrav'd by Thackara & Vallance Philad'a 1792. [Philadelphia : s.n., 1792]. LC copies variously fold-lined, missing small edge sections, halved, annotated in pencil, laminated, and mounted on cloth backing. 3 copies DCP"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:00.297Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-13"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/88694172/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004352.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct004352.gif#h=108&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004352/full/pct:12.5/0/default.jpg#h=793&w=1103",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004352/full/pct:25/0/default.jpg#h=1586&w=2207"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington d.c.",
+    "washington",
+    "district of columbia",
+    "georgetown"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t18:38:30.200000",
+    "sheet",
+    "2015-03-09t11:38:12",
+    "88694172"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 46.44358,
+   "shelf_id": "G3850 1792 .E4 1886",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "united states",
+    "maps",
+    "facsimiles",
+    "washington (d.c.)",
+    "early works to 1800",
+    "washington",
+    "georgetown (washington, d.c.)",
+    "district of columbia",
+    "georgetown"
+   ],
+   "timestamp": "2026-04-29T16:25:21.564Z",
+   "title": "Plan of the city of Washington in the territory of Columbia : ceded by the states of Virginia and Maryland to the United States of America, and by them established as the seat of their government, after the year MDCCC",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/88694172/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-02",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-02",
+   "catalog-split-06",
+   "main-catalog-split-06",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-11",
+   "main-catalog-split-11",
+   "catalog-split-14",
+   "main-catalog-split-14",
+   "catalog-split-13",
+   "main-catalog-split-13",
+   "catalog-split-09",
+   "pga",
+   "main-catalog-split-09",
+   "popular-graphic-arts",
+   "catalog-split-10",
+   "main-catalog-split-10",
+   "catalog-split-15",
+   "main-catalog-split-15"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 28.088773012161255,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "88694159/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/88694159/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/88694159/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654742.605399,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/90716011",
+    "http://www.loc.gov/item/90716011/",
+    "https://search.catalog.loc.gov/instances/a74d336d-d3dc-563b-b4d1-c0c2d7a0fd77",
+    "https://hdl.loc.gov/loc.pnp/pga.00668",
+    "http://www.loc.gov/resource/pga.00668/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b52982",
+    "http://www.loc.gov/resource/cph.3b52982/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a07918",
+    "http://www.loc.gov/resource/cph.3a07918/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b51240",
+    "http://www.loc.gov/resource/cph.3b51240/",
+    "https://hdl.loc.gov/loc.gmd/g3851a.pm001071",
+    "http://www.loc.gov/resource/g3851a.pm001071/",
+    "https://www.loc.gov/pictures/item/90716011/",
+    "http://www.loc.gov/pictures/item/90716011/",
+    "https://www.loc.gov/pictures/collection/pga/item/90716011/",
+    "http://www.loc.gov/pictures/collection/pga/item/90716011/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives",
+    "parsons, charles r. (charles richard)"
+   ],
+   "date": "1880",
+   "dates": [
+    "1880"
+   ],
+   "description": [
+    "Bird's-eye view of Washington, D.C. from above the Potomac River, looking north; prominent features listed below image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:36.285Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-09",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90716011/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001071.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001071.gif#h=150&w=213",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001071/full/pct:12.5/0/default.jpg#h=1020&w=1449",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001071/full/pct:25/0/default.jpg#h=2041&w=2898"
+   ],
+   "index": 1,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington",
+    "district of columbia",
+    "washington d.c."
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "http://www.loc.gov/item/11540425",
+    "sheet",
+    "online resource",
+    "2014-06-16t06:57:36",
+    "2025-06-06t17:39:07.300000",
+    "http://www.loc.gov/item/90716011",
+    "90716011"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "panoramic maps",
+    "prints and photographs division",
+    "catalog",
+    "geography and map division",
+    "popular graphic arts"
+   ],
+   "score": 31.551672,
+   "shelf_id": "PGA - Currier & Ives--City of Washington ...",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "lithographs",
+    "united states capitol (washington, d.c.)",
+    "united states",
+    "color",
+    "washington (d.c.)",
+    "bird's-eye view prints",
+    "washington",
+    "cityscape prints",
+    "district of columbia"
+   ],
+   "timestamp": "2026-04-29T16:26:41.052Z",
+   "title": "The City of Washington birds-eye view from the Potomac-looking north",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90716011/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/90716012",
+    "http://www.loc.gov/item/90716012/",
+    "https://search.catalog.loc.gov/instances/76484801-e1dd-50ea-bcfb-6447acea7279",
+    "https://hdl.loc.gov/loc.pnp/cph.3b52352",
+    "http://www.loc.gov/resource/cph.3b52352/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a05071",
+    "http://www.loc.gov/resource/cph.3a05071/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b51384",
+    "http://www.loc.gov/resource/cph.3b51384/",
+    "https://hdl.loc.gov/loc.pnp/cph.3j00154",
+    "http://www.loc.gov/resource/cph.3j00154/",
+    "https://hdl.loc.gov/loc.gmd/g3851a.pm001073",
+    "http://www.loc.gov/resource/g3851a.pm001073/",
+    "https://www.loc.gov/pictures/item/90716012/",
+    "http://www.loc.gov/pictures/item/90716012/",
+    "https://www.loc.gov/pictures/collection/pga/item/90716012/",
+    "http://www.loc.gov/pictures/collection/pga/item/90716012/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "currier & ives"
+   ],
+   "date": "1892",
+   "dates": [
+    "1892"
+   ],
+   "description": [
+    "Bird's-eye view of Washington, D.C. looking north from the Potomac River with the Washington Monument in the foreground; prominent building and place names are listed below the image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:56.333Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-10",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/90716012/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001073.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001073.gif#h=150&w=228",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001073/full/pct:12.5/0/default.jpg#h=887&w=1350",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001073/full/pct:25/0/default.jpg#h=1775&w=2700"
+   ],
+   "index": 2,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington",
+    "district of columbia",
+    "washington d.c."
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "2013-05-25t10:14:20",
+    "http://www.loc.gov/item/90716012",
+    "90716012",
+    "2025-06-06t17:39:07.400000",
+    "http://www.loc.gov/item/11540426"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "prints and photographs division",
+    "panoramic maps",
+    "geography and map division",
+    "popular graphic arts"
+   ],
+   "score": 31.551672,
+   "shelf_id": "PGA - Currier & Ives--City of Washington ...",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "lithographs",
+    "united states",
+    "color",
+    "washington (d.c.)",
+    "bird's-eye view prints",
+    "washington monument (washington, d.c.)",
+    "washington",
+    "cityscape prints",
+    "district of columbia"
+   ],
+   "timestamp": "2026-04-29T16:26:41.052Z",
+   "title": "The City of Washington Birds-Eye view from the Potomac-looking North",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/90716012/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98509689",
+    "http://www.loc.gov/item/98509689/",
+    "https://search.catalog.loc.gov/instances/44175509-997e-50bc-bfb4-f4290be37f21",
+    "https://hdl.loc.gov/loc.pnp/pga.02580",
+    "http://www.loc.gov/resource/pga.02580/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b11858",
+    "http://www.loc.gov/resource/cph.3b11858/",
+    "https://hdl.loc.gov/loc.gmd/g3851a.pm104798",
+    "http://www.loc.gov/resource/g3851a.pm104798/",
+    "https://www.loc.gov/pictures/item/98509689/",
+    "http://www.loc.gov/pictures/item/98509689/",
+    "https://www.loc.gov/pictures/collection/pga/item/98509689/",
+    "http://www.loc.gov/pictures/collection/pga/item/98509689/",
+    "https://hdl.loc.gov/loc.pnp/pga.02580",
+    "https://hdl.loc.gov/loc.pnp/cph.3b11858"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "e. sachse & co"
+   ],
+   "date": "1857",
+   "dates": [
+    "1857"
+   ],
+   "description": [
+    "Bird's-eye view of Washington, D.C. looking east with the U.S. Capitol in the foreground."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:41.742Z",
+   "group": [
+    "gmd.mar",
+    "pga",
+    "catalog-split-06",
+    "catalog",
+    "general-maps",
+    "popular-graphic-arts",
+    "main-catalog-split-06"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98509689/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm104798.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm104798.gif#h=150&w=237",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm104798/full/pct:12.5/0/default.jpg#h=791&w=1247",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm104798/full/pct:25/0/default.jpg#h=1582&w=2495"
+   ],
+   "index": 3,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington",
+    "district of columbia",
+    "washington d.c."
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "online resource",
+    "http://www.loc.gov/item/11716697",
+    "http://www.loc.gov/item/98509689",
+    "98509689",
+    "2025-08-15t18:14:40.500000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "prints and photographs division",
+    "panoramic maps",
+    "geography and map division",
+    "popular graphic arts"
+   ],
+   "score": 31.551672,
+   "shelf_id": "PGA - Sachse (E.) & Co.--Panoramic view of Washington City [...]",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "lithographs",
+    "united states capitol (washington, d.c.)",
+    "united states",
+    "color",
+    "washington (d.c.)",
+    "bird's-eye view prints",
+    "washington",
+    "cityscape prints",
+    "district of columbia"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "Panoramic view of Washington City from the new dome of the Capitol, looking east",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98509689/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98509691",
+    "http://www.loc.gov/item/98509691/",
+    "https://search.catalog.loc.gov/instances/f1afe86b-57dd-5e40-8cd1-56c25c577fd8",
+    "https://hdl.loc.gov/loc.pnp/pga.02582",
+    "http://www.loc.gov/resource/pga.02582/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b52174",
+    "http://www.loc.gov/resource/cph.3b52174/",
+    "https://hdl.loc.gov/loc.gmd/g3851a.pm001069",
+    "http://www.loc.gov/resource/g3851a.pm001069/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a07916",
+    "http://www.loc.gov/resource/cph.3a07916/",
+    "https://www.loc.gov/pictures/item/98509691/",
+    "http://www.loc.gov/pictures/item/98509691/",
+    "https://www.loc.gov/pictures/collection/pga/item/98509691/",
+    "http://www.loc.gov/pictures/collection/pga/item/98509691/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "e. sachse & co"
+   ],
+   "date": "1856",
+   "dates": [
+    "1856"
+   ],
+   "description": [
+    "Bird's-eye view of Washington, D.C. looking west with the U.S. Capitol in the foreground."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:45.215Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-15",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-15",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98509691/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001069.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001069.gif#h=150&w=230",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001069/full/pct:12.5/0/default.jpg#h=825&w=1267",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001069/full/pct:25/0/default.jpg#h=1650&w=2535"
+   ],
+   "index": 4,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington",
+    "district of columbia",
+    "washington d.c."
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "http://www.loc.gov/item/11716699",
+    "http://www.loc.gov/item/98509691",
+    "online resource",
+    "98509691",
+    "2025-06-06t17:55:59.700000",
+    "2013-06-15t11:09:34"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "prints and photographs division",
+    "panoramic maps",
+    "geography and map division",
+    "popular graphic arts"
+   ],
+   "score": 31.551672,
+   "shelf_id": "PGA - Sachse (E.)--Panoramic view of Washington City...",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "lithographs",
+    "united states capitol (washington, d.c.)",
+    "united states",
+    "color",
+    "washington (d.c.)",
+    "bird's-eye view prints",
+    "washington",
+    "cityscape prints",
+    "district of columbia"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "Panoramic view of Washington City from the new dome of the Capitol, looking west",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98509691/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98515951",
+    "http://www.loc.gov/item/98515951/",
+    "https://search.catalog.loc.gov/instances/c4bf87f5-5bc6-50e2-8ebb-d7451d750eee",
+    "https://hdl.loc.gov/loc.pnp/pga.02581",
+    "http://www.loc.gov/resource/pga.02581/",
+    "https://hdl.loc.gov/loc.pnp/cph.3b52281",
+    "http://www.loc.gov/resource/cph.3b52281/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a07892",
+    "http://www.loc.gov/resource/cph.3a07892/",
+    "https://hdl.loc.gov/loc.gmd/g3851a.pm001067",
+    "http://www.loc.gov/resource/g3851a.pm001067/",
+    "https://www.loc.gov/pictures/item/98515951/",
+    "http://www.loc.gov/pictures/item/98515951/",
+    "https://www.loc.gov/pictures/collection/pga/item/98515951/",
+    "http://www.loc.gov/pictures/collection/pga/item/98515951/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "e. sachse & co"
+   ],
+   "date": "1852",
+   "dates": [
+    "1852"
+   ],
+   "description": [
+    "Bird's-eye view of Washington, D.C. looking west with the U.S. Capitol in the foreground."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:45.215Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-11",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-11",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98515951/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001067.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001067.gif#h=150&w=210",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001067/full/pct:12.5/0/default.jpg#h=823&w=1151",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001067/full/pct:25/0/default.jpg#h=1647&w=2302"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington",
+    "district of columbia",
+    "washington d.c."
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "2025-06-06t17:56:34.800000",
+    "sheet",
+    "http://www.loc.gov/item/11722368",
+    "98515951",
+    "online resource",
+    "2015-06-15t13:28:25",
+    "http://www.loc.gov/item/98515951"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "prints and photographs division",
+    "panoramic maps",
+    "geography and map division",
+    "popular graphic arts"
+   ],
+   "score": 31.551672,
+   "shelf_id": "PGA - Sachse (E.) & Co.--View of Washington",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "lithographs",
+    "united states capitol (washington, d.c.)",
+    "united states",
+    "color",
+    "washington (d.c.)",
+    "bird's-eye view prints",
+    "washington",
+    "cityscape prints",
+    "district of columbia"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "View of Washington",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98515951/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98515962",
+    "http://www.loc.gov/item/98515962/",
+    "https://search.catalog.loc.gov/instances/ae15dd2b-d424-5f98-b1a9-4a1ea1ca048c",
+    "https://hdl.loc.gov/loc.pnp/pga.02579",
+    "http://www.loc.gov/resource/pga.02579/",
+    "https://hdl.loc.gov/loc.pnp/cph.3a17520",
+    "http://www.loc.gov/resource/cph.3a17520/",
+    "https://hdl.loc.gov/loc.gmd/g3851a.pm001072",
+    "http://www.loc.gov/resource/g3851a.pm001072/",
+    "https://www.loc.gov/pictures/item/98515962/",
+    "http://www.loc.gov/pictures/item/98515962/",
+    "https://www.loc.gov/pictures/collection/pga/item/98515962/",
+    "http://www.loc.gov/pictures/collection/pga/item/98515962/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "a. sachse & co"
+   ],
+   "date": "1860",
+   "dates": [
+    "1860"
+   ],
+   "description": [
+    "Bird's-eye view of Washington, D.C. with vignettes of prominent government and cultural buildings, and monuments depicted along the sides and bottom of the image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:39:51.159Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-13",
+    "catalog",
+    "pga",
+    "general-maps",
+    "main-catalog-split-13",
+    "popular-graphic-arts"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/98515962/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001072.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3851/g3851a/pm001072.gif#h=150&w=230",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001072/full/pct:12.5/0/default.jpg#h=844&w=1296",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:pm001072/full/pct:25/0/default.jpg#h=1689&w=2592"
+   ],
+   "index": 6,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "united states",
+    "washington",
+    "district of columbia",
+    "washington d.c."
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "image/jpg",
+    "image/tif"
+   ],
+   "number": [
+    "sheet",
+    "online resource",
+    "2025-06-06t17:56:35.500000",
+    "http://www.loc.gov/item/11722379",
+    "98515962",
+    "http://www.loc.gov/item/98515962",
+    "2013-06-15t11:17:54"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "photo, print, drawing"
+   ],
+   "partof": [
+    "cities and towns",
+    "catalog",
+    "prints and photographs division",
+    "panoramic maps",
+    "geography and map division",
+    "popular graphic arts"
+   ],
+   "score": 31.551672,
+   "shelf_id": "PGA - Sachse (A.) & Co.--Birds eye view of the city of Washington [...]",
+   "site": [
+    "catalog",
+    "pictures"
+   ],
+   "subject": [
+    "lithographs",
+    "united states capitol (washington, d.c.)",
+    "united states",
+    "monuments & memorials",
+    "washington (d.c.)",
+    "bird's-eye view prints",
+    "washington",
+    "cityscape prints",
+    "government facilities",
+    "district of columbia"
+   ],
+   "timestamp": "2026-04-29T16:30:49.527Z",
+   "title": "Birds eye view of the city of Washington from the dome of the U.S. Capitol Looking west",
+   "type": [
+    "still image"
+   ],
+   "url": "https://www.loc.gov/item/98515962/"
+  }
+ ],
+ "resources": [
+  {
+   "caption": "Copy 1",
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 638,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct000509/full/pct:12.5/0/default.jpg",
+      "width": 803
+     },
+     {
+      "height": 1276,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct000509/full/pct:25/0/default.jpg",
+      "width": 1606
+     },
+     {
+      "height": 5105,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct000509/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 6403149,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct000509.jp2",
+      "width": 6426
+     },
+     {
+      "height": 150,
+      "levels": 1,
+      "mimetype": "image/gif",
+      "size": 7900,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct000509.gif",
+      "width": 189
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 98439060,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmd385/g3850/g3850/ct000509.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/storage-services/service/gmd/gmd385/g3850/g3850/ct000509.gif",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/g3850.ct000509/"
+  }
+ ],
+ "timestamp": 1796654770694
+}

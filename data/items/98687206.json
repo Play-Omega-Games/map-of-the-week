@@ -1,0 +1,2308 @@
+{
+ "articles_and_essays": [
+  {
+   "score": 6.501797,
+   "title": "A Tale of Two Hebrew Patronesses",
+   "url": "https://blogs.loc.gov/loc/2016/03/a-tale-of-two-hebrew-patronesses/"
+  },
+  {
+   "score": 6.501797,
+   "title": "Sailing the Early Seas with Portolan Charts",
+   "url": "https://blogs.loc.gov/maps/2019/09/sailing-the-early-seas-with-portolan-charts/"
+  },
+  {
+   "score": 6.4656177,
+   "title": "Nautical Charts at the Library of Congress",
+   "url": "https://guides.loc.gov/nautical-charts"
+  },
+  {
+   "score": 6.4656177,
+   "title": "Virtual Orientation \u2013 Nautical Charts in the Geography and Map Division",
+   "url": "https://blogs.loc.gov/maps/2026/02/virtual-orientation-nautical-charts-in-the-geography-and-map-division/"
+  }
+ ],
+ "cite_this": {
+  "apa": "Agnese, B. (1544) <cite>Portolan Atlas of 9 Charts and a World Map, Etc</cite>. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/98687206/.",
+  "chicago": "Agnese, Battista, Active 16Th Century. <cite>Portolan Atlas of 9 Charts and a World Map, Etc</cite>. [1544] Map. https://www.loc.gov/item/98687206/.",
+  "mla": "Agnese, Battista, Active 16Th Century. <cite>Portolan Atlas of 9 Charts and a World Map, Etc</cite>. [1544] Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/98687206/&gt;."
+ },
+ "item": {
+  "_version_": 1863823164038971392,
+  "access_restricted": false,
+  "aka": [
+   "http://lccn.loc.gov/98687206",
+   "http://www.loc.gov/item/98687206/",
+   "https://search.catalog.loc.gov/instances/e2c45034-1708-5d51-9eaa-7791d949893c",
+   "https://hdl.loc.gov/loc.gmd/gmdatlases.98687206",
+   "http://www.loc.gov/resource/gmdatlases.98687206/"
+  ],
+  "call_number": [
+   "G1001 .A4 1544"
+  ],
+  "campaigns": [],
+  "contributor_names": [
+   "Agnese, Battista, active 16th century"
+  ],
+  "contributors": [
+   {
+    "agnese, battista": "https://www.loc.gov/search/?fa=contributor:agnese,+battista&fo=json"
+   }
+  ],
+  "control_number": "",
+  "created_published": [
+   "[ca. 1544]"
+  ],
+  "date": "1544",
+  "dates": [
+   {
+    "1544": "https://www.loc.gov/search/?dates=1544/1544&fo=json"
+   }
+  ],
+  "description": [
+   "\"Battista Agnese, one of the most important Italian Renaissance cartographers, was born in Genoa. He worked in Venice in the period 1536-64, and in about 1544 he produced this sumptuous and well-executed manuscript atlas in pen-and-ink and watercolor with silver and gold illumination on vellum. The atlas reflects the latest geographic knowledge, gained primarily from voyages by Spanish and Portuguese explorers in the first half of the 16th century. A mere 50 years after Columbus's historic voyage of 1492, new information based on direct observation was rapidly changing the European image of the world. Maps one, two, and ten in the atlas all offer views of the Americas. Map one shows the Gulf of California discovered by Francisco de Ulloa in 1539, Yucatan as an island, and partial segments of the east and west coasts of South America. Map two shows the entire Atlantic Coast and parts of the Pacific Coast of North and South America. The river system in South America strongly suggests Brazil as an island. Map ten is an oval world map delineating the route of Magellan's circumnavigation and the routes of the Spanish gold fleets from Peru to Spain, with overland portage across the Isthmus of Panama. In the blue-and-gold clouds surrounding the oval world are cherubs, or wind heads, representing the classical twelve-point winds from which modern compass directions evolved. A version of this world map appears in each of the 71 surviving atlases by Battista Agnese. Maps two and ten include what are among the earliest depictions of Panama. Map nine shows the Mediterranean Coast. The atlas, which also includes an armillary sphere and a finely drawn zodiac chart, was prepared for and dedicated to Hieronimus Ruffault, whose coat of arms faces the dedication. Ruffault was abbot of the Benedictine monastery of Saint Vaast and Saint Adrian in Arras, a northern French city of Gallo-Roman origin.\" World Digital Library."
+  ],
+  "digital_id": [
+   "https://hdl.loc.gov/loc.gmd/gmdatlases.98687206"
+  ],
+  "digitized": true,
+  "display_offsite": true,
+  "extract_timestamp": "2026-04-29T15:40:32.654Z",
+  "extract_urls": [
+   "http://lccn.loc.gov/98687206#gmd.mar",
+   "http://lccn.loc.gov/98687206#catalog-split-14"
+  ],
+  "format": [
+   {
+    "map": "https://www.loc.gov/search/?fa=original_format:map&fo=json"
+   }
+  ],
+  "genre": [
+   "Early maps",
+   "Manuscript maps",
+   "Portolan charts",
+   "World atlases"
+  ],
+  "group": [
+   "gmd.mar",
+   "catalog-split-14",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-14"
+  ],
+  "hassegments": true,
+  "id": "http://www.loc.gov/item/98687206/",
+  "iiif_manifest_url": "https://www.loc.gov/item/98687206/manifest.json",
+  "image_url": [
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/full/pct:12.5/0/default.jpg",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/full/pct:12.5/0/default.jpg#h=1075&w=767",
+   "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/full/pct:25/0/default.jpg#h=2151&w=1534"
+  ],
+  "index": 1,
+  "item": {
+   "call_number": [
+    "G1001 .A4 1544"
+   ],
+   "contributors": [
+    "Agnese, Battista, active 16th century"
+   ],
+   "created_published": [
+    "[ca. 1544]"
+   ],
+   "date": "1544",
+   "digital_id": [
+    "https://hdl.loc.gov/loc.gmd/gmdatlases.98687206"
+   ],
+   "format": [
+    "cartographic"
+   ],
+   "genre": [
+    "Early maps",
+    "Manuscript maps",
+    "Portolan charts",
+    "World atlases"
+   ],
+   "language": [
+    "lat"
+   ],
+   "medium": [
+    "1 ms. atlas (15 leaves) : col. ; 26 cm."
+   ],
+   "notes": [
+    "\"Maps 1, 2, and 10 show America. No. 1 shows the Gulf of California which Ulloa discovered in 1539. On the same map Yucatan is shown as an island, and the east and west coasts of North and South America are only partially shown. On no. 2, the east coasts of North and South America are shown in their entirety and the west coasts only partially. Clumps of trees in green and gold are shown on no. 1, near the Noluccas, and on no. 2, in the Brazilian region of South America. The oval world map (no. 10) shows Magellan's route around the world and a route from Spain to Peru. The 12 wind cherubs on this map are named.\" -- Ristow and Skelton, Nautical charts on vellum in the Library of Congress, 1977.",
+    "Dedicated to Hieronymus Ruffault, Abbot of St. Vaast.",
+    "Each double-page illumination is 21 x 29 cm. Compass rose on inside back cover.",
+    "Pen-and-ink and watercolor, on vellum.",
+    "Title provided by cataloger.",
+    "LC Luso-Hispanic World, 6",
+    "LC Nautical charts on vellum, 5",
+    "List of geographical atlases in the Library of Congress, 5914",
+    "Rosenthal 1914, 1884",
+    "Ruge 1916, p. 17-18",
+    "Skelton, 19",
+    "Wagner 1931, 33",
+    "Available also through the Library of Congress Web site as a raster image."
+   ],
+   "other_title": [
+    "Title from Phillips: Portolan atlas containing 10 maps"
+   ],
+   "repository": [
+    "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+   ],
+   "subjects": [
+    "Earth"
+   ],
+   "summary": [
+    "\"Battista Agnese, one of the most important Italian Renaissance cartographers, was born in Genoa. He worked in Venice in the period 1536-64, and in about 1544 he produced this sumptuous and well-executed manuscript atlas in pen-and-ink and watercolor with silver and gold illumination on vellum. The atlas reflects the latest geographic knowledge, gained primarily from voyages by Spanish and Portuguese explorers in the first half of the 16th century. A mere 50 years after Columbus's historic voyage of 1492, new information based on direct observation was rapidly changing the European image of the world. Maps one, two, and ten in the atlas all offer views of the Americas. Map one shows the Gulf of California discovered by Francisco de Ulloa in 1539, Yucatan as an island, and partial segments of the east and west coasts of South America. Map two shows the entire Atlantic Coast and parts of the Pacific Coast of North and South America. The river system in South America strongly suggests Brazil as an island. Map ten is an oval world map delineating the route of Magellan's circumnavigation and the routes of the Spanish gold fleets from Peru to Spain, with overland portage across the Isthmus of Panama. In the blue-and-gold clouds surrounding the oval world are cherubs, or wind heads, representing the classical twelve-point winds from which modern compass directions evolved. A version of this world map appears in each of the 71 surviving atlases by Battista Agnese. Maps two and ten include what are among the earliest depictions of Panama. Map nine shows the Mediterranean Coast. The atlas, which also includes an armillary sphere and a finely drawn zodiac chart, was prepared for and dedicated to Hieronimus Ruffault, whose coat of arms faces the dedication. Ruffault was abbot of the Benedictine monastery of Saint Vaast and Saint Adrian in Arras, a northern French city of Gallo-Roman origin.\" World Digital Library."
+   ],
+   "title": "[Portolan atlas of 9 charts and a world map, etc.]"
+  },
+  "language": [
+   "latin"
+  ],
+  "languages": [
+   {
+    "latin": "https://www.loc.gov/search/?fa=language:latin&fo=json"
+   }
+  ],
+  "library_of_congress_control_number": "98687206",
+  "location": [
+   "earth"
+  ],
+  "location_country": [
+   "earth"
+  ],
+  "locations": [
+   {
+    "earth": "https://www.loc.gov/search/?fa=location:earth&fo=json"
+   }
+  ],
+  "locations_country": [
+   {
+    "earth": "https://www.loc.gov/search/?fa=location_country:earth&fo=json"
+   }
+  ],
+  "medium": [
+   "1 ms. atlas (15 leaves) : col. ; 26 cm."
+  ],
+  "mime_type": [
+   "image/tiff",
+   "image/jpeg",
+   "image/jp2"
+  ],
+  "notes": [
+   "\"Maps 1, 2, and 10 show America. No. 1 shows the Gulf of California which Ulloa discovered in 1539. On the same map Yucatan is shown as an island, and the east and west coasts of North and South America are only partially shown. On no. 2, the east coasts of North and South America are shown in their entirety and the west coasts only partially. Clumps of trees in green and gold are shown on no. 1, near the Noluccas, and on no. 2, in the Brazilian region of South America. The oval world map (no. 10) shows Magellan's route around the world and a route from Spain to Peru. The 12 wind cherubs on this map are named.\" -- Ristow and Skelton, Nautical charts on vellum in the Library of Congress, 1977.",
+   "Dedicated to Hieronymus Ruffault, Abbot of St. Vaast.",
+   "Each double-page illumination is 21 x 29 cm. Compass rose on inside back cover.",
+   "Pen-and-ink and watercolor, on vellum.",
+   "Title provided by cataloger.",
+   "LC Luso-Hispanic World, 6",
+   "LC Nautical charts on vellum, 5",
+   "List of geographical atlases in the Library of Congress, 5914",
+   "Rosenthal 1914, 1884",
+   "Ruge 1916, p. 17-18",
+   "Skelton, 19",
+   "Wagner 1931, 33"
+  ],
+  "number": [
+   "2025-06-07t18:45:16.900000",
+   "2025-01-23t10:10:28",
+   "98687206"
+  ],
+  "number_lccn": [
+   "98687206"
+  ],
+  "number_source_modified": [
+   "2025-06-07t18:45:16.900000",
+   "2025-01-23t10:10:28"
+  ],
+  "online_format": [
+   "image"
+  ],
+  "original_format": [
+   "map"
+  ],
+  "other_formats": [
+   {
+    "label": "MARCXML Record",
+    "link": "https://lccn.loc.gov/98687206/marcxml"
+   },
+   {
+    "label": "MODS Record",
+    "link": "https://lccn.loc.gov/98687206/mods"
+   },
+   {
+    "label": "Dublin Core Record",
+    "link": "https://lccn.loc.gov/98687206/dc"
+   }
+  ],
+  "other_title": [
+   "Title from Phillips: Portolan atlas containing 10 maps"
+  ],
+  "partof": [
+   {
+    "count": 389,
+    "title": "parallel histories: spain, the united states, and the american frontier",
+    "url": "https://www.loc.gov/collections/parallel-histories-spain-the-united-states-and-the-american-frontier/?fo=json"
+   },
+   {
+    "count": 6946,
+    "title": "general maps",
+    "url": "https://www.loc.gov/collections/general-maps/?fo=json"
+   },
+   {
+    "count": 20945,
+    "title": "world digital library",
+    "url": "https://www.loc.gov/collections/world-digital-library/?fo=json"
+   },
+   {
+    "count": 57439,
+    "title": "geography and map division",
+    "url": "https://www.loc.gov/search/?fa=partof:geography+and+map+division&fo=json"
+   },
+   {
+    "count": 1902682,
+    "title": "catalog",
+    "url": "https://www.loc.gov/search/?fa=partof:catalog&fo=json"
+   }
+  ],
+  "repository": [
+   "Library of Congress Geography and Map Division Washington, D.C. 20540-4650 USA dcu"
+  ],
+  "resources": [
+   {
+    "caption": "[Portolan atlas of 9 charts and a world map, etc.]",
+    "files": 17,
+    "image": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/full/pct:12.5/0/default.jpg",
+    "url": "https://www.loc.gov/resource/gmdatlases.98687206/"
+   }
+  ],
+  "rights": [
+   "<p>The materials in Parallel Histories: Spain, the United States, and the  American Frontier are in the public domain  and are free to use and  reuse.</p>\n<p>Credit Line: Library of Congress, Parallel Histories: Spain, the United States, and the American Frontier.</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a>.</p>\nFor guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>."
+  ],
+  "score": 16.654598,
+  "shard": "01",
+  "shelf_id": "G1001 .A4 1544",
+  "site": [
+   "catalog"
+  ],
+  "source_modified": "2000-01-01T12:00:00Z",
+  "subject": [
+   "world atlases",
+   "manuscript maps",
+   "earth",
+   "early maps",
+   "portolan charts"
+  ],
+  "subject_headings": [
+   "Earth"
+  ],
+  "subjects": [
+   {
+    "early maps": "https://www.loc.gov/search/?fa=subject:early+maps&fo=json"
+   },
+   {
+    "earth": "https://www.loc.gov/search/?fa=subject:earth&fo=json"
+   },
+   {
+    "manuscript maps": "https://www.loc.gov/search/?fa=subject:manuscript+maps&fo=json"
+   },
+   {
+    "portolan charts": "https://www.loc.gov/search/?fa=subject:portolan+charts&fo=json"
+   },
+   {
+    "world atlases": "https://www.loc.gov/search/?fa=subject:world+atlases&fo=json"
+   }
+  ],
+  "summary": [
+   "\"Battista Agnese, one of the most important Italian Renaissance cartographers, was born in Genoa. He worked in Venice in the period 1536-64, and in about 1544 he produced this sumptuous and well-executed manuscript atlas in pen-and-ink and watercolor with silver and gold illumination on vellum. The atlas reflects the latest geographic knowledge, gained primarily from voyages by Spanish and Portuguese explorers in the first half of the 16th century. A mere 50 years after Columbus's historic voyage of 1492, new information based on direct observation was rapidly changing the European image of the world. Maps one, two, and ten in the atlas all offer views of the Americas. Map one shows the Gulf of California discovered by Francisco de Ulloa in 1539, Yucatan as an island, and partial segments of the east and west coasts of South America. Map two shows the entire Atlantic Coast and parts of the Pacific Coast of North and South America. The river system in South America strongly suggests Brazil as an island. Map ten is an oval world map delineating the route of Magellan's circumnavigation and the routes of the Spanish gold fleets from Peru to Spain, with overland portage across the Isthmus of Panama. In the blue-and-gold clouds surrounding the oval world are cherubs, or wind heads, representing the classical twelve-point winds from which modern compass directions evolved. A version of this world map appears in each of the 71 surviving atlases by Battista Agnese. Maps two and ten include what are among the earliest depictions of Panama. Map nine shows the Mediterranean Coast. The atlas, which also includes an armillary sphere and a finely drawn zodiac chart, was prepared for and dedicated to Hieronimus Ruffault, whose coat of arms faces the dedication. Ruffault was abbot of the Benedictine monastery of Saint Vaast and Saint Adrian in Arras, a northern French city of Gallo-Roman origin.\" World Digital Library."
+  ],
+  "timestamp": "2026-04-29T16:31:21.687Z",
+  "title": "[Portolan atlas of 9 charts and a world map, etc.]",
+  "type": [
+   "cartographic"
+  ],
+  "url": "https://www.loc.gov/item/98687206/"
+ },
+ "more_like_this": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2005634035",
+    "http://www.loc.gov/item/2005634035/",
+    "https://search.catalog.loc.gov/instances/426d83c5-e3a5-56fe-9df2-2c73cd253b7d",
+    "https://hdl.loc.gov/loc.gmd/g3201pm.gct00065",
+    "http://www.loc.gov/resource/g3201pm.gct00065/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "oliva, joan"
+   ],
+   "date": "1590",
+   "dates": [
+    "1590"
+   ],
+   "description": [
+    "\"Portolan charts came into use on sailing vessels in the Mediterranean Sea toward the end of the 13th century. Made for and, in many cases, by seamen, these nautical maps were characterized by the system of intersecting loxodromes, or rhumb lines, which crisscross each chart and the ornamented compass rose that usually appears. This atlas of five manuscript charts has been attributed to Juan Oliva, a member of the illustrious Oliva family of Catalan chartmakers who began working in Majorca some time before 1550. The atlas was compiled no earlier than 1590 and perhaps as late as the first few years of the 17th century. The maps in the atlas are: 1. the eastern Mediterranean, including Greece, the Aegean islands, Crete, Cyprus, and the Black Sea; 2. the central Mediterranean, including Italy, Sicily, Sardinia, Corsica, and Malta; 3. Western Europe and the British Isles, showing the entire coasts of Spain, Portugal, France, the Low Countries, Denmark, the southwest coast of Scandinavia, and the British Isles; 4. northwest Africa, including Madeira, the Canary Islands, the Cape Verde Islands, and part of the Azores; and 5. a world map drawn on an oval projection. In the world map, North America, identified as \"terra florida\" and \"nova francia,\" is joined with eastern Asia. Several of the maps include drawings of ships.\" World Digital Library."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:29.297Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-12",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-12"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2005634035/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3201m/g3201pm/gct00065/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3201m/g3201pm/gct00065/ca000001.gif#h=214&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3201m:g3201pm:gct00065:ca000001/full/pct:12.5/0/default.jpg#h=617&w=432",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3201m:g3201pm:gct00065:ca000001/full/pct:25/0/default.jpg#h=1235&w=864"
+   ],
+   "index": 1,
+   "language": [
+    "italian"
+   ],
+   "location": [
+    "mediterranean region",
+    "earth"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-07-14t10:46:24",
+    "sheet",
+    "2005634035",
+    "2025-06-06t22:02:01.800000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "world digital library",
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 46.891838,
+   "shelf_id": "G1059 .O4 1590",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "early works to 1800",
+    "manuscript maps",
+    "mediterranean region",
+    "earth",
+    "early maps",
+    "maps",
+    "portolan charts"
+   ],
+   "timestamp": "2026-04-29T15:50:24.401Z",
+   "title": "[Portolan atlas of the Mediterranean Sea, western Europe, and the northwest coast of Africa]",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2005634035/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/78653638",
+    "http://www.loc.gov/item/78653638/",
+    "https://search.catalog.loc.gov/instances/e1a677af-f1b5-5821-92b2-d37d477ef323",
+    "https://hdl.loc.gov/loc.gmd/g3200m.gct00052",
+    "http://www.loc.gov/resource/g3200m.gct00052/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "attayde, jeronimo de",
+    "seixas y lovera, francisco de",
+    "albernaz, jo\u00e3o teixeira"
+   ],
+   "date": "1630",
+   "dates": [
+    "1630"
+   ],
+   "description": [
+    "Bound in white paper in 1983. Orientation varies. Pen-and-ink and watercolor. Preface (4 p.) and last map created and added in 1692 by Don Francisco de Seixas y Lovera. Relief shown pictorially. Some staining and acid-transfer throughout. LC Luso-Hispanic World, 8 Phillips, 5931 Available also through the Library of Congress Web site as a raster image. Conserved 02-83-075, 001457, 04-86-432 1983, 1975, 1986 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-12-04T09:38:11.737Z",
+   "group": [
+    "catalog-split-14",
+    "catalog",
+    "gmd.mar",
+    "main-catalog-split-14",
+    "general-maps"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/78653638/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00052/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00052/ca000001.gif#h=179&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00052:ca000001/full/pct:12.5/0/default.jpg#h=564&w=474",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00052:ca000001/full/pct:25/0/default.jpg#h=1129&w=949"
+   ],
+   "index": 2,
+   "language": [
+    "portuguese"
+   ],
+   "location": [
+    "portugal",
+    "earth"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-12-02t13:49:21",
+    "2026-07-02t15:16:44.800000",
+    "78653638"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Title from added preface: Mapas generales originales y universales des todo el orue con los puertos principales y fortalezas de Ambas Indias y una descripcion topographica de la region Austral Magallonica a\u00f1o de 1692"
+   ],
+   "partof": [
+    "southeast asian digital collection",
+    "geography and map division",
+    "cultural landscapes",
+    "asian division",
+    "catalog"
+   ],
+   "score": 33.29119,
+   "shelf_id": "G1015 .T4 1630",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "early works to 1800",
+    "atlases",
+    "manuscript maps",
+    "harbors",
+    "earth",
+    "portugal",
+    "early maps",
+    "nautical charts"
+   ],
+   "timestamp": "2026-12-04T11:15:16.906Z",
+   "title": "Taboas geraes de toda a navega\u00e7\u00e3o",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/78653638/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2013591465",
+    "http://www.loc.gov/item/2013591465/",
+    "https://search.catalog.loc.gov/instances/87ea60c7-0459-573d-911c-184de6f8a1f4",
+    "https://hdl.loc.gov/loc.gmd/g3201bm.gct00313",
+    "http://www.loc.gov/resource/g3201bm.gct00313/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "buache, philippe",
+    "l'isle, guillaume de"
+   ],
+   "date": "1757",
+   "dates": [
+    "1757"
+   ],
+   "description": [
+    "Relief shown pictorially. \"Pr\u00e9sent\u00e9es au Roi le 15 mai 1757\". Engraved title page. LC copy imperfect: map titled \"Planisphere physique, o\u00f9 l'on voit du pole septentrional ce que l'on conno\u00eet de terres et de mers ... vigies\" removed and cataloged separately. List of geographical atlases in the Library of Congress, 220 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:32.212Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-04",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-04"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2013591465/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3201m/g3201bm/gct00313/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3201m/g3201bm/gct00313/ca000001.gif#h=150&w=201",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3201m:g3201bm:gct00313:ca000001/full/pct:12.5/0/default.jpg#h=564&w=754",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3201m:g3201bm:gct00313:ca000001/full/pct:25/0/default.jpg#h=1129&w=1509"
+   ],
+   "index": 3,
+   "language": [
+    "french"
+   ],
+   "location": [
+    "earth"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t05:49:07",
+    "2025-02-11t17:03:03",
+    "2013591465"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 30.936207,
+   "shelf_id": "G1015 .B8 1757",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "ocean",
+    "earth",
+    "physical maps",
+    "early maps",
+    "physical geography",
+    "maps"
+   ],
+   "timestamp": "2026-04-29T16:07:47.530Z",
+   "title": "Cartes et tables de la g\u00e9ographie physique ou naturelle",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2013591465/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2011586011",
+    "http://www.loc.gov/item/2011586011/",
+    "https://search.catalog.loc.gov/instances/749b507f-aa27-5040-8818-a6638aa23df3",
+    "https://hdl.loc.gov/loc.gmd/g3200m.gct00242",
+    "http://www.loc.gov/resource/g3200m.gct00242/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "loots, johannes"
+   ],
+   "date": "1705",
+   "dates": [
+    "1705"
+   ],
+   "description": [
+    "Nautical charts with numerous place-names along coastlines. Depths shown by soundings. Title from citation in Philip Lee Phillips' A list of geographical atlases, p. 246. LC copy annotated in pencil on some maps. Each double page map glued to the following map, with the first and last pages backed by blue paper. LC copy bound in red leather. Copy imperfect: spine and front board loose, some maps vertically fold-lined at center and taped. List of geographical atlases in the Library of Congress, 3464 Available also through the Library of Congress Web site as a raster image. Most maps in Dutch; text and titles in Dutch, French, English, or Latin on some maps."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:28.780Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-09",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-09"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2011586011/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00242/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00242/ca000001.gif#h=150&w=171",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00242:ca000001/full/pct:12.5/0/default.jpg#h=1018&w=1160",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00242:ca000001/full/pct:25/0/default.jpg#h=2037&w=2320"
+   ],
+   "index": 4,
+   "language": [
+    "dutch",
+    "french",
+    "german",
+    "latin",
+    "english"
+   ],
+   "location": [
+    "earth"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2025-06-07t22:50:34.900000",
+    "2024-03-29t17:35:39",
+    "2011586011"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Loots atlas"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 30.936207,
+   "shelf_id": "G1059 .L65 1705",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "early works to 1800",
+    "earth",
+    "early maps",
+    "navigation",
+    "nautical charts"
+   ],
+   "timestamp": "2026-04-29T16:02:30.434Z",
+   "title": "[Zee-atlas]",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2011586011/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2010592349",
+    "http://www.loc.gov/item/2010592349/",
+    "https://search.catalog.loc.gov/instances/8760b0e5-77ff-5c45-a90f-6da41afafdce",
+    "https://hdl.loc.gov/loc.gmd/g3201pm.gct00234",
+    "http://www.loc.gov/resource/g3201pm.gct00234/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "thornton, john"
+   ],
+   "date": "1700",
+   "dates": [
+    "1700"
+   ],
+   "description": [
+    "Relief shown pictorially on some maps. Depths shown by soundings on some maps. Engraved title page. Includes \"Mapp of the world\" on engraved title page. Accompanied by manuscript note from the dealer, Henry Stevens, Son & Stiles dated Nov. 4, 1909 (on sheet 26 x 21 cm., folded in pocket inside front cover) with details regarding other versions of this atlas. LC copy imperfect: Mediterranean Sea map (plate 8) torn vertically along right fold. List of geographical atlases in the Library of Congress, 3455 Available also through the Library of Congress Web site as a raster image."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-08-08T14:00:51.348Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2010592349/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3201m/g3201pm/gct00234/ca000002.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3201m/g3201pm/gct00234/ca000002.gif#h=235&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3201m:g3201pm:gct00234:ca000002/full/pct:12.5/0/default.jpg#h=826&w=528",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3201m:g3201pm:gct00234:ca000002/full/pct:25/0/default.jpg#h=1653&w=1057"
+   ],
+   "index": 5,
+   "language": [
+    "english"
+   ],
+   "location": [
+    "earth"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2026-07-30t15:21:00.300000",
+    "2010592349"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Title from p. 1 of text: Sea-atlas, containing an hydrographical description of the sea-coasts of most of the known parts of the world"
+   ],
+   "partof": [
+    "general maps",
+    "catalog",
+    "geography and map division"
+   ],
+   "score": 30.936207,
+   "shelf_id": "G1059 .T4 1700",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "early works to 1800",
+    "pilot guides",
+    "earth",
+    "nautical charts",
+    "coasts",
+    "early maps",
+    "maps"
+   ],
+   "timestamp": "2026-08-08T14:01:48.472Z",
+   "title": "Atlas maritimus or, the sea-atlas : being a book of maratime (sic) charts describing the coasts, capes, headlands, sands, shoals, rocks and dangers, the bays, roads, harbours, rivers, and ports in most of the known parts of the world : with the true course and distances from one place to anot., gathered from the latest discoveries that hath been made, by divers[e], able and experienced navigators of our English nation, accommodated with an hidrographical (sic) description of the whole world &c",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/2010592349/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/98687183",
+    "http://www.loc.gov/item/98687183/",
+    "https://search.catalog.loc.gov/instances/fcd90d67-5c3b-583d-b45c-b6b5723656fd",
+    "https://hdl.loc.gov/loc.gmd/g3200m.gct00003",
+    "http://www.loc.gov/resource/g3200m.gct00003/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ortelius, abraham",
+    "diesth, aegid. coppenius (aegidius coppenius)",
+    "llwyd, humphrey"
+   ],
+   "date": "1570",
+   "dates": [
+    "1570"
+   ],
+   "description": [
+    "Relief shown pictorially. Catalogus auctorum includes 92 names. Epigram on t.p. verso has 16 lines. Includes 53 map sheets, with descriptive text on verso. Includes \"De Mona druidum insula\" by H. Llwyd. List of geographical atlases in the Library of Congress, 374, copy 1 Koeman, C. Atlantes Neerlandici, Ort 1 Available also through the Library of Congress Web site as a raster image. Exhibited: A world of names, 1990. Exhibited: Images of the World, 1984. G&M microfilm 1051."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:15.187Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-02",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-02"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/98687183/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00003/or00001i.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00003/or00001i.gif#h=211&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00003:or00001i/full/pct:12.5/0/default.jpg#h=635&w=452",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00003:or00001i/full/pct:25/0/default.jpg#h=1270&w=904"
+   ],
+   "index": 6,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "earth",
+    "netherlands"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2022-03-16t15:57:29",
+    "98687183",
+    "2025-06-07t18:45:16.600000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "map"
+   ],
+   "other_title": [
+    "Theatrum orbis terrarum"
+   ],
+   "partof": [
+    "catalog",
+    "general maps",
+    "parallel histories: spain, the united states, and the american frontier",
+    "geography and map division"
+   ],
+   "score": 30.916077,
+   "shelf_id": "G1006 .T5 1570b",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "netherlands",
+    "early works to 1800",
+    "atlases",
+    "earth",
+    "geography"
+   ],
+   "timestamp": "2026-04-29T16:31:21.687Z",
+   "title": "Theatrvm orbis terrarvm",
+   "type": [
+    "cartographic"
+   ],
+   "url": "https://www.loc.gov/item/98687183/"
+  }
+ ],
+ "options": {
+  "access_group": [
+   ""
+  ],
+  "access_group_raw": "",
+  "all": null,
+  "api_version": "1",
+  "app_context": null,
+  "application_shim": null,
+  "application_version": "$Revision$",
+  "attribute": null,
+  "attribute!": null,
+  "attribute_map": null,
+  "cache_tags": [
+   "gmd.mar",
+   "catalog-split-14",
+   "catalog",
+   "general-maps",
+   "main-catalog-split-14",
+   "catalog-split-12",
+   "main-catalog-split-12",
+   "catalog-split-04",
+   "main-catalog-split-04",
+   "catalog-split-09",
+   "main-catalog-split-09",
+   "catalog-split-03",
+   "main-catalog-split-03",
+   "catalog-split-02",
+   "main-catalog-split-02",
+   "catalog-split-10",
+   "paprika-rbc",
+   "main-catalog-split-10",
+   "catalog-split-01",
+   "main-catalog-split-01",
+   "wdlpartner",
+   "world-digital-library-partners",
+   "main-catalog",
+   "rbc/scd",
+   "rare-book-scan-on-demand-new",
+   "catalog-split-08",
+   "main-catalog-split-08"
+  ],
+  "callback": null,
+  "clip": null,
+  "clip_image_width": null,
+  "clip_rotation": null,
+  "content_filter": null,
+  "content_replacement": "",
+  "count": null,
+  "dates": null,
+  "default_count": 25,
+  "delimiter": null,
+  "digital_id": null,
+  "display_level": null,
+  "distance": null,
+  "downloadOption": null,
+  "duration": 16.261834144592285,
+  "embed": [],
+  "embed!": [],
+  "error_response_status": null,
+  "excludeTerms": null,
+  "facetLimits": "",
+  "facetPrefix": null,
+  "facet_count": null,
+  "facet_style": null,
+  "field": null,
+  "format": "json",
+  "host": "www.loc.gov",
+  "ical": false,
+  "id": "98687206/",
+  "iiif": false,
+  "index": null,
+  "inputEncoding": "UTF-8",
+  "item": null,
+  "items": null,
+  "keys": null,
+  "language": null,
+  "latlong": null,
+  "method": "GET",
+  "newSearch": null,
+  "new_clip_url": false,
+  "onsite": false,
+  "operator": null,
+  "outputEncoding": "UTF-8",
+  "page_campaigns": [],
+  "path_info": "/item/98687206/",
+  "port": "443",
+  "proxypath": null,
+  "query_string": "fo=json",
+  "redirect_proxy": false,
+  "redirect_to_item": null,
+  "referer": "",
+  "region": "",
+  "release_id": 123456789,
+  "request_host": "www.loc.gov",
+  "request_params": {
+   "fo": [
+    "json"
+   ]
+  },
+  "request_url": "https://www.loc.gov/item/98687206/?fo=json",
+  "resource": "",
+  "resource_sequence": null,
+  "scheme": "https",
+  "searchIn": null,
+  "searchTerms": "",
+  "segments": null,
+  "shards": [
+   "01"
+  ],
+  "site_id": null,
+  "site_type": null,
+  "solrQuery": "",
+  "sortBy": null,
+  "sortOrder": null,
+  "startPage": null,
+  "style": null,
+  "suggested": null,
+  "target": null,
+  "template": "layouts/item/layout",
+  "timestamp": 1796654804.5395696,
+  "tz_aware": null,
+  "unionFacets": "",
+  "webcast_permalink": null
+ },
+ "related_items": [
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/48041351",
+    "http://www.loc.gov/item/48041351/",
+    "https://search.catalog.loc.gov/instances/48bde0ad-6c1d-5b5b-9b40-624d4caecc22",
+    "https://hdl.loc.gov/loc.rbc/Rosenwald.0624",
+    "https://hdl.loc.gov/loc.gmd/g3200m.gct00262",
+    "http://www.loc.gov/resource/g3200m.gct00262/",
+    "https://hdl.loc.gov/loc.gmd/g3200.rb000012",
+    "http://www.loc.gov/resource/g3200.rb000012/",
+    "http://www.loc.gov/resource/rbc.2019rosen0624/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "ringmann, matthias",
+    "schott, johann",
+    "john boyd thacher collection (library of congress)",
+    "d'angelo, jacopo",
+    "ptolemy",
+    "\u00fcbelin, georg",
+    "essler, jacob",
+    "waldseem\u00fcller, martin",
+    "lessing j. rosenwald collection (library of congress)"
+   ],
+   "date": "1513",
+   "dates": [
+    "1513"
+   ],
+   "description": [
+    "\"This edition was commenced by ... Martin Waltzem\u00fcller ... about the year 1505 ... Mathias Ringmann ... was also employed on the work. The modern maps were prepared by Waltzem\u00fcller, and most of them--perhaps all--engraved as early as 1507. The completion of the text, however, was delayed; and in 1508 all of the material passed into the hands of Jacobus Eszler and Georgius Ubelin ... who edited and finally published the work in 1513.\"--Sabin. Imprint from colophon (N6b); date precedes printer statement. Signatures: [A]\u00b2 B-L\u2076 M\u2074 N\u2076 a\u2076 b\u2074 c\u2076. Printed in double columns; 47 maps, 45 are double maps and 2 are single maps; the last map is printed in three colors. The first two of the modern maps have interest as Americana. \"The first ... includes an outline of the northeastern part of the South American continent ... the islands Isabella and Spagnola, and another fragmentary coast line ... The other ('Tabvla Terre Nove') is one of the earliest printed maps devoted entirely to the new world.\"--Sabin. Includes index. LC copy lacks final blank leaf; maps are hand colored and hand colored initials in red and blue, with one illuminated initial. Adams P2219 Library of Congress. Lessing J. Rosenwald collection, 624 Rosenwald Collection (1954 ed.) 446 Sabin 66478 List of geographical atlases in the Library of Congress, 359 Thacher, II, p. 38 (Americana) Available also through the Library of Congress Web site as a raster image. Jacopo d'Angelo's Latin translation from the Greek of Ptolemy's Geographia. LAC knj 2019-07-02 no edits (3 cards) LAC ecr 2019-06-21 no edits (3 cards)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-13T18:13:03.800Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-10",
+    "catalog",
+    "paprika-rbc",
+    "general-maps",
+    "main-catalog-split-10"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/48041351/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00262/ca000001.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3m/g3200m/g3200m/gct00262/ca000001.gif#h=214&w=150",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00262:ca000001/full/pct:12.5/0/default.jpg#h=928&w=650",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00262:ca000001/full/pct:25/0/default.jpg#h=1856&w=1301"
+   ],
+   "index": 1,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "strasbourg",
+    "earth",
+    "france"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2",
+    "application/pdf"
+   ],
+   "number": [
+    "2026-10-09t14:16:02.400000",
+    "http://www.loc.gov/resource/rbc0001.2019rosen0624",
+    "48041351"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Geographie opus nouissima traductione e Grecorum archtypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+    "Geographie opus novissima traductione e Grecorum archetypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+    "Geographi[a]e opus nouissima traductione e Gr[a]ecorum archtypis castigatissime pressum, c[a]eteris ante lucubratorum multo pr[a]estantius"
+   ],
+   "partof": [
+    "general maps",
+    "rare book selections",
+    "geography and map division",
+    "rare book and special collections division",
+    "lessing j. rosenwald collection",
+    "catalog"
+   ],
+   "score": 36.40521,
+   "shelf_id": "G113 .P7 1513 G1005 1513 Thacher A825 Copy 1",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "world atlases",
+    "early works to 1800",
+    "strasbourg",
+    "earth",
+    "france",
+    "geography",
+    "early maps"
+   ],
+   "timestamp": "2026-10-13T18:14:10.984Z",
+   "title": "Claudii Ptolemei viri Alexandrini mathematice discipline philosophi doctissimi Geographie opus nouissima traductione e Grecorum archetypis castigatissime pressum, ceteris ante lucubratorum multo prestantius",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/48041351/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/15004898",
+    "http://www.loc.gov/item/15004898/",
+    "https://search.catalog.loc.gov/instances/5c7118cb-12b8-5114-98c1-e403f109a67b",
+    "https://hdl.loc.gov/loc.gmd/g3201c.ct000234",
+    "http://www.loc.gov/resource/g3201c.ct000234/",
+    "https://hdl.loc.gov/loc.gmd/g3201c.ct000235",
+    "http://www.loc.gov/resource/g3201c.ct000235/",
+    "https://hdl.loc.gov/loc.gmd/g3201c.ct000236",
+    "http://www.loc.gov/resource/g3201c.ct000236/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "kircher, athanasius"
+   ],
+   "date": "1668",
+   "dates": [
+    "1668"
+   ],
+   "description": [
+    "Vol. 2 has engraved special t.p. with title: Athanasii Kircheri e Soc. Jesu, Mundi subterranei tomus IIus., in V libros digestus. Engraved t.p. of both v. dated 1665. Vol. 1: [30], 346, [6] p.; [25] leaves of plates (some folded) ; v. 2: [12], 487, [9] p., [15] leaves of plates (some folded). Some plates printed on double leaves. Contains volvelles in v. 1. List of Kircher's works in v. 1, p. 346. Includes indexes. Available also through the Library of Congress Web site as a raster image. \"Pant\u00e1morphon\" in other title information transliterated from Greek. Call number date of LC copy 1 assigned as 1668b to avoid any conflict with record 77575802: vj16 2007-02-06. LAC tnb 2020-09-17 no edits (2 cards)"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-04-29T15:40:13.920Z",
+   "group": [
+    "gmd.mar",
+    "catalog-split-03",
+    "catalog",
+    "general-maps",
+    "main-catalog-split-03"
+   ],
+   "hassegments": false,
+   "id": "http://www.loc.gov/item/15004898/",
+   "image_url": [
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3201/g3201c/ct000234.gif",
+    "https://tile.loc.gov/storage-services/service/gmd/gmd3/g3201/g3201c/ct000234.gif#h=150&w=169",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201c:ct000234/full/pct:12.5/0/default.jpg#h=556&w=626",
+    "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201c:ct000234/full/pct:25/0/default.jpg#h=1112&w=1252"
+   ],
+   "index": 2,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "earth"
+   ],
+   "mime_type": [
+    "image/gif",
+    "image/tiff",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "15004898",
+    "2020-09-17t08:23:35",
+    "2025-06-07t22:57:50.400000"
+   ],
+   "online_format": [
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "catalog",
+    "general maps",
+    "rare book and special collections division",
+    "geography and map division"
+   ],
+   "score": 18.386925,
+   "shelf_id": "Q155 .K6 1668b",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "early works to 1800",
+    "geology",
+    "pre-linnean works",
+    "natural history",
+    "earth",
+    "earth sciences",
+    "science"
+   ],
+   "timestamp": "2026-04-29T15:42:50.105Z",
+   "title": "Athanasii Kircheri e Soc. Jesu, Mundus subterraneus in XII libros digestus : quo divinum subterrestris mundi opificium, mira ergasteriorum naturae in eo distributio verbo pant\u00e1morphon Protei regnum : universae denique naturae majestas & divitiae summa rerum varietate exponuntur. Abitorum effectuum causae acri indagine inquisitae demonstrantur, cognitae per artis & naturae conjugium ad humanae vitae necessarium usum vario experimentorum apparatu, necnon novo modo & ratione applicantur",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/15004898/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/2020657371",
+    "http://www.loc.gov/item/2020657371/",
+    "https://search.catalog.loc.gov/instances/33ab177b-5278-58d5-8a20-faadbe7dd463",
+    "https://hdl.loc.gov/loc.gmd/collgmd.gm000020",
+    "https://www.loc.gov/exhibits/exploring-the-early-americas",
+    "https://www.loc.gov/exhibits/kislak"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "cort\u00e9s, hern\u00e1n",
+    "sch\u00f6ner, johann",
+    "boazio, baptista",
+    "le\u00f3n y gama, antonio de",
+    "lorenzana, francisco antonio",
+    "kislak, jay i.",
+    "jay i. kislak collection (library of congress)",
+    "molina, alonso de",
+    "waldseem\u00fcller, martin"
+   ],
+   "description": [
+    "The Jay I. Kislak Collection is composed chiefly of archaeological artifacts, rare books, manuscripts, maps, and graphic works of art documenting the earliest history of the lands that would become known as the Americas including the pre-Columbian cultures of the Caribbean and Mesoamerica. Also includes manuscripts and rare books relating to the arrival of Europeans in the Americas and to the history of the United States during the eighteenth and nineteenth century. The Archaeological Objects series consists of unique three-dimensional artifacts created by the indigenous peoples of the Caribbean, Central and South America, and Mexico during the pre-Columbian era. Provides an overview of the arts of more than twenty indigenous cultures including the Aztec, Inca, Maya, Nahua, Nuudzahui (Mixtec Indians), Olmec, Taino, and the Wari (Huari Indians). Artifacts document the customs, language, religion, and rituals of the peoples of the Americas. Includes objects, especially in ceramic or jade, such as amulets, pendants, and other jewelry; bowls, urns, vases, and other vessels; figurines; flasks; flints; funerary objects; masks; plaques; and relief carvings. Notable artifacts include a wooden offering container known as the Tortuguero Box, a dynastic codex-style vase with sixty hieroglyphs, and a ballplayer relief plaque from the ruined Maya city of La Corona. The Manuscripts series consists of correspondence, memoranda, diaries, treaties, land grants, sea journals, logbooks, sailing orders, field notes, wills, court documents, and other papers. Includes manuscripts of Philip II, King of Spain, the conquistadors Hern\u00e1n Cort\u00e9s and Francisco Pizarro, Bartolom\u00e9 de las Casas, and other individuals prominent in the earliest history of Europeans in the Americas as well as figures of special significance in the founding and early years of the United States. Includes the 1762 diary of George Washington; correspondence of John Quincy Adams, Andrew Jackson, and Thomas Jefferson; and documents pertaining to the history of Florida in the 19th century. The Anglo-American Treaty of 1806 archive consists of drafts of the treaty; correspondence of James Monroe, William Pinkney, William Eden, Baron Auckland, and Henry Richard Vassall, Baron Holland; and related papers. Also includes field notes of an unknown priest who traveled through the Guatemalan highlands in the mid-sixteenth century and translated prayers, Bible passages, and lists of numbers and important days in the calendar into the indigenous languages of Ixil, K'iche (Quich\u00e9), and Q'eqchi' (Kekchi). Graphic materials contained in the collections include three important watercolor paintings of scenes from the Popul Vuh, the creation myth of the ancient Quich\u00e9 Maya, by the Mexican artist Diego Rivera; a series of eight large paintings of the conquest and the defeat of Montezuma II, the Aztec emperor of Mexico, by an unknown indigenous artist; and early photography of archaeological sites by D\u00e9sir\u00e9 Charnay. Includes Baptista Boazio's Map and Views Illustrating Sir Francis Drake's West Indian Voyage, 1585-6; and the Sch\u00f6ner Sammelband, a compilation of materials that originally contained Martin Waldseem\u00fcller's map of 1507, his 1516 Carta Marina, and globe gores by Johann Sch\u00f6ner. Rare books and other printed matter in the Books series include the earliest dictionary of the indigenous language of Nahuatl, the Vocabulario en Lengua Castellana y Mexicana (1571) by Alonso de Molina; the Historia de Nueva-Espa\u00f1a (printed in Mexico City in 1770) written by Hern\u00e1n Cort\u00e9s with documents and notes of Francisco Antonio Lorenzana; early printed archaeological tracts like the Descripci\u00f3n Hist\u00f3rica y Cronol\u00f3gica de las Dos Piedras (1792) by Antonio de Le\u00f3n y Gama; and later works on Florida and the southeastern United States."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-05-30T07:09:09.172Z",
+   "group": [
+    "catalog-split-01",
+    "catalog",
+    "main-catalog-split-01"
+   ],
+   "hassegments": false,
+   "id": "http://lccn.loc.gov/2020657371",
+   "image_url": [],
+   "index": 3,
+   "language": [
+    "spanish",
+    "dutch",
+    "german",
+    "nahuatl languages",
+    "english",
+    "mayan languages"
+   ],
+   "location": [
+    "western hemisphere",
+    "florida",
+    "southern states",
+    "united states",
+    "caribbean area",
+    "south america",
+    "america",
+    "mexico",
+    "central america",
+    "great britain",
+    "west indies",
+    "guatemala"
+   ],
+   "number": [
+    "2026-05-29t23:46:13.700000",
+    "2020657371"
+   ],
+   "original_format": [
+    "manuscript/mixed material",
+    "collection"
+   ],
+   "other_title": [
+    "Jay I. Kislak collection of the archaeology and history of the early Americas"
+   ],
+   "partof": [
+    "catalog",
+    "rare book and special collections division",
+    "geography and map division"
+   ],
+   "score": 18.120613,
+   "shelf_id": "http://lccn.loc.gov/2020657371",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "field notes",
+    "emperor of mexico",
+    "washington, george",
+    "adams, john quincy",
+    "king of spain",
+    "huari indians",
+    "archaeology",
+    "wills",
+    "first contact with other peoples",
+    "guatemala",
+    "flasks (bottles)",
+    "manuscript maps",
+    "offering containers",
+    "huari art",
+    "diaries",
+    "inca art",
+    "indian art",
+    "art, central american",
+    "america",
+    "memorandums",
+    "ii",
+    "gores (maps)",
+    "monroe, james",
+    "florida",
+    "pizarro, francisco",
+    "carvings (visual works)",
+    "wooden boxes",
+    "codex-style",
+    "to 1821",
+    "reliefs (sculptures)",
+    "personal correspondence",
+    "aztec art",
+    "holland, henry richard vassall",
+    "foreign relations",
+    "caribbean area",
+    "mixtec indians",
+    "pinkney, william",
+    "vases",
+    "anglo-american treaty",
+    "prayers",
+    "indians",
+    "social life and customs",
+    "spanish",
+    "records (documents)",
+    "ethnographic objects",
+    "cort\u00e9s, hern\u00e1n",
+    "art, south american",
+    "mayas",
+    "ixil language",
+    "glyphs (marks)",
+    "nahua art",
+    "taino indians",
+    "kekchi language",
+    "charnay, d\u00e9sir\u00e9",
+    "western hemisphere",
+    "first contact (anthropology)",
+    "southern states",
+    "united states",
+    "aztecs",
+    "indigenous art",
+    "great britain",
+    "plaques (flat objects)",
+    "amulets",
+    "paintings (visual works)",
+    "catholic church",
+    "maya art",
+    "correspondence",
+    "jade (rock)",
+    "mexico",
+    "early maps",
+    "central america",
+    "history",
+    "photographs",
+    "to 1806",
+    "jewelry",
+    "land grants",
+    "creation",
+    "logbooks",
+    "masks",
+    "mixtec art",
+    "rare books",
+    "jade art objects",
+    "flints",
+    "indigenous peoples",
+    "auckland, william eden",
+    "bowls (vessels)",
+    "casas, bartolom\u00e9 de las",
+    "1806 december 31)",
+    "dictionaries",
+    "pendants (jewelry)",
+    "west indies expedition",
+    "indians of south america",
+    "languages",
+    "watercolors",
+    "material culture",
+    "jefferson, thomas",
+    "treaties",
+    "maps",
+    "discovery and exploration",
+    "manuscripts (documents)",
+    "cultural artifacts",
+    "quich\u00e9 language",
+    "religious life and customs",
+    "taino art",
+    "indians of central america",
+    "urns",
+    "art, caribbean",
+    "ceramic (material)",
+    "funerary objects",
+    "conquest",
+    "maritime journals",
+    "indians of north america",
+    "incas",
+    "to 1810",
+    "translations",
+    "west indies",
+    "jackson, andrew",
+    "drake, francis",
+    "indians of mexico",
+    "mythology",
+    "nahuas",
+    "philip",
+    "antiquities",
+    "european",
+    "hieroglyphics",
+    "nahuatl language",
+    "16th century",
+    "rites and ceremonies",
+    "clergy",
+    "rivera, diego",
+    "vessels (containers)",
+    "ceramic (object genre)",
+    "figurines",
+    "world maps",
+    "photographer",
+    "art, mexican",
+    "travel",
+    "graphic arts",
+    "montezuma",
+    "revolution",
+    "popol vuh",
+    "olmec art",
+    "jade jewelry",
+    "colonial period",
+    "religion",
+    "olmecs",
+    "creation in art",
+    "19th century",
+    "archaeological objects",
+    "south america",
+    "baron"
+   ],
+   "timestamp": "2026-05-30T07:22:54.644Z",
+   "title": "Jay I. Kislak Collection, 2000 BCE-2007 CE",
+   "type": [
+    "manuscript"
+   ],
+   "url": "//lccn.loc.gov/2020657371"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "https://hdl.loc.gov/loc.wdl/wdl.14159",
+    "http://www.loc.gov/resource/wdl.14159/",
+    "http://www.loc.gov/item/2021668001/",
+    "http://lccn.loc.gov/2021668001",
+    "http://www.loc.gov/resource/gdcwdl.wdl_14159/"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "dourado, fernando vaz, 16th century"
+   ],
+   "date": "1576-01-01",
+   "dates": [
+    "1576"
+   ],
+   "description": [
+    "This atlas has been attributed to the important Portuguese cartographer, navigator, and illuminator Ferna\u0303o Vaz Dourado (circa 1520-80), based on similarities between other maps by Vaz and illustrations in this manuscript. Vaz spent his last years in Portuguese Goa (present-day India) and is known to have produced seven brilliantly illuminated sea atlases between 1568 and 1580. His portolan charts belong to a class of late-16th-century cartographic masterpieces, which reflect the period's rising demand for cartographic works that were both visually impressive and accurate for practical navigation. This atlas, dating from about 1576, consists of 17 illuminated maps, in addition to declination tables and cosmographic rules. Among the maps included are those of the southern tip of South America and the Straits of Magellan; the Caribbean and nearby parts of North and South America; the Atlantic coast of present-day Canada (Labrador) and the United States; Scandinavia, the British Isles, and the Baltic Sea; Europe; the eastern Mediterranean; West Africa; southern Africa; Brazil; the island of Madagascar and neighboring Mozambique; East Africa, the Arabian Peninsula, and India; China and Southeast Asia; and the Pacific coast of Mexico and Baja California. Place-names are in Latin. The atlas belonged to the royal collections of Pala\u0301cio das Necessidades in Lisbon. King Don Lui\u0301s and King Don Carlos both commissioned sketches and reproductions of the maps. The atlas became part of the collections of the National Library of Portugal after 1910. It was previously owned by a \"Cavalheiro Ferron\" (circa 1843), a member of the Socie\u0301te\u0301 de Ge\u0301ographie, and by Joa\u0303o Martens Ferra\u0303o de Castelo Branco (after 1847)."
+   ],
+   "digitized": true,
+   "extract_timestamp": "2021-07-24T05:27:45.978Z",
+   "group": [
+    "wdlpartner",
+    "catalog-split-10",
+    "catalog",
+    "world-digital-library-partners",
+    "main-catalog-split-10",
+    "main-catalog"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/2021668001/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:15:9:wdl_14159:il-171_0014_9_t0/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:15:9:wdl_14159:il-171_0014_9_t0/full/pct:6.25/0/default.jpg#h=283&w=384",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:15:9:wdl_14159:il-171_0014_9_t0/full/pct:12.5/0/default.jpg#h=566&w=768",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:15:9:wdl_14159:il-171_0014_9_t0/full/pct:25/0/default.jpg#h=1132&w=1537",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:15:9:wdl_14159:il-171_0014_9_t0/full/pct:50/0/default.jpg#h=2265&w=3074",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:15:9:wdl_14159:il-171_0014_9_t0/full/pct:100/0/default.jpg#h=4531&w=6148"
+   ],
+   "index": 4,
+   "language": [
+    "latin"
+   ],
+   "mime_type": [
+    "application/zip",
+    "application/pdf",
+    "image/jpeg",
+    "image/jp2"
+   ],
+   "number": [
+    "2021668001",
+    "2021-06-01t15:58:21"
+   ],
+   "online_format": [
+    "compressed data",
+    "pdf",
+    "image"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "national library of portugal",
+    "world digital library",
+    "catalog",
+    "world digital library - partner items"
+   ],
+   "score": 15.9556265,
+   "shelf_id": "http://lccn.loc.gov/2021668001",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "illuminations",
+    "portolan charts",
+    "manuscript maps"
+   ],
+   "timestamp": "2022-09-11T21:39:50.105Z",
+   "title": "Atlas.",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/2021668001/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/48042565",
+    "http://www.loc.gov/item/48042565/",
+    "https://search.catalog.loc.gov/instances/cc584fa5-4bc0-58ba-928a-db008de8f855",
+    "http://www.loc.gov/resource/rbc.2023rosen0256/",
+    "https://hdl.loc.gov/loc.rbc/Rosenwald.0256"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "della torre, pietro",
+    "john boyd thacher collection (library of congress)",
+    "nicolaus germanus",
+    "d'angelo, jacopo",
+    "ptolemy",
+    "lessing j. rosenwald collection (library of congress)"
+   ],
+   "date": "1490",
+   "dates": [
+    "1490"
+   ],
+   "description": [
+    "Translated by Jacopo d'Angelo and edited by Nicolaus Germanus. Maps printed from plates used in Buckinck's Rome ed. of 1478. Registrum alphabeticum (leaves [2a-35b]) and De locis et mirabilibus mundi (leaves [153b-173a]) taken from Reger's Ulm ed. of 1486. Goff, F.R. Incunabula in American libraries, P-1086 Copinger, W.A. Supplement to Hain's Repertorium bibliographicum, 13541 Catalogue of books printed in the XVth century now in the British Museum, IV, p. 133 (IC.19313) IGI 8185 Sabin, J. Dictionary of books relating to America from its discovery to the present time, 66474 List of geographical atlases in the Library of Congress, 355 Thacher 250 Library of Congress. Lessing J. Rosenwald collection (1977), 256 Rosenwald copy Conserved; 001183.4 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda Former copy 4 (Vollbehr H13541) used for exchange 7-25-49 Thacher no. 250"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-07T12:40:56.997Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-02",
+    "catalog",
+    "rbc/scd",
+    "main-catalog-split-02",
+    "rare-book-scan-on-demand-new"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/48042565/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0256:0008/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0256:0008/full/pct:6.25/0/default.jpg#h=419&w=295",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0256:0008/full/pct:12.5/0/default.jpg#h=838&w=591",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0256:0008/full/pct:25.0/0/default.jpg#h=1676&w=1183",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0256:0008/full/pct:50.0/0/default.jpg#h=3353&w=2367",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0256:0008/full/pct:100.0/0/default.jpg#h=6706&w=4734"
+   ],
+   "index": 5,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "rome",
+    "italy"
+   ],
+   "mime_type": [
+    "image/jpeg",
+    "application/pdf",
+    "image/jp2"
+   ],
+   "number": [
+    "48042565",
+    "http://www.loc.gov/resource/rbc0001.2023rosen0256",
+    "2026-09-18t11:22:39.800000"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "partof": [
+    "lessing j. rosenwald collection",
+    "rare book selections",
+    "rare book and special collections division",
+    "catalog"
+   ],
+   "score": 11.947123,
+   "shelf_id": "Incun. 1490 .P8 G1005 1490 Incun. 1490 .P8 Copy 3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "rome",
+    "world atlases",
+    "incunabula",
+    "early works to 1800",
+    "geography",
+    "early maps",
+    "italy"
+   ],
+   "timestamp": "2026-10-07T13:18:50.311Z",
+   "title": "Cosmographia",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/48042565/"
+  },
+  {
+   "access_restricted": false,
+   "aka": [
+    "http://lccn.loc.gov/65058844",
+    "http://www.loc.gov/item/65058844/",
+    "https://search.catalog.loc.gov/instances/bc1ae20f-8a33-5501-93a2-7805f8883fc1",
+    "http://www.loc.gov/resource/rbc.2023rosen0225/",
+    "https://hdl.loc.gov/loc.rbc/Rosenwald.0225"
+   ],
+   "campaigns": [],
+   "contributor": [
+    "calderino, domizio",
+    "john boyd thacher collection (library of congress)",
+    "d'angelo, jacopo",
+    "ptolemy",
+    "otto vollbehr collection (library of congress)",
+    "pannartz, arnold",
+    "gemistus plethon, george",
+    "lessing j. rosenwald collection (library of congress)"
+   ],
+   "date": "1478",
+   "dates": [
+    "1478"
+   ],
+   "description": [
+    "Translated by Jacopo D'Angelo; edited, with emendations of George Gemistus Plethon, by Domizio Calderino. Goff, F.R. Incunabula in American libraries, P-1083 Hain, L. Repertorium bibliographicum, 13537 Catalogue of books printed in the XVth century now in the British Museum, IV, p. 78 (IC.18252) Sabin 66470 Thacher 241 Library of Congress. Lessing J. Rosenwald collection (1977), 225 List of geographical atlases in the Library of Congress, 5913 Copy 2 Conserved; 000952 1973 Library of Congress Conservation Division. For treatment information, contact the Preservation Directorate. https://ask.loc.gov/preservation pda Vollbehr H13537. Thacher no. 241"
+   ],
+   "digitized": true,
+   "extract_timestamp": "2026-10-07T12:42:53.562Z",
+   "group": [
+    "paprika-rbc",
+    "catalog-split-08",
+    "catalog",
+    "rbc/scd",
+    "main-catalog-split-08",
+    "rare-book-scan-on-demand-new"
+   ],
+   "hassegments": true,
+   "id": "http://www.loc.gov/item/65058844/",
+   "image_url": [
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0225:0010/full/pct:6.25/0/default.jpg",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0225:0010/full/pct:6.25/0/default.jpg#h=455&w=305",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0225:0010/full/pct:12.5/0/default.jpg#h=910&w=611",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0225:0010/full/pct:25.0/0/default.jpg#h=1821&w=1223",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0225:0010/full/pct:50.0/0/default.jpg#h=3643&w=2446",
+    "https://tile.loc.gov/image-services/iiif/public:rbc:2023rosen0225:0010/full/pct:100.0/0/default.jpg#h=7286&w=4892"
+   ],
+   "index": 6,
+   "language": [
+    "latin"
+   ],
+   "location": [
+    "rome",
+    "italy"
+   ],
+   "mime_type": [
+    "image/jpeg",
+    "application/pdf",
+    "image/jp2"
+   ],
+   "number": [
+    "http://www.loc.gov/resource/rbc0001.2023rosen0225",
+    "65058844",
+    "2026-09-18t11:22:41.500000"
+   ],
+   "online_format": [
+    "image",
+    "pdf"
+   ],
+   "original_format": [
+    "book"
+   ],
+   "other_title": [
+    "Cosmographia"
+   ],
+   "partof": [
+    "lessing j. rosenwald collection",
+    "rare book selections",
+    "rare book and special collections division",
+    "catalog"
+   ],
+   "score": 11.947123,
+   "shelf_id": "Incun. 1478 .P855 Incun. 1478 .P855 Copy 2 Incun. 1478 .P855 Copy 3",
+   "site": [
+    "catalog"
+   ],
+   "subject": [
+    "rome",
+    "cosmography",
+    "world atlases",
+    "early works to 1800",
+    "incunabula",
+    "geography",
+    "early maps",
+    "italy"
+   ],
+   "timestamp": "2026-10-07T13:16:44.951Z",
+   "title": "Claudii Ptholemei Alexandrini philosophi Cosmographia",
+   "type": [
+    "text"
+   ],
+   "url": "https://www.loc.gov/item/65058844/"
+  }
+ ],
+ "resources": [
+  {
+   "caption": "[Portolan atlas of 9 charts and a world map, etc.]",
+   "download_restricted": false,
+   "files": [
+    [
+     {
+      "height": 1075,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/full/pct:12.5/0/default.jpg",
+      "width": 767
+     },
+     {
+      "height": 2151,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/full/pct:25/0/default.jpg",
+      "width": 1534
+     },
+     {
+      "height": 8605,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 7888022,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000001.jp2",
+      "width": 6138
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 158458778,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000001.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1072,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000002/full/pct:12.5/0/default.jpg",
+      "width": 1515
+     },
+     {
+      "height": 2144,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000002/full/pct:25/0/default.jpg",
+      "width": 3030
+     },
+     {
+      "height": 8577,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000002/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 20875992,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000002.jp2",
+      "width": 12121
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 311891762,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000002.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1077,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000003/full/pct:12.5/0/default.jpg",
+      "width": 1496
+     },
+     {
+      "height": 2155,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000003/full/pct:25/0/default.jpg",
+      "width": 2992
+     },
+     {
+      "height": 8620,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000003/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 23086919,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000003.jp2",
+      "width": 11970
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 309550508,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000003.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1071,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000004/full/pct:12.5/0/default.jpg",
+      "width": 1496
+     },
+     {
+      "height": 2143,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000004/full/pct:25/0/default.jpg",
+      "width": 2993
+     },
+     {
+      "height": 8575,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000004/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 27572800,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000004.jp2",
+      "width": 11972
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 307986008,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000004.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1066,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000005/full/pct:12.5/0/default.jpg",
+      "width": 1497
+     },
+     {
+      "height": 2132,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000005/full/pct:25/0/default.jpg",
+      "width": 2995
+     },
+     {
+      "height": 8530,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000005/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 25727054,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000005.jp2",
+      "width": 11981
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 306600098,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000005.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1072,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000006/full/pct:12.5/0/default.jpg",
+      "width": 1485
+     },
+     {
+      "height": 2145,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000006/full/pct:25/0/default.jpg",
+      "width": 2971
+     },
+     {
+      "height": 8583,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000006/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 31095098,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000006.jp2",
+      "width": 11886
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 306058922,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000006.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1070,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000007/full/pct:12.5/0/default.jpg",
+      "width": 1480
+     },
+     {
+      "height": 2140,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000007/full/pct:25/0/default.jpg",
+      "width": 2960
+     },
+     {
+      "height": 8562,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000007/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 31319637,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000007.jp2",
+      "width": 11840
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 304128548,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000007.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1071,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000008/full/pct:12.5/0/default.jpg",
+      "width": 1479
+     },
+     {
+      "height": 2142,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000008/full/pct:25/0/default.jpg",
+      "width": 2959
+     },
+     {
+      "height": 8569,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000008/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 24629569,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000008.jp2",
+      "width": 11837
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 304300222,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000008.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1085,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000009/full/pct:12.5/0/default.jpg",
+      "width": 1491
+     },
+     {
+      "height": 2171,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000009/full/pct:25/0/default.jpg",
+      "width": 2983
+     },
+     {
+      "height": 8686,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000009/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 25981366,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000009.jp2",
+      "width": 11933
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 310956416,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000009.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1077,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000010/full/pct:12.5/0/default.jpg",
+      "width": 1489
+     },
+     {
+      "height": 2154,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000010/full/pct:25/0/default.jpg",
+      "width": 2978
+     },
+     {
+      "height": 8616,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000010/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 25172361,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000010.jp2",
+      "width": 11914
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 307959380,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000010.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1089,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000011/full/pct:12.5/0/default.jpg",
+      "width": 1486
+     },
+     {
+      "height": 2179,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000011/full/pct:25/0/default.jpg",
+      "width": 2973
+     },
+     {
+      "height": 8716,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000011/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 30868262,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000011.jp2",
+      "width": 11895
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 311036768,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000011.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1081,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000012/full/pct:12.5/0/default.jpg",
+      "width": 1487
+     },
+     {
+      "height": 2163,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000012/full/pct:25/0/default.jpg",
+      "width": 2974
+     },
+     {
+      "height": 8654,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000012/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 31477939,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000012.jp2",
+      "width": 11896
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 308850260,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000012.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1082,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000013/full/pct:12.5/0/default.jpg",
+      "width": 1497
+     },
+     {
+      "height": 2164,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000013/full/pct:25/0/default.jpg",
+      "width": 2995
+     },
+     {
+      "height": 8659,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000013/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 23254597,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000013.jp2",
+      "width": 11980
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 311210922,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000013.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1078,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000014/full/pct:12.5/0/default.jpg",
+      "width": 1497
+     },
+     {
+      "height": 2156,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000014/full/pct:25/0/default.jpg",
+      "width": 2994
+     },
+     {
+      "height": 8626,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000014/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 27826668,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000014.jp2",
+      "width": 11978
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 309973146,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000014.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1076,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000015/full/pct:12.5/0/default.jpg",
+      "width": 1485
+     },
+     {
+      "height": 2153,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000015/full/pct:25/0/default.jpg",
+      "width": 2970
+     },
+     {
+      "height": 8614,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000015/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 25628463,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000015.jp2",
+      "width": 11880
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 307009420,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000015.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1220,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000016/full/pct:12.5/0/default.jpg",
+      "width": 1643
+     },
+     {
+      "height": 2441,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000016/full/pct:25/0/default.jpg",
+      "width": 3287
+     },
+     {
+      "height": 9765,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000016/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 21167398,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000016.jp2",
+      "width": 13148
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 385176968,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000016.tif",
+      "width": null
+     }
+    ],
+    [
+     {
+      "height": 1071,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000017/full/pct:12.5/0/default.jpg",
+      "width": 768
+     },
+     {
+      "height": 2142,
+      "levels": 1,
+      "mimetype": "image/jpeg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000017/full/pct:25/0/default.jpg",
+      "width": 1536
+     },
+     {
+      "height": 8570,
+      "info": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000017/info.json",
+      "levels": 6,
+      "mimetype": "image/jp2",
+      "size": 8411572,
+      "url": "https://tile.loc.gov/storage-services/service/gmd/gmdatlases/98/68/72/06/98687206/ca000017.jp2",
+      "width": 6146
+     },
+     {
+      "height": null,
+      "levels": 1,
+      "mimetype": "image/tiff",
+      "size": 158019968,
+      "url": "https://tile.loc.gov/storage-services/master/gmd/gmdatlases/98/68/72/06/98687206/ca000017.tif",
+      "width": null
+     }
+    ]
+   ],
+   "image": "https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000001/full/pct:12.5/0/default.jpg",
+   "resource_items": false,
+   "url": "https://www.loc.gov/resource/gmdatlases.98687206/"
+  }
+ ],
+ "timestamp": 1796654820801
+}
